@@ -16,13 +16,14 @@
   <main>
     <a class="back" href="index.html">&larr; Back to home</a>
     <h1>Privacy policy for Most Visited &amp; Recent: New Tab</h1>
-    <p><strong>Last updated:</strong> September 2, 2026</p>
+    <p><strong>Last updated:</strong> December 18, 2026</p>
     <p>Most Visited &amp; Recent: New Tab works locally in your browser. It does not collect, transmit, sell, or share personal information or browsing data with the developer or third parties.</p>
 
     <h2>Data used by the extension</h2>
     <p>The extension uses Chrome's history permission to rank websites based on how frequently and recently they have been visited. It stores settings, pinned and hidden sites, blocklist entries, and a cached ranking in Chrome's local extension storage. If the user optionally enters a greeting name, that name is also stored only in local extension storage.</p>
     <p>This information is processed and stored locally on the user's device. The extension has no developer-operated server, account system, advertising, analytics, or telemetry.</p>
-    <p>When a user intentionally submits a Google search, the browser navigates to Google with that query. This is normal website navigation initiated by the user; the query is not received by the extension developer.</p>
+    <p>When a user submits a search from the new tab page, Chrome runs it with the user's default search engine. The extension does not choose or change the search engine, and the query is not received by the extension developer.</p>
+    <p>When the extension is uninstalled, Chrome opens a <a href="uninstall.html">page on this website</a> asking why. The extension sends nothing with it; any answer given on that page is voluntary.</p>
     <p>The extension's use of information received from Chrome APIs adheres to the Chrome Web Store User Data Policy, including its Limited Use requirements.</p>
 
     <h2>Permissions</h2>
@@ -31,6 +32,8 @@
       <li><strong>Favicons:</strong> Displays locally available icons for those sites.</li>
       <li><strong>Storage:</strong> Saves settings and a cached site ranking locally.</li>
       <li><strong>Context menus:</strong> Provides a shortcut to extension settings.</li>
+      <li><strong>Search:</strong> Runs searches typed in the new tab page with the default search engine.</li>
+      <li><strong>Alarms:</strong> Refreshes the local site ranking in the background every few hours.</li>
     </ul>
 
     <h2>Retention and deletion</h2>
