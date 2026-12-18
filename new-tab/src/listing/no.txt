@@ -1,0 +1,18 @@
+Mest besøkte og nylige: Ny fane erstatter siden for ny fane med et ryddig rutenett av nettstedene du faktisk bruker — rangert automatisk etter hvor ofte OG hvor nylig du besøker dem (frecency). Ingen manuelt oppsett, ingen feeder, ikke noe rot. Alt beregnes lokalt på enheten din; historikken din forlater aldri nettleseren.
+
+FUNKSJONER
+• Automatisk rangering — de mest brukte og nyeste nettstedene havner øverst.
+• Rangeringsmoduser — bytt mellom Mest brukt, Mest besøkt og Nylig.
+• Filtrer mens du skriver — begynn å skrive, så snevres rutenettet inn med en gang; finnes ingen treff, søkes det i hele historikken.
+• Tastaturet først — piltaster for å flytte, Enter for å åpne, Alt+1–9 for de ni første. Hold inne Alt for å se numrene.
+• Søk fra ny fane — søk sendes til nettleserens standard søkemotor.
+• Fest og skjul — fest de viktige nettstedene, skjul dem du ikke vil se (med angre).
+• Blokkeringsliste — blokker enkeltdomener eller mønstre med jokertegn.
+• Fleksible innstillinger — vis 12–100 fliser; ranger etter siste måned, år eller hele tiden.
+• Lyst og mørkt tema — automatisk, eller velg lyst/mørkt.
+• Klokke og hilsen, valgfrie og kan slås av.
+• 51 språk, fullt oversatt.
+• Umiddelbart — rangeringen oppdateres i bakgrunnen, så hver nye fane åpnes med en gang.
+
+PRIVAT FRA GRUNNEN AV
+Nettleserloggen din leses bare lokalt for å rangere nettsteder og blir aldri lastet opp, solgt eller delt. Ingen kontoer. Ingen annonser. Ingen analyse. Ingen sporing.

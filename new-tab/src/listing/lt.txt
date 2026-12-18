@@ -1,0 +1,18 @@
+Dažniausiai lankomi: Naujas skirtukas pakeičia naujo skirtuko puslapį tvarkingu tinkleliu iš svetainių, kuriomis iš tikrųjų naudojatės — automatiškai surikiuotų pagal tai, kaip dažnai IR kaip neseniai jas lankote (frecency). Jokio rankinio nustatymo, jokių sklaidos kanalų, jokios netvarkos. Viskas apskaičiuojama vietoje jūsų įrenginyje; jūsų istorija niekada nepalieka naršyklės.
+
+FUNKCIJOS
+• Automatinis reitingavimas — dažniausiai ir neseniai naudotos svetainės iškyla į viršų.
+• Reitingavimo režimai — perjunkite tarp „Dažniausiai naudojamos“, „Dažniausiai lankomos“ ir „Naujausios“.
+• Filtravimas rašant — pradėkite rašyti ir tinklelis iškart susiaurėja; jei niekas neatitinka, ieškoma visoje istorijoje.
+• Pirmiausia klaviatūra — rodyklėmis judama, Enter atidaro, Alt+1–9 atidaro pirmąsias devynias. Laikykite Alt, kad pamatytumėte numerius.
+• Paieška iš naujo skirtuko — užklausos siunčiamos į numatytąjį naršyklės paieškos variklį.
+• Prisegimas ir slėpimas — prisekite svarbias svetaines, paslėpkite nereikalingas (su anuliavimu).
+• Blokuojamųjų sąrašas — blokuokite atskirus domenus arba šablonus su pakaitos simboliais.
+• Lankstūs nustatymai — rodykite 12–100 plytelių; reitinguokite pagal paskutinį mėnesį, metus ar visą laiką.
+• Šviesi ir tamsi tema — automatiškai arba pasirinkite šviesią/tamsią.
+• Laikrodis ir pasisveikinimas — pasirenkami ir išjungiami.
+• 51 kalba, visiškai išversta.
+• Akimirksniu — reitingas atnaujinamas fone, todėl kiekvienas naujas skirtukas atsidaro iškart.
+
+PRIVATUMAS IŠ ESMĖS
+Naršymo istorija skaitoma tik vietoje, kad būtų surikiuotos svetainės, ir niekada neįkeliama, neparduodama ir nebendrinama. Jokių paskyrų. Jokių reklamų. Jokios analitikos. Jokio sekimo.

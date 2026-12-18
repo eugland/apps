@@ -1,0 +1,18 @@
+Meistbesucht & Kürzlich: Neuer Tab ersetzt Ihre Neuer-Tab-Seite durch ein übersichtliches Raster der Websites, die Sie wirklich nutzen — automatisch sortiert danach, wie oft UND wie kürzlich Sie sie besuchen (Frecency). Keine manuelle Einrichtung, keine Feeds, kein Durcheinander. Alles wird lokal auf Ihrem Gerät berechnet; Ihr Verlauf verlässt den Browser nie.
+
+FUNKTIONEN
+• Automatisches Ranking — Ihre meistgenutzten und zuletzt besuchten Websites rücken nach oben.
+• Ranking-Modi — wechseln Sie zwischen „Meistgenutzt“, „Meistbesucht“ und „Zuletzt“.
+• Filtern beim Tippen — einfach lostippen, und das Raster wird sofort eingegrenzt; passt nichts, wird der gesamte Verlauf durchsucht.
+• Tastatur zuerst — Pfeiltasten zum Bewegen, Enter zum Öffnen, Alt+1–9 für die ersten neun. Halten Sie Alt gedrückt, um die Nummern zu sehen.
+• Suche direkt im neuen Tab — Anfragen gehen an die Standardsuchmaschine Ihres Browsers.
+• Anheften & ausblenden — heften Sie wichtige Websites an, blenden Sie unerwünschte aus (mit Rückgängig).
+• Sperrliste — sperren Sie einzelne Domains oder Muster mit Platzhaltern.
+• Flexible Einstellungen — 12–100 Kacheln anzeigen; nach letztem Monat, Jahr oder gesamter Zeit sortieren.
+• Helles & dunkles Design — automatisch oder fest hell/dunkel.
+• Uhr und Begrüßung, optional und abschaltbar.
+• 51 Sprachen, vollständig übersetzt.
+• Sofort da — das Ranking wird im Hintergrund aktualisiert, sodass jeder neue Tab sofort öffnet.
+
+PRIVAT VON GRUND AUF
+Ihr Browserverlauf wird nur lokal gelesen, um Websites zu sortieren, und niemals hochgeladen, verkauft oder geteilt. Keine Konten. Keine Werbung. Keine Analysen. Kein Tracking.

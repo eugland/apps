@@ -1,0 +1,18 @@
+Enimkülastatud & hiljutised: Uus kaart asendab uue vahelehe puhta ruudustikuga saitidest, mida te päriselt kasutate — automaatselt järjestatud selle järgi, kui sageli JA kui hiljuti te neid külastate (frecency). Ei mingit käsitsi seadistamist, uudisvooge ega segadust. Kõik arvutatakse kohapeal teie seadmes; teie ajalugu ei lahku kunagi brauserist.
+
+FUNKTSIOONID
+• Automaatne järjestus — enim kasutatud ja hiljutised saidid tõusevad üles.
+• Järjestusrežiimid — vahetage režiimide Enim kasutatud, Enim külastatud ja Hiljutised vahel.
+• Filtreerimine tippides — hakake tippima ja ruudustik kitseneb kohe; kui midagi ei sobi, otsitakse kogu ajaloost.
+• Klaviatuur eelkõige — nooleklahvidega liikumine, Enter avamiseks, Alt+1–9 esimese üheksa jaoks. Numbrite nägemiseks hoidke all klahvi Alt.
+• Otsing uuelt vahelehelt — päringud lähevad brauseri vaikeotsingumootorisse.
+• Kinnitamine ja peitmine — kinnitage olulised saidid, peitke ebavajalikud (koos tagasivõtmisega).
+• Blokeeringute loend — blokeerige üksikuid domeene või metamärkidega mustreid.
+• Paindlikud seaded — näidake 12–100 paani; järjestage viimase kuu, aasta või kogu aja järgi.
+• Hele ja tume teema — automaatne või sundhele/-tume.
+• Kell ja tervitus, valikulised ja väljalülitatavad.
+• 51 keelt, täielikult tõlgitud.
+• Kiire — järjestus värskendub taustal, nii et iga uus vaheleht avaneb kohe.
+
+PRIVAATNE OLEMUSELT
+Teie sirvimisajalugu loetakse ainult kohapeal saitide järjestamiseks ning seda ei laadita kunagi üles, ei müüda ega jagata. Kontosid pole. Reklaame pole. Analüütikat pole. Jälgimist pole.

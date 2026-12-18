@@ -1,0 +1,18 @@
+Nejnavštěvovanější a nedávné: Nová karta nahradí stránku nové karty přehlednou mřížkou webů, které opravdu používáte — automaticky seřazených podle toho, jak často A jak nedávno je navštěvujete (frecency). Žádné ruční nastavování, žádné kanály, žádný nepořádek. Vše se počítá lokálně ve vašem zařízení; historie nikdy neopustí prohlížeč.
+
+FUNKCE
+• Automatické řazení — nejpoužívanější a nejnovější weby se dostanou nahoru.
+• Režimy řazení — přepínejte mezi Nejpoužívanější, Nejnavštěvovanější a Nedávné.
+• Filtrování psaním — začněte psát a mřížka se okamžitě zúží; když nic neodpovídá, prohledá se celá historie.
+• Klávesnice na prvním místě — šipkami se pohybujete, Enter otevírá, Alt+1–9 otevře prvních devět. Podržením Alt zobrazíte čísla.
+• Vyhledávání z nové karty — dotazy jdou do výchozího vyhledávače prohlížeče.
+• Připnutí a skrytí — připněte důležité weby, skryjte nepotřebné (s možností vrátit zpět).
+• Seznam blokovaných — blokujte jednotlivé domény nebo vzory se zástupnými znaky.
+• Flexibilní ovládání — zobrazte 12–100 dlaždic; řaďte podle posledního měsíce, roku nebo celé doby.
+• Světlý a tmavý motiv — automaticky, nebo vynuceně světlý/tmavý.
+• Hodiny a pozdrav, volitelné a vypínatelné.
+• 51 jazyků, plně přeloženo.
+• Okamžité — řazení se obnovuje na pozadí, takže každá nová karta se otevře hned.
+
+SOUKROMÍ OD ZÁKLADU
+Historie prohlížení se čte lokálně jen kvůli řazení webů a nikdy se nenahrává, neprodává ani nesdílí. Žádné účty. Žádné reklamy. Žádná analytika. Žádné sledování.

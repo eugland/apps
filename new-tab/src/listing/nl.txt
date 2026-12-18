@@ -1,0 +1,18 @@
+Meest bezocht & Recent: Nieuw tabblad vervangt je nieuwe-tabbladpagina door een overzichtelijk raster van de sites die je echt gebruikt — automatisch gerangschikt op hoe vaak EN hoe recent je ze bezoekt (frecency). Geen handmatige instellingen, geen feeds, geen rommel. Alles wordt lokaal op je apparaat berekend; je geschiedenis verlaat de browser nooit.
+
+FUNCTIES
+• Automatische rangschikking — je meest gebruikte en meest recente sites komen bovenaan.
+• Rangschikmodi — wissel tussen Meest gebruikt, Meest bezocht en Recent.
+• Filteren tijdens typen — begin te typen en het raster wordt meteen kleiner; als niets overeenkomt, wordt je hele geschiedenis doorzocht.
+• Toetsenbord eerst — pijltjestoetsen om te bewegen, Enter om te openen, Alt+1–9 voor de eerste negen. Houd Alt ingedrukt om de nummers te zien.
+• Zoeken vanaf het nieuwe tabblad — zoekopdrachten gaan naar de standaardzoekmachine van je browser.
+• Vastzetten en verbergen — zet belangrijke sites vast, verberg wat je niet wilt zien (met ongedaan maken).
+• Blokkeerlijst — blokkeer losse domeinen of patronen met jokertekens.
+• Flexibele instellingen — toon 12–100 tegels; rangschik op de afgelopen maand, het afgelopen jaar of alle tijd.
+• Licht en donker thema — automatisch, of kies licht/donker.
+• Klok en begroeting, optioneel en uit te zetten.
+• 51 talen, volledig vertaald.
+• Direct — de rangschikking wordt op de achtergrond ververst, dus elk nieuw tabblad opent meteen.
+
+PRIVÉ VANAF HET ONTWERP
+Je browsegeschiedenis wordt alleen lokaal gelezen om sites te rangschikken en wordt nooit geüpload, verkocht of gedeeld. Geen accounts. Geen advertenties. Geen analyses. Geen tracking.

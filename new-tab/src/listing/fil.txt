@@ -1,0 +1,18 @@
+Pinapalitan ng Pinakabinibisita & Kamakailan: Bagong Tab ang iyong new tab page ng malinis na grid ng mga site na talagang ginagamit mo — awtomatikong nirarango ayon sa kung gaano kadalas AT kung gaano kamakailan mo binibisita ang mga ito (frecency). Walang manual na setup, walang feed, walang kalat. Lahat ay kinukuwenta nang lokal sa iyong device; hindi kailanman umaalis sa browser ang iyong history.
+
+MGA FEATURE
+• Awtomatikong ranggo — umaakyat sa itaas ang mga site na pinakamadalas at pinakabagong ginamit mo.
+• Mga mode ng ranggo — lumipat sa Pinakaginagamit, Pinakabinibisita, at Kamakailan.
+• Mag-type para mag-filter — magsimulang mag-type at agad na kikitid ang grid; kung walang tugma, hahanapin nito ang buong history mo.
+• Keyboard muna — mga arrow key para gumalaw, Enter para buksan, Alt+1–9 para sa unang siyam. I-hold ang Alt para makita ang mga numero.
+• Maghanap mula sa new tab — napupunta ang mga query sa default na search engine ng browser mo.
+• I-pin at itago — i-pin ang mahahalagang site, itago ang hindi mo kailangan (may undo).
+• Blocklist — i-block ang mga partikular na domain o wildcard pattern.
+• Flexible na kontrol — magpakita ng 12–100 tile; iranggo ayon sa nakaraang buwan, taon, o lahat ng panahon.
+• Light at dark na tema — awtomatiko, o piliin ang light/dark.
+• Orasan at pagbati, opsyonal at puwedeng i-off.
+• 51 wika, buong naisalin.
+• Mabilis — nire-refresh ang ranggo sa background, kaya agad na bumubukas ang bawat bagong tab.
+
+PRIBADO SA DISENYO
+Binabasa lamang nang lokal ang iyong browsing history para iranggo ang mga site at hindi kailanman ina-upload, ibinebenta, o ibinabahagi. Walang account. Walang ad. Walang analytics. Walang tracking.

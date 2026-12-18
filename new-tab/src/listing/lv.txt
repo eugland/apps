@@ -1,0 +1,18 @@
+Visbiežāk apmeklētās: Jauna cilne aizstāj jaunās cilnes lapu ar pārskatāmu režģi no vietnēm, kuras jūs patiešām izmantojat — automātiski sakārtotām pēc tā, cik bieži UN cik nesen jūs tās apmeklējat (frecency). Nekādas manuālas iestatīšanas, nekādu plūsmu, nekādas jūklības. Viss tiek aprēķināts lokāli jūsu ierīcē; jūsu vēsture nekad neatstāj pārlūku.
+
+FUNKCIJAS
+• Automātiska kārtošana — visvairāk izmantotās un nesen apmeklētās vietnes nonāk augšā.
+• Kārtošanas režīmi — pārslēdzieties starp “Visvairāk izmantotās”, “Visvairāk apmeklētās” un “Nesenās”.
+• Filtrēšana rakstot — sāciet rakstīt, un režģis uzreiz sašaurinās; ja nekas neatbilst, tiek meklēts visā vēsturē.
+• Vispirms tastatūra — ar bultiņām pārvietojieties, ar Enter atveriet, ar Alt+1–9 atveriet pirmās deviņas. Turiet Alt, lai redzētu numurus.
+• Meklēšana no jaunās cilnes — vaicājumi tiek nosūtīti pārlūka noklusējuma meklētājprogrammai.
+• Piespraust un paslēpt — piespraudiet svarīgās vietnes, paslēpiet nevajadzīgās (ar atsaukšanu).
+• Bloķēto saraksts — bloķējiet atsevišķus domēnus vai aizstājējzīmju šablonus.
+• Elastīgi iestatījumi — rādiet 12–100 elementus; kārtojiet pēc pēdējā mēneša, gada vai visa laika.
+• Gaišs un tumšs motīvs — automātiski vai izvēlēts gaišs/tumšs.
+• Pulkstenis un sveiciens — pēc izvēles un izslēdzami.
+• 51 valoda, pilnībā tulkots.
+• Acumirklī — kārtojums tiek atjaunināts fonā, tāpēc katra jaunā cilne atveras uzreiz.
+
+PRIVĀTS PĒC BŪTĪBAS
+Jūsu pārlūkošanas vēsture tiek lasīta tikai lokāli, lai sakārtotu vietnes, un nekad netiek augšupielādēta, pārdota vai kopīgota. Nav kontu. Nav reklāmu. Nav analītikas. Nav izsekošanas.

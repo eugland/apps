@@ -1,0 +1,18 @@
+Najczęściej odwiedzane: Nowa karta zastępuje stronę nowej karty przejrzystą siatką stron, z których naprawdę korzystasz — automatycznie uszeregowanych według tego, jak często I jak niedawno je odwiedzasz (frecency). Bez ręcznej konfiguracji, bez kanałów, bez bałaganu. Wszystko jest liczone lokalnie na Twoim urządzeniu; historia nigdy nie opuszcza przeglądarki.
+
+FUNKCJE
+• Automatyczny ranking — najczęściej i najświeżej używane strony trafiają na górę.
+• Tryby rankingu — przełączaj między Najczęściej używane, Najczęściej odwiedzane i Ostatnie.
+• Filtrowanie podczas pisania — zacznij pisać, a siatka od razu się zawęzi; jeśli nic nie pasuje, przeszukiwana jest cała historia.
+• Najpierw klawiatura — strzałki do poruszania się, Enter do otwierania, Alt+1–9 dla pierwszych dziewięciu. Przytrzymaj Alt, aby zobaczyć numery.
+• Wyszukiwanie z nowej karty — zapytania trafiają do domyślnej wyszukiwarki przeglądarki.
+• Przypinanie i ukrywanie — przypnij ważne strony, ukryj niepotrzebne (z cofaniem).
+• Lista blokowanych — blokuj pojedyncze domeny lub wzorce z symbolami wieloznacznymi.
+• Elastyczne ustawienia — pokazuj 12–100 kafelków; ranking z ostatniego miesiąca, roku lub całego czasu.
+• Jasny i ciemny motyw — automatycznie lub wybrany jasny/ciemny.
+• Zegar i powitanie, opcjonalne i do wyłączenia.
+• 51 języków, pełne tłumaczenie.
+• Natychmiast — ranking odświeża się w tle, więc każda nowa karta otwiera się od razu.
+
+PRYWATNOŚĆ W ZAŁOŻENIU
+Historia przeglądania jest odczytywana tylko lokalnie, aby uszeregować strony, i nigdy nie jest wysyłana, sprzedawana ani udostępniana. Bez kont. Bez reklam. Bez analityki. Bez śledzenia.

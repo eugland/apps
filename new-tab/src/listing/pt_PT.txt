@@ -1,0 +1,18 @@
+Mais visitados e recentes: Novo separador substitui a página de novo separador por uma grelha limpa com os sites que realmente utiliza — ordenados automaticamente pela frequência E pela recência das suas visitas (frecency). Sem configuração manual, sem feeds, sem confusão. Tudo é calculado localmente no seu dispositivo; o seu histórico nunca sai do navegador.
+
+FUNCIONALIDADES
+• Classificação automática — os sites que mais utiliza e os mais recentes sobem para o topo.
+• Modos de classificação — alterne entre Mais utilizados, Mais visitados e Recentes.
+• Filtro ao escrever — comece a escrever e a grelha reduz-se de imediato; se nada corresponder, pesquisa todo o histórico.
+• Teclado primeiro — setas para se deslocar, Enter para abrir, Alt+1–9 para os nove primeiros. Mantenha Alt premida para ver os números.
+• Pesquise a partir do novo separador — as pesquisas vão para o motor de pesquisa predefinido do navegador.
+• Afixar e ocultar — afixe os sites importantes e oculte os que não quer (com anular).
+• Lista de bloqueio — bloqueie domínios específicos ou padrões com carateres universais.
+• Controlos flexíveis — mostre de 12 a 100 mosaicos; classifique pelo último mês, último ano ou todo o período.
+• Tema claro e escuro — automático, ou escolha claro/escuro.
+• Relógio e saudação, opcionais e desativáveis.
+• 51 idiomas, totalmente traduzido.
+• Instantâneo — a classificação é atualizada em segundo plano, por isso cada novo separador abre de imediato.
+
+PRIVADO DESDE A CONCEÇÃO
+O seu histórico de navegação é lido localmente para classificar os sites e nunca é carregado, vendido ou partilhado. Sem contas. Sem anúncios. Sem análises. Sem rastreio.

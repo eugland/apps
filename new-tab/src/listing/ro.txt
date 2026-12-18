@@ -1,0 +1,18 @@
+Cele mai vizitate și recente: Filă nouă înlocuiește pagina de filă nouă cu o grilă aerisită a site-urilor pe care le folosești cu adevărat — ordonate automat după cât de des ȘI cât de recent le vizitezi (frecency). Fără configurare manuală, fără fluxuri, fără aglomerație. Totul se calculează local, pe dispozitivul tău; istoricul tău nu părăsește niciodată browserul.
+
+FUNCȚII
+• Clasament automat — site-urile cele mai folosite și cele mai recente urcă în top.
+• Moduri de clasament — comută între Cele mai folosite, Cele mai vizitate și Recente.
+• Filtrare la tastare — începe să tastezi și grila se restrânge imediat; dacă nu se potrivește nimic, se caută în tot istoricul.
+• Tastatura pe primul loc — săgeți pentru deplasare, Enter pentru deschidere, Alt+1–9 pentru primele nouă. Ține apăsat Alt ca să vezi numerele.
+• Căutare din fila nouă — căutările merg la motorul de căutare implicit al browserului.
+• Fixare și ascundere — fixează site-urile importante, ascunde-le pe cele nedorite (cu anulare).
+• Listă de blocare — blochează domenii individuale sau modele cu metacaractere.
+• Setări flexibile — afișează 12–100 de casete; clasează după ultima lună, ultimul an sau tot timpul.
+• Temă luminoasă și întunecată — automat sau la alegere.
+• Ceas și salut, opționale și dezactivabile.
+• 51 de limbi, traducere completă.
+• Instant — clasamentul se actualizează în fundal, așa că fiecare filă nouă se deschide imediat.
+
+PRIVAT PRIN DESIGN
+Istoricul de navigare este citit local doar pentru a ordona site-urile și nu este niciodată încărcat, vândut sau partajat. Fără conturi. Fără reclame. Fără analize. Fără urmărire.

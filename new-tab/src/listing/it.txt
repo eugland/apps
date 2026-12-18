@@ -1,0 +1,18 @@
+Più visitati e recenti: Nuova scheda sostituisce la pagina Nuova scheda con una griglia pulita dei siti che usi davvero — ordinati automaticamente in base a quanto spesso E quanto di recente li visiti (frecency). Nessuna configurazione manuale, nessun feed, nessuna confusione. Tutto viene calcolato localmente sul tuo dispositivo; la cronologia non lascia mai il browser.
+
+FUNZIONI
+• Classifica automatica — i siti che usi di più e più di recente salgono in cima.
+• Modalità di classifica — passa tra Più usati, Più visitati e Recenti.
+• Filtro mentre scrivi — inizia a digitare e la griglia si restringe all’istante; se non c’è corrispondenza, cerca in tutta la cronologia.
+• Prima la tastiera — frecce per spostarti, Invio per aprire, Alt+1–9 per i primi nove. Tieni premuto Alt per vedere i numeri.
+• Cerca dalla nuova scheda — le ricerche vanno al motore di ricerca predefinito del browser.
+• Fissa e nascondi — fissa i siti importanti, nascondi quelli che non ti servono (con annulla).
+• Lista di blocco — blocca singoli domini o schemi con caratteri jolly.
+• Controlli flessibili — mostra da 12 a 100 riquadri; ordina per ultimo mese, ultimo anno o sempre.
+• Tema chiaro e scuro — automatico, oppure forza chiaro/scuro.
+• Orologio e saluto, facoltativi e disattivabili.
+• 51 lingue, completamente tradotto.
+• Istantaneo — la classifica si aggiorna in background, così ogni nuova scheda si apre subito.
+
+PRIVATO PER PROGETTAZIONE
+La cronologia di navigazione viene letta localmente per ordinare i siti e non viene mai caricata, venduta o condivisa. Nessun account. Nessuna pubblicità. Nessuna analisi. Nessun tracciamento.

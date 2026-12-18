@@ -1,0 +1,18 @@
+Paling Dikunjungi & Terbaru: Tab Baru mengganti halaman tab baru Anda dengan kisi rapi berisi situs yang benar-benar Anda gunakan — diurutkan otomatis berdasarkan seberapa sering DAN seberapa baru Anda mengunjunginya (frecency). Tanpa penyiapan manual, tanpa feed, tanpa kekacauan. Semuanya dihitung secara lokal di perangkat Anda; riwayat Anda tidak pernah meninggalkan browser.
+
+FITUR
+• Peringkat otomatis — situs yang paling sering dan paling baru Anda gunakan naik ke atas.
+• Mode peringkat — beralih antara Paling sering dipakai, Paling sering dikunjungi, dan Terbaru.
+• Filter sambil mengetik — mulai mengetik dan kisi langsung menyempit; jika tidak ada yang cocok, seluruh riwayat Anda akan dicari.
+• Utamakan keyboard — tombol panah untuk berpindah, Enter untuk membuka, Alt+1–9 untuk sembilan situs teratas. Tahan Alt untuk melihat nomornya.
+• Cari dari tab baru — kueri dikirim ke mesin telusur default browser Anda.
+• Sematkan & sembunyikan — sematkan situs penting, sembunyikan yang tidak Anda perlukan (bisa dibatalkan).
+• Daftar blokir — blokir domain tertentu atau pola wildcard.
+• Kontrol fleksibel — tampilkan 12–100 ubin; urutkan berdasarkan bulan lalu, tahun lalu, atau sepanjang waktu.
+• Tema terang & gelap — otomatis, atau pilih terang/gelap.
+• Jam dan sapaan, opsional dan bisa dimatikan.
+• 51 bahasa, diterjemahkan sepenuhnya.
+• Instan — peringkat diperbarui di latar belakang, jadi setiap tab baru langsung terbuka.
+
+PRIVAT SEJAK AWAL
+Riwayat penjelajahan Anda hanya dibaca secara lokal untuk mengurutkan situs dan tidak pernah diunggah, dijual, atau dibagikan. Tanpa akun. Tanpa iklan. Tanpa analitik. Tanpa pelacakan.

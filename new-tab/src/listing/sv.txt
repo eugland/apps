@@ -1,0 +1,18 @@
+Mest besökta & Senaste: Ny flik ersätter sidan för ny flik med ett luftigt rutnät av de webbplatser du faktiskt använder — automatiskt rangordnade efter hur ofta OCH hur nyligen du besöker dem (frecency). Ingen manuell inställning, inga flöden, inget krångel. Allt beräknas lokalt på din enhet; din historik lämnar aldrig webbläsaren.
+
+FUNKTIONER
+• Automatisk rangordning — dina mest använda och senaste webbplatser hamnar överst.
+• Rangordningslägen — växla mellan Mest använda, Mest besökta och Senaste.
+• Filtrera medan du skriver — börja skriva så krymper rutnätet direkt; om inget matchar söks hela historiken.
+• Tangentbordet först — piltangenter för att flytta, Enter för att öppna, Alt+1–9 för de nio första. Håll ned Alt för att se siffrorna.
+• Sök från den nya fliken — sökningar går till webbläsarens standardsökmotor.
+• Fäst och dölj — fäst de viktiga webbplatserna, dölj dem du inte vill se (med ångra).
+• Blockeringslista — blockera enskilda domäner eller mönster med jokertecken.
+• Flexibla inställningar — visa 12–100 rutor; rangordna efter senaste månaden, året eller hela tiden.
+• Ljust och mörkt tema — automatiskt, eller välj ljust/mörkt.
+• Klocka och hälsning, valfria och går att stänga av.
+• 51 språk, helt översatt.
+• Direkt — rangordningen uppdateras i bakgrunden, så varje ny flik öppnas direkt.
+
+PRIVAT FRÅN GRUNDEN
+Din webbhistorik läses bara lokalt för att rangordna webbplatser och laddas aldrig upp, säljs eller delas. Inga konton. Inga annonser. Ingen analys. Ingen spårning.

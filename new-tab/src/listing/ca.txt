@@ -1,0 +1,18 @@
+Més visitats i recents: Pestanya nova substitueix la pàgina de pestanya nova per una graella neta dels llocs que realment fas servir — ordenats automàticament segons la freqüència I la recència de les teves visites (frecency). Sense configuració manual, sense feeds, sense desordre. Tot es calcula localment al teu dispositiu; el teu historial no surt mai del navegador.
+
+FUNCIONS
+• Classificació automàtica — els llocs que més fas servir i els més recents pugen a dalt de tot.
+• Modes de classificació — canvia entre Més utilitzats, Més visitats i Recents.
+• Filtre en escriure — comença a escriure i la graella es redueix a l'instant; si no hi ha coincidències, cerca a tot l'historial.
+• Primer el teclat — fletxes per moure't, Retorn per obrir, Alt+1–9 per als nou primers. Mantén premuda Alt per veure els números.
+• Cerca des de la pestanya nova — les consultes van al cercador predeterminat del navegador.
+• Fixa i amaga — fixa els llocs importants i amaga els que no vols (amb desfer).
+• Llista de bloqueig — bloqueja dominis concrets o patrons amb comodins.
+• Controls flexibles — mostra entre 12 i 100 mosaics; classifica per l'últim mes, l'últim any o tot el temps.
+• Tema clar i fosc — automàtic, o força clar/fosc.
+• Rellotge i salutació, opcionals i desactivables.
+• 51 idiomes, totalment traduïts.
+• Instantani — la classificació s'actualitza en segon pla, així cada pestanya nova s'obre a l'instant.
+
+PRIVAT PER DISSENY
+L'historial de navegació es llegeix localment per classificar els llocs i mai no es puja, es ven ni es comparteix. Sense comptes. Sense anuncis. Sense analítiques. Sense seguiment.

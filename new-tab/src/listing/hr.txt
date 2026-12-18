@@ -1,0 +1,18 @@
+Najposjećeniji i nedavni: Nova kartica zamjenjuje stranicu nove kartice preglednom mrežom stranica koje stvarno koristite — automatski poredanih prema tome koliko često I koliko nedavno ih posjećujete (frecency). Bez ručnog postavljanja, bez feedova, bez nereda. Sve se izračunava lokalno na vašem uređaju; vaša povijest nikad ne napušta preglednik.
+
+ZNAČAJKE
+• Automatsko rangiranje — najkorištenije i najnovije stranice penju se na vrh.
+• Načini rangiranja — prebacujte između Najkorištenije, Najposjećenije i Nedavno.
+• Filtriranje tipkanjem — počnite tipkati i mreža se odmah suzi; ako ništa ne odgovara, pretražuje se cijela povijest.
+• Tipkovnica na prvom mjestu — strelice za kretanje, Enter za otvaranje, Alt+1–9 za prvih devet. Držite Alt da vidite brojeve.
+• Pretraživanje iz nove kartice — upiti idu zadanoj tražilici vašeg preglednika.
+• Prikvači i sakrij — prikvačite važne stranice, sakrijte nepotrebne (s poništavanjem).
+• Popis blokiranih — blokirajte pojedine domene ili uzorke sa zamjenskim znakovima.
+• Fleksibilne postavke — prikažite 12–100 pločica; rangirajte po zadnjem mjesecu, godini ili cijelom razdoblju.
+• Svijetla i tamna tema — automatski ili prisilno svijetla/tamna.
+• Sat i pozdrav, neobavezni i mogu se isključiti.
+• 51 jezik, potpuno prevedeno.
+• Trenutačno — rangiranje se osvježava u pozadini, pa se svaka nova kartica odmah otvara.
+
+PRIVATNOST PO DIZAJNU
+Vaša povijest pregledavanja čita se samo lokalno radi rangiranja stranica i nikad se ne prenosi, ne prodaje niti dijeli. Bez računa. Bez oglasa. Bez analitike. Bez praćenja.

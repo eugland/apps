@@ -1,0 +1,18 @@
+Más visitados y recientes: Pestaña nueva sustituye la página de nueva pestaña por una cuadrícula limpia con los sitios que realmente usas — ordenados automáticamente según la frecuencia Y la recencia de tus visitas (frecency). Sin configuración manual, sin feeds, sin desorden. Todo se calcula localmente en tu dispositivo; tu historial nunca sale del navegador.
+
+FUNCIONES
+• Clasificación automática — los sitios que más usas y los más recientes suben arriba.
+• Modos de clasificación — cambia entre Más usados, Más visitados y Recientes.
+• Filtro al escribir — empieza a escribir y la cuadrícula se reduce al instante; si nada coincide, busca en todo tu historial.
+• Primero el teclado — flechas para moverte, Intro para abrir, Alt+1–9 para los nueve primeros. Mantén pulsada Alt para ver los números.
+• Busca desde la nueva pestaña — las búsquedas van al buscador predeterminado de tu navegador.
+• Fijar y ocultar — fija los sitios importantes y oculta los que no quieras (con deshacer).
+• Lista de bloqueo — bloquea dominios concretos o patrones con comodines.
+• Controles flexibles — muestra de 12 a 100 mosaicos; clasifica por el último mes, el último año o todo el tiempo.
+• Tema claro y oscuro — automático, o fuerza claro/oscuro.
+• Reloj y saludo, opcionales y desactivables.
+• 51 idiomas, totalmente traducido.
+• Instantáneo — la clasificación se actualiza en segundo plano, así que cada nueva pestaña se abre al momento.
+
+PRIVADO POR DISEÑO
+Tu historial de navegación se lee localmente para clasificar los sitios y nunca se sube, se vende ni se comparte. Sin cuentas. Sin anuncios. Sin analíticas. Sin rastreo.

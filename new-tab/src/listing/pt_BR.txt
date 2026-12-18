@@ -1,0 +1,18 @@
+Mais visitados e recentes: Nova aba substitui a página de nova guia por uma grade limpa com os sites que você realmente usa — classificados automaticamente pela frequência E pela recência das suas visitas (frecency). Sem configuração manual, sem feeds, sem bagunça. Tudo é calculado localmente no seu dispositivo; seu histórico nunca sai do navegador.
+
+RECURSOS
+• Classificação automática — os sites que você mais usa e os mais recentes sobem para o topo.
+• Modos de classificação — alterne entre Mais usados, Mais visitados e Recentes.
+• Filtro ao digitar — comece a digitar e a grade se reduz na hora; se nada corresponder, a busca vai para todo o seu histórico.
+• Teclado em primeiro lugar — setas para navegar, Enter para abrir, Alt+1–9 para os nove primeiros. Segure Alt para ver os números.
+• Pesquise pela nova guia — as buscas vão para o mecanismo de pesquisa padrão do navegador.
+• Fixar e ocultar — fixe os sites importantes e oculte os que você não quer (com desfazer).
+• Lista de bloqueio — bloqueie domínios específicos ou padrões com curingas.
+• Controles flexíveis — mostre de 12 a 100 blocos; classifique pelo último mês, último ano ou todo o período.
+• Tema claro e escuro — automático, ou escolha claro/escuro.
+• Relógio e saudação, opcionais e desativáveis.
+• 51 idiomas, totalmente traduzido.
+• Instantâneo — a classificação é atualizada em segundo plano, então cada nova guia abre na hora.
+
+PRIVADO DESDE A CONCEPÇÃO
+Seu histórico de navegação é lido localmente para classificar os sites e nunca é enviado, vendido ou compartilhado. Sem contas. Sem anúncios. Sem análises. Sem rastreamento.

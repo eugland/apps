@@ -1,0 +1,18 @@
+En Çok Ziyaret Edilen: Yeni Sekme, yeni sekme sayfanızı gerçekten kullandığınız sitelerden oluşan düzenli bir ızgarayla değiştirir — siteleri ne sıklıkla VE ne kadar yakın zamanda ziyaret ettiğinize göre otomatik sıralar (frecency). Elle kurulum yok, akış yok, karmaşa yok. Her şey cihazınızda yerel olarak hesaplanır; geçmişiniz tarayıcıdan asla çıkmaz.
+
+ÖZELLİKLER
+• Otomatik sıralama — en çok ve en son kullandığınız siteler en üste çıkar.
+• Sıralama modları — En çok kullanılan, En çok ziyaret edilen ve Son kullanılan arasında geçiş yapın.
+• Yazarak filtreleme — yazmaya başlayın, ızgara anında daralsın; eşleşme yoksa tüm geçmişinizde arama yapılır.
+• Önce klavye — hareket için ok tuşları, açmak için Enter, ilk dokuz site için Alt+1–9. Numaraları görmek için Alt tuşunu basılı tutun.
+• Yeni sekmeden arama — sorgular tarayıcınızın varsayılan arama motoruna gider.
+• Sabitle ve gizle — önemli siteleri sabitleyin, istemediklerinizi gizleyin (geri alınabilir).
+• Engelleme listesi — tek tek alan adlarını veya joker karakterli kalıpları engelleyin.
+• Esnek ayarlar — 12–100 kutucuk gösterin; son ay, son yıl veya tüm zamanlara göre sıralayın.
+• Açık ve koyu tema — otomatik ya da açık/koyu seçin.
+• Saat ve karşılama mesajı, isteğe bağlı ve kapatılabilir.
+• 51 dil, tamamen çevrilmiş.
+• Anında — sıralama arka planda yenilenir, böylece her yeni sekme hemen açılır.
+
+TASARIMDAN GİZLİLİK
+Tarama geçmişiniz yalnızca siteleri sıralamak için cihazınızda okunur; asla yüklenmez, satılmaz veya paylaşılmaz. Hesap yok. Reklam yok. Analiz yok. İzleme yok.

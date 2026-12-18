@@ -1,0 +1,18 @@
+Najpogosteje obiskani: Nov zavihek zamenja stran novega zavihka s preglednim mrežnim prikazom spletnih mest, ki jih res uporabljate — samodejno razvrščenih glede na to, kako pogosto IN kako nedavno jih obiskujete (frecency). Brez ročne nastavitve, brez virov, brez nereda. Vse se izračuna lokalno v vaši napravi; vaša zgodovina nikoli ne zapusti brskalnika.
+
+FUNKCIJE
+• Samodejna razvrstitev — najbolj uporabljana in nedavna spletna mesta se dvignejo na vrh.
+• Načini razvrščanja — preklapljajte med Najbolj uporabljana, Najbolj obiskana in Nedavna.
+• Filtriranje med tipkanjem — začnite tipkati in mreža se takoj zoži; če nič ne ustreza, se preišče celotna zgodovina.
+• Najprej tipkovnica — puščice za premikanje, Enter za odpiranje, Alt+1–9 za prvih devet. Držite Alt, da vidite številke.
+• Iskanje iz novega zavihka — poizvedbe gredo v privzeti iskalnik brskalnika.
+• Pripni in skrij — pripnite pomembna spletna mesta, skrijte nepotrebna (z razveljavitvijo).
+• Seznam blokiranih — blokirajte posamezne domene ali vzorce z nadomestnimi znaki.
+• Prilagodljive nastavitve — prikažite 12–100 ploščic; razvrstite po zadnjem mesecu, letu ali celotnem obdobju.
+• Svetla in temna tema — samodejno ali izbrana svetla/temna.
+• Ura in pozdrav, neobvezna in ju je mogoče izklopiti.
+• 51 jezikov, v celoti prevedeno.
+• Takoj — razvrstitev se osvežuje v ozadju, zato se vsak nov zavihek odpre takoj.
+
+ZASEBNOST ŽE PO ZASNOVI
+Zgodovina brskanja se bere samo lokalno za razvrščanje spletnih mest in se nikoli ne naloži, proda ali deli. Brez računov. Brez oglasov. Brez analitike. Brez sledenja.

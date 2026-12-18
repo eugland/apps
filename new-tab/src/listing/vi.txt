@@ -1,0 +1,18 @@
+Truy cập nhiều & Gần đây: Tab mới thay trang thẻ mới của bạn bằng một lưới gọn gàng gồm các trang web bạn thực sự dùng — được xếp hạng tự động theo mức độ thường xuyên VÀ gần đây bạn truy cập (frecency). Không cần thiết lập thủ công, không bảng tin, không rối mắt. Mọi thứ được tính toán ngay trên thiết bị của bạn; lịch sử duyệt web không bao giờ rời khỏi trình duyệt.
+
+TÍNH NĂNG
+• Xếp hạng tự động — các trang bạn dùng nhiều nhất và gần đây nhất sẽ lên đầu.
+• Chế độ xếp hạng — chuyển giữa Dùng nhiều nhất, Truy cập nhiều nhất và Gần đây.
+• Lọc khi gõ — bắt đầu gõ là lưới thu hẹp ngay; nếu không có kết quả phù hợp, sẽ tìm trong toàn bộ lịch sử.
+• Ưu tiên bàn phím — phím mũi tên để di chuyển, Enter để mở, Alt+1–9 cho chín trang đầu. Giữ Alt để xem các con số.
+• Tìm kiếm từ thẻ mới — truy vấn được gửi tới công cụ tìm kiếm mặc định của trình duyệt.
+• Ghim và ẩn — ghim các trang quan trọng, ẩn những trang không cần (có hoàn tác).
+• Danh sách chặn — chặn từng tên miền hoặc mẫu ký tự đại diện.
+• Điều chỉnh linh hoạt — hiển thị 12–100 ô; xếp hạng theo tháng trước, năm trước hoặc mọi thời gian.
+• Giao diện sáng và tối — tự động, hoặc chọn sáng/tối.
+• Đồng hồ và lời chào, tùy chọn và có thể tắt.
+• 51 ngôn ngữ, dịch đầy đủ.
+• Tức thì — bảng xếp hạng làm mới ở chế độ nền, nên mọi thẻ mới đều mở ngay.
+
+RIÊNG TƯ NGAY TỪ THIẾT KẾ
+Lịch sử duyệt web chỉ được đọc trên thiết bị để xếp hạng trang web và không bao giờ được tải lên, bán hay chia sẻ. Không tài khoản. Không quảng cáo. Không phân tích. Không theo dõi.

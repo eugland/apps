@@ -1,0 +1,257 @@
+{
+  "am": {
+    "extName": "በብዛት የተጎበኙ እና ቅርብ: አዲስ ትር",
+    "extDescription": "የእርስዎን ከፍተኛ-N በብዛት ጥቅም ላይ የዋሉ ጣቢያዎችዎን የሚያሳይ አዲስ ትር፣ በአገር ውስጥ በድግግሞሽ ደረጃ የተሰጣቸው። ከመሳሪያዎ ምንም ነገር አይወጣም።",
+    "privacyLink": "የግላዊነት መመሪያ"
+  },
+  "ar": {
+    "extName": "الأكثر زيارة والأحدث: علامة تبويب جديدة",
+    "extDescription": "تبويب جديد يعرض المواقع الأكثر استخدامًا لديك، مرتبة محليًا حسب التكرار. لا شيء يغادر جهازك.",
+    "privacyLink": "سياسة الخصوصية"
+  },
+  "bg": {
+    "extName": "Най-посещавани и скорошни: Нов раздел",
+    "extDescription": "Лична нова страница с най-посещаваните ви сайтове, подредени по честота и скорошност. Всичко остава на устройството ви.",
+    "privacyLink": "Политика за поверителност"
+  },
+  "bn": {
+    "extName": "সর্বাধিক পরিদর্শিত ও সাম্প্রতিক: নতুন ট্যাব",
+    "extDescription": "ব্যক্তিগত নতুন ট্যাব: আপনার সবচেয়ে বেশি দেখা সাইটগুলো, কতবার ও কত সম্প্রতি দেখেছেন সে অনুযায়ী সাজানো। সব আপনার ডিভাইসেই থাকে।",
+    "privacyLink": "গোপনীয়তা নীতি"
+  },
+  "ca": {
+    "extName": "Més visitats i recents: Pestanya nova",
+    "extDescription": "Nova pestanya que mostra els teus llocs més utilitzats, classificats localment per freqüència. Res no surt del teu dispositiu.",
+    "privacyLink": "Política de privadesa"
+  },
+  "cs": {
+    "extName": "Nejnavštěvovanější a nedávné: Nová karta",
+    "extDescription": "Nová záložka ukazující vaše nejpoužívanější stránky, seřazené lokálně podle frekvence. Nic neopouští vaše zařízení.",
+    "privacyLink": "Zásady ochrany soukromí"
+  },
+  "da": {
+    "extName": "Mest besøgte og seneste: Nyt faneblad",
+    "extDescription": "Ny fane viser dine top-N mest brugte sider, rangeret lokalt efter frekvens. Intet forlader din enhed.",
+    "privacyLink": "Privatlivspolitik"
+  },
+  "de": {
+    "extName": "Meistbesucht & Kürzlich: Neuer Tab",
+    "extDescription": "Neuer Tab zeigt Ihre Top-N am häufigsten verwendeten Seiten, lokal nach Frecency sortiert. Nichts verlässt Ihr Gerät.",
+    "privacyLink": "Datenschutzerklärung"
+  },
+  "el": {
+    "extName": "Πιο δημοφιλή & Πρόσφατα: Νέα καρτέλα",
+    "extDescription": "Ιδιωτική νέα καρτέλα με τους πιο επισκέψιμους ιστότοπούς σας, κατά συχνότητα και πρόσφατη χρήση. Όλα μένουν στη συσκευή σας.",
+    "privacyLink": "Πολιτική απορρήτου"
+  },
+  "en": {
+    "extName": "Most Visited & Recent: New Tab",
+    "extDescription": "A private new tab that ranks your most visited sites by frequency and recency—all computed locally on your device.",
+    "privacyLink": "Privacy policy"
+  },
+  "es": {
+    "extName": "Más visitados y recientes: Pestaña nueva",
+    "extDescription": "Nueva pestaña que muestra tus sitios más usados, ordenados localmente por frecuencia. Nada sale de tu dispositivo.",
+    "privacyLink": "Política de privacidad"
+  },
+  "et": {
+    "extName": "Enimkülastatud & hiljutised: Uus kaart",
+    "extDescription": "Privaatne uus vaheleht: enim külastatud saidid, järjestatud sageduse ja värskuse järgi. Kõik jääb teie seadmesse.",
+    "privacyLink": "Privaatsuspoliitika"
+  },
+  "fa": {
+    "extName": "پربازدیدترین و اخیر: تب جدید",
+    "extDescription": "تب جدید خصوصی: سایت‌های پربازدید شما، مرتب‌شده بر اساس دفعات و تازگی بازدید. همه‌چیز روی دستگاه شما می‌ماند.",
+    "privacyLink": "سیاست حریم خصوصی"
+  },
+  "fi": {
+    "extName": "Eniten vieraillut: Uusi välilehti",
+    "extDescription": "Uusi välilehti näyttää eniten käyttämäsi sivustot, järjestettynä paikallisesti frecencyn mukaan. Mikään ei lähde laitteeltasi.",
+    "privacyLink": "Tietosuojakäytäntö"
+  },
+  "fil": {
+    "extName": "Pinakabinibisita & Kamakailan: Bagong Tab",
+    "extDescription": "Pribadong bagong tab: ang mga site na madalas mong bisitahin, ayon sa dalas at kamakailan. Nananatili ang lahat sa iyong device.",
+    "privacyLink": "Patakaran sa privacy"
+  },
+  "fr": {
+    "extName": "Les plus visités et récents : Nouvel onglet",
+    "extDescription": "Nouvel onglet affichant vos sites les plus utilisés, classés localement selon la frecency. Rien ne quitte votre appareil.",
+    "privacyLink": "Politique de confidentialité"
+  },
+  "gu": {
+    "extName": "સૌથી વધુ મુલાકાત & તાજેતરના: નવી ટૅબ",
+    "extDescription": "ખાનગી નવું ટૅબ: તમારી સૌથી વધુ મુલાકાત લીધેલી સાઇટ્સ, આવર્તન અને તાજેતરના ઉપયોગ મુજબ. બધું તમારા ઉપકરણ પર જ રહે છે.",
+    "privacyLink": "ગોપનીયતા નીતિ"
+  },
+  "he": {
+    "extName": "הנצפים והאחרונים: לשונית חדשה",
+    "extDescription": "כרטיסייה חדשה המציגה את האתרים שבהם אתה משתמש ביותר באופן מקומי, מסודרים לפי שכיחות. כלום לא עוזב את המכשיר שלך.",
+    "privacyLink": "מדיניות פרטיות"
+  },
+  "hi": {
+    "extName": "सर्वाधिक देखे गए और हाल के: नया टैब",
+    "extDescription": "निजी नया टैब: आपकी सबसे ज़्यादा देखी गई साइटें, बारंबारता और हाल के उपयोग के अनुसार। सब कुछ आपके डिवाइस पर ही रहता है।",
+    "privacyLink": "गोपनीयता नीति"
+  },
+  "hr": {
+    "extName": "Najposjećeniji i nedavni: Nova kartica",
+    "extDescription": "Privatna nova kartica: vaše najposjećenije stranice, poredane po učestalosti i nedavnosti. Sve ostaje na vašem uređaju.",
+    "privacyLink": "Pravila o privatnosti"
+  },
+  "hu": {
+    "extName": "Leglátogatottabb és legutóbbi: Új lap",
+    "extDescription": "Privát új lap: a leggyakrabban látogatott oldalaid gyakoriság és frissesség szerint. Minden az eszközödön marad.",
+    "privacyLink": "Adatvédelmi irányelvek"
+  },
+  "id": {
+    "extName": "Paling Dikunjungi & Terbaru: Tab Baru",
+    "extDescription": "Tab baru pribadi: situs yang paling sering Anda kunjungi, menurut frekuensi dan kebaruan. Semua tetap di perangkat Anda.",
+    "privacyLink": "Kebijakan privasi"
+  },
+  "it": {
+    "extName": "Più visitati e recenti: Nuova scheda",
+    "extDescription": "Nuova scheda privata: i siti che visiti di più, ordinati per frequenza e recenza. Tutto resta sul tuo dispositivo.",
+    "privacyLink": "Informativa sulla privacy"
+  },
+  "ja": {
+    "extName": "よく見る＆最近: 新しいタブ",
+    "extDescription": "最もよく使うサイトをローカルでフレセンシーに基づいてランキング表示する新しいタブ。何もデバイスから出ません。",
+    "privacyLink": "プライバシーポリシー"
+  },
+  "kn": {
+    "extName": "ಹೆಚ್ಚು ಭೇಟಿ & ಇತ್ತೀಚಿನ: ಹೊಸ ಟ್ಯಾಬ್",
+    "extDescription": "ಖಾಸಗಿ ಹೊಸ ಟ್ಯಾಬ್: ನೀವು ಹೆಚ್ಚು ಭೇಟಿ ನೀಡುವ ಸೈಟ್‌ಗಳು, ಆವರ್ತನ ಮತ್ತು ಇತ್ತೀಚಿನ ಬಳಕೆಯ ಪ್ರಕಾರ. ಎಲ್ಲವೂ ನಿಮ್ಮ ಸಾಧನದಲ್ಲೇ ಇರುತ್ತದೆ.",
+    "privacyLink": "ಗೌಪ್ಯತಾ ನೀತಿ"
+  },
+  "ko": {
+    "extName": "자주 방문 & 최근: 새 탭",
+    "extDescription": "가장 많이 사용한 사이트 상위-N을 로컬 프레센시 기준으로 순위 매겨 보여주는 새 탭. 어떤 데이터도 장치를 떠나지 않습니다.",
+    "privacyLink": "개인정보처리방침"
+  },
+  "lt": {
+    "extName": "Dažniausiai lankomi: Naujas skirtukas",
+    "extDescription": "Privatus naujas skirtukas: dažniausiai lankomos svetainės pagal dažnumą ir naujumą. Viskas lieka jūsų įrenginyje.",
+    "privacyLink": "Privatumo politika"
+  },
+  "lv": {
+    "extName": "Visbiežāk apmeklētās: Jauna cilne",
+    "extDescription": "Jauna cilne, kurā tiek rādītas jūsu visbiežāk izmantotās vietnes, sakārtotas lokāli pēc frecences. Nekas neatstāj jūsu ierīci.",
+    "privacyLink": "Konfidencialitātes politika"
+  },
+  "ml": {
+    "extName": "കൂടുതൽ സന്ദർശിച്ചവ: പുതിയ ടാബ്",
+    "extDescription": "സ്വകാര്യ പുതിയ ടാബ്: നിങ്ങൾ കൂടുതൽ സന്ദർശിക്കുന്ന സൈറ്റുകൾ, ആവൃത്തിയും പുതുമയും അനുസരിച്ച്. എല്ലാം നിങ്ങളുടെ ഉപകരണത്തിൽ തന്നെ.",
+    "privacyLink": "സ്വകാര്യതാ നയം"
+  },
+  "mr": {
+    "extName": "सर्वाधिक भेट दिलेले व अलीकडील: नवीन टॅब",
+    "extDescription": "आपल्या टॉप-एन सर्वाधिक वापरल्या गेलेल्या साइट्ससह नवीन टॅब, स्थानिक पातळीवर फ्रीकेंसीनुसार क्रमित. काहीही आपला डिव्हाइस सोडत नाही.",
+    "privacyLink": "गोपनीयता धोरण"
+  },
+  "ms": {
+    "extName": "Paling Dilawati & Terkini: Tab Baharu",
+    "extDescription": "Tab baharu peribadi: laman yang paling kerap anda lawati, mengikut kekerapan dan masa terkini. Semuanya kekal pada peranti anda.",
+    "privacyLink": "Dasar privasi"
+  },
+  "nl": {
+    "extName": "Meest bezocht & Recent: Nieuw tabblad",
+    "extDescription": "Nieuw tabblad dat uw top-N meest gebruikte sites toont, lokaal gerangschikt op frecency. Niets verlaat uw apparaat.",
+    "privacyLink": "Privacybeleid"
+  },
+  "no": {
+    "extName": "Mest besøkte og nylige: Ny fane",
+    "extDescription": "Ny fane som viser dine topp-N mest brukte nettsteder, rangert lokalt etter frekvens. Ingenting forlater enheten din.",
+    "privacyLink": "Personvernerklæring"
+  },
+  "pl": {
+    "extName": "Najczęściej odwiedzane: Nowa karta",
+    "extDescription": "Prywatna nowa karta: najczęściej odwiedzane strony według częstotliwości i świeżości. Wszystko zostaje na Twoim urządzeniu.",
+    "privacyLink": "Polityka prywatności"
+  },
+  "pt_BR": {
+    "extName": "Mais visitados e recentes: Nova aba",
+    "extDescription": "Nova aba mostrando seus sites mais usados, classificados localmente por frequência. Nada sai do seu dispositivo.",
+    "privacyLink": "Política de privacidade"
+  },
+  "pt_PT": {
+    "extName": "Mais visitados e recentes: Novo separador",
+    "extDescription": "Nova aba mostrando os seus sites mais usados, classificados localmente por frequência. Nada sai do seu dispositivo.",
+    "privacyLink": "Política de privacidade"
+  },
+  "ro": {
+    "extName": "Cele mai vizitate și recente: Filă nouă",
+    "extDescription": "Filă nouă care afișează site-urile tale top-N cele mai utilizate, clasate local după frecvență. Nimic nu părăsește dispozitivul tău.",
+    "privacyLink": "Politică de confidențialitate"
+  },
+  "ru": {
+    "extName": "Часто посещаемые и недавние: Новая вкладка",
+    "extDescription": "Приватная новая вкладка: самые посещаемые сайты по частоте и давности визитов. Всё остаётся на вашем устройстве.",
+    "privacyLink": "Политика конфиденциальности"
+  },
+  "sk": {
+    "extName": "Najnavštevovanejšie a nedávne: Nová karta",
+    "extDescription": "Nová karta zobrazuje vaše top-N najčastejšie používané stránky, zoradené lokálne podľa frekvencie. Nič neopúšťa vaše zariadenie.",
+    "privacyLink": "Zásady ochrany súkromia"
+  },
+  "sl": {
+    "extName": "Najpogosteje obiskani: Nov zavihek",
+    "extDescription": "Nova kartica prikazuje vaše najbolj uporabljane strani, razvrščene lokalno po frekvenci in svežini. Nič ne zapusti vaše naprave.",
+    "privacyLink": "Pravilnik o zasebnosti"
+  },
+  "sr": {
+    "extName": "Најпосећенији и недавни: Нова картица",
+    "extDescription": "Нова картица која приказује ваших топ-Н најчешће коришћених сајтова, рангирано локално по фреквенцији. Ништа не напушта ваш уређај.",
+    "privacyLink": "Политика приватности"
+  },
+  "sv": {
+    "extName": "Mest besökta & Senaste: Ny flik",
+    "extDescription": "Ny flik som visar dina topp-N mest använda webbplatser, rankade lokalt efter frekvens. Ingenting lämnar din enhet.",
+    "privacyLink": "Integritetspolicy"
+  },
+  "sw": {
+    "extName": "Zinazotembelewa zaidi: Kichupo kipya",
+    "extDescription": "Kichupo kipya cha faragha: tovuti unazotembelea zaidi, kwa marudio na upya. Kila kitu kinabaki kwenye kifaa chako.",
+    "privacyLink": "Sera ya faragha"
+  },
+  "ta": {
+    "extName": "அதிகம் பார்வையிட்டவை: புதிய தாவல்",
+    "extDescription": "தனிப்பட்ட புதிய தாவல்: நீங்கள் அதிகம் பார்க்கும் தளங்கள், அடிக்கடி மற்றும் சமீபத்திய பயன்பாட்டின்படி. அனைத்தும் உங்கள் சாதனத்திலேயே.",
+    "privacyLink": "தனியுரிமைக் கொள்கை"
+  },
+  "te": {
+    "extName": "ఎక్కువగా సందర్శించినవి: కొత్త ట్యాబ్",
+    "extDescription": "ప్రైవేట్ కొత్త ట్యాబ్: మీరు ఎక్కువగా సందర్శించే సైట్‌లు, తరచుదనం మరియు ఇటీవలి వాడకం ప్రకారం. అంతా మీ పరికరంలోనే ఉంటుంది.",
+    "privacyLink": "గోప్యతా విధానం"
+  },
+  "th": {
+    "extName": "เข้าชมบ่อยและล่าสุด: แท็บใหม่",
+    "extDescription": "แท็บใหม่แสดงเว็บไซต์ที่คุณใช้บ่อยอันดับต้นๆ จัดอันดับภายในเครื่องโดยความถี่และความสดใส ไม่มีอะไรออกจากอุปกรณ์ของคุณ",
+    "privacyLink": "นโยบายความเป็นส่วนตัว"
+  },
+  "tr": {
+    "extName": "En Çok Ziyaret Edilen: Yeni Sekme",
+    "extDescription": "En çok kullanılan sitelerinizin yerel olarak frecency sırasına göre listelendiği yeni sekme. Hiçbir şey cihazınızdan çıkmaz.",
+    "privacyLink": "Gizlilik politikası"
+  },
+  "uk": {
+    "extName": "Найвідвідуваніші та нещодавні: Нова вкладка",
+    "extDescription": "Приватна нова вкладка: найвідвідуваніші сайти за частотою та свіжістю. Усе залишається на вашому пристрої.",
+    "privacyLink": "Політика конфіденційності"
+  },
+  "vi": {
+    "extName": "Truy cập nhiều & Gần đây: Tab mới",
+    "extDescription": "Tab mới hiển thị các trang web bạn sử dụng nhiều nhất, xếp hạng cục bộ theo frecency. Không gì rời khỏi thiết bị của bạn.",
+    "privacyLink": "Chính sách bảo mật"
+  },
+  "zh_CN": {
+    "extName": "最常访问和最近: 新标签页",
+    "extDescription": "新标签页展示你最常访问的网站，按 frecency（近期+频率）在本地排序。数据不会离开你的设备。",
+    "privacyLink": "隐私政策"
+  },
+  "zh_TW": {
+    "extName": "最常造訪與最近: 新分頁",
+    "extDescription": "新分頁顯示你最常使用的前 N 個網站，按使用頻率和最近使用程度在本地排序。資料不會離開你的裝置。",
+    "privacyLink": "隱私權政策"
+  }
+}

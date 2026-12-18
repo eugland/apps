@@ -1,0 +1,18 @@
+A(z) Leglátogatottabb és legutóbbi: Új lap az új lap oldalát egy letisztult rácsra cseréli, amelyben azok az oldalak vannak, amelyeket valóban használsz — automatikusan rangsorolva aszerint, hogy milyen gyakran ÉS milyen nemrég látogattad őket (frecency). Nincs kézi beállítás, nincsenek hírfolyamok, nincs zsúfoltság. Minden helyben, az eszközödön számolódik; az előzményeid soha nem hagyják el a böngészőt.
+
+FUNKCIÓK
+• Automatikus rangsor — a leggyakrabban és legutóbb használt oldalak kerülnek felülre.
+• Rangsorolási módok — válts a Leggyakrabban használt, Leglátogatottabb és Legutóbbi között.
+• Szűrés gépeléssel — kezdj gépelni, és a rács azonnal szűkül; ha semmi sem egyezik, a teljes előzményben keres.
+• Billentyűzet először — nyilakkal mozoghatsz, Enterrel nyithatsz meg, Alt+1–9 az első kilenc oldalhoz. Tartsd lenyomva az Alt billentyűt a számok megjelenítéséhez.
+• Keresés az új lapról — a keresések a böngésző alapértelmezett keresőjéhez kerülnek.
+• Rögzítés és elrejtés — rögzítsd a fontos oldalakat, rejtsd el a feleslegeseket (visszavonással).
+• Tiltólista — tilts le egyes domaineket vagy helyettesítő karakteres mintákat.
+• Rugalmas beállítások — 12–100 csempe megjelenítése; rangsor az elmúlt hónap, év vagy a teljes idő alapján.
+• Világos és sötét téma — automatikus, vagy kényszerített világos/sötét.
+• Óra és üdvözlés, opcionális és kikapcsolható.
+• 51 nyelv, teljes fordítással.
+• Azonnali — a rangsor a háttérben frissül, így minden új lap azonnal megnyílik.
+
+ALAPBÓL ADATVÉDŐ
+A böngészési előzményeidet csak helyben olvassa az oldalak rangsorolásához, és soha nem tölti fel, nem adja el és nem osztja meg. Nincs fiók. Nincs hirdetés. Nincs analitika. Nincs követés.

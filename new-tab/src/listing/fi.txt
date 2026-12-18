@@ -1,0 +1,18 @@
+Eniten vieraillut: Uusi välilehti korvaa uuden välilehden selkeällä ruudukolla sivustoista, joita oikeasti käytät — automaattisesti järjestettynä sen mukaan, kuinka usein JA kuinka äskettäin käyt niillä (frecency). Ei manuaalista asetusta, ei syötteitä, ei sotkua. Kaikki lasketaan paikallisesti laitteellasi; historiasi ei koskaan poistu selaimesta.
+
+OMINAISUUDET
+• Automaattinen järjestys — eniten käytetyt ja viimeksi käydyt sivustot nousevat ylös.
+• Järjestystilat — vaihda tilojen Eniten käytetyt, Eniten käydyt ja Viimeisimmät välillä.
+• Suodatus kirjoittamalla — aloita kirjoittaminen, niin ruudukko rajautuu heti; jos mikään ei täsmää, haetaan koko historiasta.
+• Näppäimistö edellä — nuolinäppäimillä liikutaan, Enter avaa, Alt+1–9 avaa ensimmäiset yhdeksän. Pidä Alt pohjassa nähdäksesi numerot.
+• Haku uudesta välilehdestä — haut menevät selaimesi oletushakukoneeseen.
+• Kiinnitä ja piilota — kiinnitä tärkeät sivustot, piilota tarpeettomat (kumoamismahdollisuudella).
+• Estolista — estä yksittäisiä verkkotunnuksia tai jokerimerkkikuvioita.
+• Joustavat asetukset — näytä 12–100 ruutua; järjestä viime kuukauden, vuoden tai koko ajan mukaan.
+• Vaalea ja tumma teema — automaattinen tai pakotettu vaalea/tumma.
+• Kello ja tervehdys, valinnaisia ja poistettavissa.
+• 51 kieltä, täysin käännetty.
+• Välitön — järjestys päivittyy taustalla, joten jokainen uusi välilehti avautuu heti.
+
+YKSITYINEN LÄHTÖKOHTAISESTI
+Selaushistoriasi luetaan vain paikallisesti sivustojen järjestämiseen, eikä sitä koskaan ladata palvelimelle, myydä tai jaeta. Ei tilejä. Ei mainoksia. Ei analytiikkaa. Ei seurantaa.
