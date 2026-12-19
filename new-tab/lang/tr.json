@@ -8,7 +8,7 @@
   "cta": "Chrome'a ekle",
   "demo": "Nasıl çalıştığını görün",
   "featuresTitle": "ÖZELLİKLER",
-  "features": [
+  "tour": [
     {
       "title": "Otomatik sıralama",
       "body": "en çok ve en son kullandığınız siteler en üste çıkar."
@@ -18,20 +18,26 @@
       "body": "En çok kullanılan, En çok ziyaret edilen ve Son kullanılan arasında geçiş yapın."
     },
     {
-      "title": "Yazarak filtreleme",
-      "body": "yazmaya başlayın, ızgara anında daralsın; eşleşme yoksa tüm geçmişinizde arama yapılır."
-    },
-    {
       "title": "Önce klavye",
       "body": "hareket için ok tuşları, açmak için Enter, ilk dokuz site için Alt+1–9. Numaraları görmek için Alt tuşunu basılı tutun."
     },
     {
-      "title": "Yeni sekmeden arama",
-      "body": "sorgular tarayıcınızın varsayılan arama motoruna gider."
-    },
-    {
       "title": "Sabitle ve gizle",
       "body": "önemli siteleri sabitleyin, istemediklerinizi gizleyin (geri alınabilir)."
+    },
+    {
+      "title": "Açık ve koyu tema",
+      "body": "otomatik ya da açık/koyu seçin."
+    }
+  ],
+  "features": [
+    {
+      "title": "Yazarak filtreleme",
+      "body": "yazmaya başlayın, ızgara anında daralsın; eşleşme yoksa tüm geçmişinizde arama yapılır."
+    },
+    {
+      "title": "Yeni sekmeden arama",
+      "body": "sorgular tarayıcınızın varsayılan arama motoruna gider."
     },
     {
       "title": "Engelleme listesi",
@@ -40,10 +46,6 @@
     {
       "title": "Esnek ayarlar",
       "body": "12–100 kutucuk gösterin; son ay, son yıl veya tüm zamanlara göre sıralayın."
-    },
-    {
-      "title": "Açık ve koyu tema",
-      "body": "otomatik ya da açık/koyu seçin."
     },
     {
       "title": "Saat ve karşılama mesajı, isteğe bağlı ve kapatılabilir.",
@@ -58,7 +60,6 @@
       "body": "sıralama arka planda yenilenir, böylece her yeni sekme hemen açılır."
     }
   ],
-  "shots": "Ekran görüntüleri",
   "captions": [
     "Otomatik sıralama — en çok ve en son kullandığınız siteler en üste çıkar.",
     "Sıralama modları — En çok kullanılan, En çok ziyaret edilen ve Son kullanılan arasında geçiş yapın.",

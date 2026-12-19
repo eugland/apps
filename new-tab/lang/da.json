@@ -8,7 +8,7 @@
   "cta": "Føj til Chrome",
   "demo": "Se den i aktion",
   "featuresTitle": "FUNKTIONER",
-  "features": [
+  "tour": [
     {
       "title": "Automatisk rangering",
       "body": "dine mest brugte og senest besøgte websteder kommer øverst."
@@ -18,20 +18,26 @@
       "body": "skift mellem Mest brugt, Mest besøgt og Seneste."
     },
     {
-      "title": "Filtrér ved at skrive",
-      "body": "begynd at skrive, og gitteret indsnævres med det samme; hvis intet matcher, søges der i hele historikken."
-    },
-    {
       "title": "Tastaturet først",
       "body": "piletaster for at flytte, Enter for at åbne, Alt+1–9 for de første ni. Hold Alt nede for at se numrene."
     },
     {
-      "title": "Søg fra den nye fane",
-      "body": "søgninger går til browserens standardsøgemaskine."
-    },
-    {
       "title": "Fastgør og skjul",
       "body": "fastgør de vigtige websteder, skjul dem, du ikke vil se (med fortryd)."
+    },
+    {
+      "title": "Lyst og mørkt tema",
+      "body": "automatisk, eller vælg lyst/mørkt."
+    }
+  ],
+  "features": [
+    {
+      "title": "Filtrér ved at skrive",
+      "body": "begynd at skrive, og gitteret indsnævres med det samme; hvis intet matcher, søges der i hele historikken."
+    },
+    {
+      "title": "Søg fra den nye fane",
+      "body": "søgninger går til browserens standardsøgemaskine."
     },
     {
       "title": "Blokeringsliste",
@@ -40,10 +46,6 @@
     {
       "title": "Fleksible indstillinger",
       "body": "vis 12–100 felter; rangér efter seneste måned, år eller hele tiden."
-    },
-    {
-      "title": "Lyst og mørkt tema",
-      "body": "automatisk, eller vælg lyst/mørkt."
     },
     {
       "title": "Ur og hilsen, valgfrie og kan slås fra.",
@@ -58,7 +60,6 @@
       "body": "rangeringen opdateres i baggrunden, så hver ny fane åbner med det samme."
     }
   ],
-  "shots": "Skærmbilleder",
   "captions": [
     "Automatisk rangering — dine mest brugte og senest besøgte websteder kommer øverst.",
     "Rangeringstilstande — skift mellem Mest brugt, Mest besøgt og Seneste.",

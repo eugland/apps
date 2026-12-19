@@ -8,7 +8,7 @@
   "cta": "Toevoegen aan Chrome",
   "demo": "Bekijk het in actie",
   "featuresTitle": "FUNCTIES",
-  "features": [
+  "tour": [
     {
       "title": "Automatische rangschikking",
       "body": "je meest gebruikte en meest recente sites komen bovenaan."
@@ -18,20 +18,26 @@
       "body": "wissel tussen Meest gebruikt, Meest bezocht en Recent."
     },
     {
-      "title": "Filteren tijdens typen",
-      "body": "begin te typen en het raster wordt meteen kleiner; als niets overeenkomt, wordt je hele geschiedenis doorzocht."
-    },
-    {
       "title": "Toetsenbord eerst",
       "body": "pijltjestoetsen om te bewegen, Enter om te openen, Alt+1–9 voor de eerste negen. Houd Alt ingedrukt om de nummers te zien."
     },
     {
-      "title": "Zoeken vanaf het nieuwe tabblad",
-      "body": "zoekopdrachten gaan naar de standaardzoekmachine van je browser."
-    },
-    {
       "title": "Vastzetten en verbergen",
       "body": "zet belangrijke sites vast, verberg wat je niet wilt zien (met ongedaan maken)."
+    },
+    {
+      "title": "Licht en donker thema",
+      "body": "automatisch, of kies licht/donker."
+    }
+  ],
+  "features": [
+    {
+      "title": "Filteren tijdens typen",
+      "body": "begin te typen en het raster wordt meteen kleiner; als niets overeenkomt, wordt je hele geschiedenis doorzocht."
+    },
+    {
+      "title": "Zoeken vanaf het nieuwe tabblad",
+      "body": "zoekopdrachten gaan naar de standaardzoekmachine van je browser."
     },
     {
       "title": "Blokkeerlijst",
@@ -40,10 +46,6 @@
     {
       "title": "Flexibele instellingen",
       "body": "toon 12–100 tegels; rangschik op de afgelopen maand, het afgelopen jaar of alle tijd."
-    },
-    {
-      "title": "Licht en donker thema",
-      "body": "automatisch, of kies licht/donker."
     },
     {
       "title": "Klok en begroeting, optioneel en uit te zetten.",
@@ -58,7 +60,6 @@
       "body": "de rangschikking wordt op de achtergrond ververst, dus elk nieuw tabblad opent meteen."
     }
   ],
-  "shots": "Screenshots",
   "captions": [
     "Automatische rangschikking — je meest gebruikte en meest recente sites komen bovenaan.",
     "Rangschikmodi — wissel tussen Meest gebruikt, Meest bezocht en Recent.",

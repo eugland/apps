@@ -8,7 +8,7 @@
   "cta": "Pridėti prie „Chrome“",
   "demo": "Pažiūrėkite, kaip veikia",
   "featuresTitle": "FUNKCIJOS",
-  "features": [
+  "tour": [
     {
       "title": "Automatinis reitingavimas",
       "body": "dažniausiai ir neseniai naudotos svetainės iškyla į viršų."
@@ -18,20 +18,26 @@
       "body": "perjunkite tarp „Dažniausiai naudojamos“, „Dažniausiai lankomos“ ir „Naujausios“."
     },
     {
-      "title": "Filtravimas rašant",
-      "body": "pradėkite rašyti ir tinklelis iškart susiaurėja; jei niekas neatitinka, ieškoma visoje istorijoje."
-    },
-    {
       "title": "Pirmiausia klaviatūra",
       "body": "rodyklėmis judama, Enter atidaro, Alt+1–9 atidaro pirmąsias devynias. Laikykite Alt, kad pamatytumėte numerius."
     },
     {
-      "title": "Paieška iš naujo skirtuko",
-      "body": "užklausos siunčiamos į numatytąjį naršyklės paieškos variklį."
-    },
-    {
       "title": "Prisegimas ir slėpimas",
       "body": "prisekite svarbias svetaines, paslėpkite nereikalingas (su anuliavimu)."
+    },
+    {
+      "title": "Šviesi ir tamsi tema",
+      "body": "automatiškai arba pasirinkite šviesią/tamsią."
+    }
+  ],
+  "features": [
+    {
+      "title": "Filtravimas rašant",
+      "body": "pradėkite rašyti ir tinklelis iškart susiaurėja; jei niekas neatitinka, ieškoma visoje istorijoje."
+    },
+    {
+      "title": "Paieška iš naujo skirtuko",
+      "body": "užklausos siunčiamos į numatytąjį naršyklės paieškos variklį."
     },
     {
       "title": "Blokuojamųjų sąrašas",
@@ -40,10 +46,6 @@
     {
       "title": "Lankstūs nustatymai",
       "body": "rodykite 12–100 plytelių; reitinguokite pagal paskutinį mėnesį, metus ar visą laiką."
-    },
-    {
-      "title": "Šviesi ir tamsi tema",
-      "body": "automatiškai arba pasirinkite šviesią/tamsią."
     },
     {
       "title": "Laikrodis ir pasisveikinimas",
@@ -58,7 +60,6 @@
       "body": "reitingas atnaujinamas fone, todėl kiekvienas naujas skirtukas atsidaro iškart."
     }
   ],
-  "shots": "Ekrano kopijos",
   "captions": [
     "Automatinis reitingavimas — dažniausiai ir neseniai naudotos svetainės iškyla į viršų.",
     "Reitingavimo režimai — perjunkite tarp „Dažniausiai naudojamos“, „Dažniausiai lankomos“ ir „Naujausios“.",

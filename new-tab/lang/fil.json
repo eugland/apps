@@ -8,7 +8,7 @@
   "cta": "Idagdag sa Chrome",
   "demo": "Panoorin itong gumagana",
   "featuresTitle": "MGA FEATURE",
-  "features": [
+  "tour": [
     {
       "title": "Awtomatikong ranggo",
       "body": "umaakyat sa itaas ang mga site na pinakamadalas at pinakabagong ginamit mo."
@@ -18,20 +18,26 @@
       "body": "lumipat sa Pinakaginagamit, Pinakabinibisita, at Kamakailan."
     },
     {
-      "title": "Mag-type para mag-filter",
-      "body": "magsimulang mag-type at agad na kikitid ang grid; kung walang tugma, hahanapin nito ang buong history mo."
-    },
-    {
       "title": "Keyboard muna",
       "body": "mga arrow key para gumalaw, Enter para buksan, Alt+1–9 para sa unang siyam. I-hold ang Alt para makita ang mga numero."
     },
     {
-      "title": "Maghanap mula sa new tab",
-      "body": "napupunta ang mga query sa default na search engine ng browser mo."
-    },
-    {
       "title": "I-pin at itago",
       "body": "i-pin ang mahahalagang site, itago ang hindi mo kailangan (may undo)."
+    },
+    {
+      "title": "Light at dark na tema",
+      "body": "awtomatiko, o piliin ang light/dark."
+    }
+  ],
+  "features": [
+    {
+      "title": "Mag-type para mag-filter",
+      "body": "magsimulang mag-type at agad na kikitid ang grid; kung walang tugma, hahanapin nito ang buong history mo."
+    },
+    {
+      "title": "Maghanap mula sa new tab",
+      "body": "napupunta ang mga query sa default na search engine ng browser mo."
     },
     {
       "title": "Blocklist",
@@ -40,10 +46,6 @@
     {
       "title": "Flexible na kontrol",
       "body": "magpakita ng 12–100 tile; iranggo ayon sa nakaraang buwan, taon, o lahat ng panahon."
-    },
-    {
-      "title": "Light at dark na tema",
-      "body": "awtomatiko, o piliin ang light/dark."
     },
     {
       "title": "Orasan at pagbati, opsyonal at puwedeng i-off.",
@@ -58,7 +60,6 @@
       "body": "nire-refresh ang ranggo sa background, kaya agad na bumubukas ang bawat bagong tab."
     }
   ],
-  "shots": "Mga screenshot",
   "captions": [
     "Awtomatikong ranggo — umaakyat sa itaas ang mga site na pinakamadalas at pinakabagong ginamit mo.",
     "Mga mode ng ranggo — lumipat sa Pinakaginagamit, Pinakabinibisita, at Kamakailan.",

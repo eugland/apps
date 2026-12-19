@@ -8,7 +8,7 @@
   "cta": "Dodaj u Chrome",
   "demo": "Pogledajte kako radi",
   "featuresTitle": "ZNAČAJKE",
-  "features": [
+  "tour": [
     {
       "title": "Automatsko rangiranje",
       "body": "najkorištenije i najnovije stranice penju se na vrh."
@@ -18,20 +18,26 @@
       "body": "prebacujte između Najkorištenije, Najposjećenije i Nedavno."
     },
     {
-      "title": "Filtriranje tipkanjem",
-      "body": "počnite tipkati i mreža se odmah suzi; ako ništa ne odgovara, pretražuje se cijela povijest."
-    },
-    {
       "title": "Tipkovnica na prvom mjestu",
       "body": "strelice za kretanje, Enter za otvaranje, Alt+1–9 za prvih devet. Držite Alt da vidite brojeve."
     },
     {
-      "title": "Pretraživanje iz nove kartice",
-      "body": "upiti idu zadanoj tražilici vašeg preglednika."
-    },
-    {
       "title": "Prikvači i sakrij",
       "body": "prikvačite važne stranice, sakrijte nepotrebne (s poništavanjem)."
+    },
+    {
+      "title": "Svijetla i tamna tema",
+      "body": "automatski ili prisilno svijetla/tamna."
+    }
+  ],
+  "features": [
+    {
+      "title": "Filtriranje tipkanjem",
+      "body": "počnite tipkati i mreža se odmah suzi; ako ništa ne odgovara, pretražuje se cijela povijest."
+    },
+    {
+      "title": "Pretraživanje iz nove kartice",
+      "body": "upiti idu zadanoj tražilici vašeg preglednika."
     },
     {
       "title": "Popis blokiranih",
@@ -40,10 +46,6 @@
     {
       "title": "Fleksibilne postavke",
       "body": "prikažite 12–100 pločica; rangirajte po zadnjem mjesecu, godini ili cijelom razdoblju."
-    },
-    {
-      "title": "Svijetla i tamna tema",
-      "body": "automatski ili prisilno svijetla/tamna."
     },
     {
       "title": "Sat i pozdrav, neobavezni i mogu se isključiti.",
@@ -58,7 +60,6 @@
       "body": "rangiranje se osvježava u pozadini, pa se svaka nova kartica odmah otvara."
     }
   ],
-  "shots": "Snimke zaslona",
   "captions": [
     "Automatsko rangiranje — najkorištenije i najnovije stranice penju se na vrh.",
     "Načini rangiranja — prebacujte između Najkorištenije, Najposjećenije i Nedavno.",

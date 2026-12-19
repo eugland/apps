@@ -8,7 +8,7 @@
   "cta": "Zu Chrome hinzufügen",
   "demo": "In Aktion ansehen",
   "featuresTitle": "FUNKTIONEN",
-  "features": [
+  "tour": [
     {
       "title": "Automatisches Ranking",
       "body": "Ihre meistgenutzten und zuletzt besuchten Websites rücken nach oben."
@@ -18,20 +18,26 @@
       "body": "wechseln Sie zwischen „Meistgenutzt“, „Meistbesucht“ und „Zuletzt“."
     },
     {
-      "title": "Filtern beim Tippen",
-      "body": "einfach lostippen, und das Raster wird sofort eingegrenzt; passt nichts, wird der gesamte Verlauf durchsucht."
-    },
-    {
       "title": "Tastatur zuerst",
       "body": "Pfeiltasten zum Bewegen, Enter zum Öffnen, Alt+1–9 für die ersten neun. Halten Sie Alt gedrückt, um die Nummern zu sehen."
     },
     {
-      "title": "Suche direkt im neuen Tab",
-      "body": "Anfragen gehen an die Standardsuchmaschine Ihres Browsers."
-    },
-    {
       "title": "Anheften & ausblenden",
       "body": "heften Sie wichtige Websites an, blenden Sie unerwünschte aus (mit Rückgängig)."
+    },
+    {
+      "title": "Helles & dunkles Design",
+      "body": "automatisch oder fest hell/dunkel."
+    }
+  ],
+  "features": [
+    {
+      "title": "Filtern beim Tippen",
+      "body": "einfach lostippen, und das Raster wird sofort eingegrenzt; passt nichts, wird der gesamte Verlauf durchsucht."
+    },
+    {
+      "title": "Suche direkt im neuen Tab",
+      "body": "Anfragen gehen an die Standardsuchmaschine Ihres Browsers."
     },
     {
       "title": "Sperrliste",
@@ -40,10 +46,6 @@
     {
       "title": "Flexible Einstellungen",
       "body": "12–100 Kacheln anzeigen; nach letztem Monat, Jahr oder gesamter Zeit sortieren."
-    },
-    {
-      "title": "Helles & dunkles Design",
-      "body": "automatisch oder fest hell/dunkel."
     },
     {
       "title": "Uhr und Begrüßung, optional und abschaltbar.",
@@ -58,7 +60,6 @@
       "body": "das Ranking wird im Hintergrund aktualisiert, sodass jeder neue Tab sofort öffnet."
     }
   ],
-  "shots": "Screenshots",
   "captions": [
     "Automatisches Ranking — Ihre meistgenutzten und zuletzt besuchten Websites rücken nach oben.",
     "Ranking-Modi — wechseln Sie zwischen „Meistgenutzt“, „Meistbesucht“ und „Zuletzt“.",

@@ -8,7 +8,7 @@
   "cta": "Hozzáadás a Chrome-hoz",
   "demo": "Nézze meg működés közben",
   "featuresTitle": "FUNKCIÓK",
-  "features": [
+  "tour": [
     {
       "title": "Automatikus rangsor",
       "body": "a leggyakrabban és legutóbb használt oldalak kerülnek felülre."
@@ -18,20 +18,26 @@
       "body": "válts a Leggyakrabban használt, Leglátogatottabb és Legutóbbi között."
     },
     {
-      "title": "Szűrés gépeléssel",
-      "body": "kezdj gépelni, és a rács azonnal szűkül; ha semmi sem egyezik, a teljes előzményben keres."
-    },
-    {
       "title": "Billentyűzet először",
       "body": "nyilakkal mozoghatsz, Enterrel nyithatsz meg, Alt+1–9 az első kilenc oldalhoz. Tartsd lenyomva az Alt billentyűt a számok megjelenítéséhez."
     },
     {
-      "title": "Keresés az új lapról",
-      "body": "a keresések a böngésző alapértelmezett keresőjéhez kerülnek."
-    },
-    {
       "title": "Rögzítés és elrejtés",
       "body": "rögzítsd a fontos oldalakat, rejtsd el a feleslegeseket (visszavonással)."
+    },
+    {
+      "title": "Világos és sötét téma",
+      "body": "automatikus, vagy kényszerített világos/sötét."
+    }
+  ],
+  "features": [
+    {
+      "title": "Szűrés gépeléssel",
+      "body": "kezdj gépelni, és a rács azonnal szűkül; ha semmi sem egyezik, a teljes előzményben keres."
+    },
+    {
+      "title": "Keresés az új lapról",
+      "body": "a keresések a böngésző alapértelmezett keresőjéhez kerülnek."
     },
     {
       "title": "Tiltólista",
@@ -40,10 +46,6 @@
     {
       "title": "Rugalmas beállítások",
       "body": "12–100 csempe megjelenítése; rangsor az elmúlt hónap, év vagy a teljes idő alapján."
-    },
-    {
-      "title": "Világos és sötét téma",
-      "body": "automatikus, vagy kényszerített világos/sötét."
     },
     {
       "title": "Óra és üdvözlés, opcionális és kikapcsolható.",
@@ -58,7 +60,6 @@
       "body": "a rangsor a háttérben frissül, így minden új lap azonnal megnyílik."
     }
   ],
-  "shots": "Képernyőképek",
   "captions": [
     "Automatikus rangsor — a leggyakrabban és legutóbb használt oldalak kerülnek felülre.",
     "Rangsorolási módok — válts a Leggyakrabban használt, Leglátogatottabb és Legutóbbi között.",

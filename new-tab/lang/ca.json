@@ -8,7 +8,7 @@
   "cta": "Afegeix a Chrome",
   "demo": "Mireu-lo en acció",
   "featuresTitle": "FUNCIONS",
-  "features": [
+  "tour": [
     {
       "title": "Classificació automàtica",
       "body": "els llocs que més fas servir i els més recents pugen a dalt de tot."
@@ -18,20 +18,26 @@
       "body": "canvia entre Més utilitzats, Més visitats i Recents."
     },
     {
-      "title": "Filtre en escriure",
-      "body": "comença a escriure i la graella es redueix a l'instant; si no hi ha coincidències, cerca a tot l'historial."
-    },
-    {
       "title": "Primer el teclat",
       "body": "fletxes per moure't, Retorn per obrir, Alt+1–9 per als nou primers. Mantén premuda Alt per veure els números."
     },
     {
-      "title": "Cerca des de la pestanya nova",
-      "body": "les consultes van al cercador predeterminat del navegador."
-    },
-    {
       "title": "Fixa i amaga",
       "body": "fixa els llocs importants i amaga els que no vols (amb desfer)."
+    },
+    {
+      "title": "Tema clar i fosc",
+      "body": "automàtic, o força clar/fosc."
+    }
+  ],
+  "features": [
+    {
+      "title": "Filtre en escriure",
+      "body": "comença a escriure i la graella es redueix a l'instant; si no hi ha coincidències, cerca a tot l'historial."
+    },
+    {
+      "title": "Cerca des de la pestanya nova",
+      "body": "les consultes van al cercador predeterminat del navegador."
     },
     {
       "title": "Llista de bloqueig",
@@ -40,10 +46,6 @@
     {
       "title": "Controls flexibles",
       "body": "mostra entre 12 i 100 mosaics; classifica per l'últim mes, l'últim any o tot el temps."
-    },
-    {
-      "title": "Tema clar i fosc",
-      "body": "automàtic, o força clar/fosc."
     },
     {
       "title": "Rellotge i salutació, opcionals i desactivables.",
@@ -58,7 +60,6 @@
       "body": "la classificació s'actualitza en segon pla, així cada pestanya nova s'obre a l'instant."
     }
   ],
-  "shots": "Captures de pantalla",
   "captions": [
     "Classificació automàtica — els llocs que més fas servir i els més recents pugen a dalt de tot.",
     "Modes de classificació — canvia entre Més utilitzats, Més visitats i Recents.",

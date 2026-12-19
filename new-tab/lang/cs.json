@@ -8,7 +8,7 @@
   "cta": "Přidat do Chromu",
   "demo": "Podívejte se, jak funguje",
   "featuresTitle": "FUNKCE",
-  "features": [
+  "tour": [
     {
       "title": "Automatické řazení",
       "body": "nejpoužívanější a nejnovější weby se dostanou nahoru."
@@ -18,20 +18,26 @@
       "body": "přepínejte mezi Nejpoužívanější, Nejnavštěvovanější a Nedávné."
     },
     {
-      "title": "Filtrování psaním",
-      "body": "začněte psát a mřížka se okamžitě zúží; když nic neodpovídá, prohledá se celá historie."
-    },
-    {
       "title": "Klávesnice na prvním místě",
       "body": "šipkami se pohybujete, Enter otevírá, Alt+1–9 otevře prvních devět. Podržením Alt zobrazíte čísla."
     },
     {
-      "title": "Vyhledávání z nové karty",
-      "body": "dotazy jdou do výchozího vyhledávače prohlížeče."
-    },
-    {
       "title": "Připnutí a skrytí",
       "body": "připněte důležité weby, skryjte nepotřebné (s možností vrátit zpět)."
+    },
+    {
+      "title": "Světlý a tmavý motiv",
+      "body": "automaticky, nebo vynuceně světlý/tmavý."
+    }
+  ],
+  "features": [
+    {
+      "title": "Filtrování psaním",
+      "body": "začněte psát a mřížka se okamžitě zúží; když nic neodpovídá, prohledá se celá historie."
+    },
+    {
+      "title": "Vyhledávání z nové karty",
+      "body": "dotazy jdou do výchozího vyhledávače prohlížeče."
     },
     {
       "title": "Seznam blokovaných",
@@ -40,10 +46,6 @@
     {
       "title": "Flexibilní ovládání",
       "body": "zobrazte 12–100 dlaždic; řaďte podle posledního měsíce, roku nebo celé doby."
-    },
-    {
-      "title": "Světlý a tmavý motiv",
-      "body": "automaticky, nebo vynuceně světlý/tmavý."
     },
     {
       "title": "Hodiny a pozdrav, volitelné a vypínatelné.",
@@ -58,7 +60,6 @@
       "body": "řazení se obnovuje na pozadí, takže každá nová karta se otevře hned."
     }
   ],
-  "shots": "Snímky obrazovky",
   "captions": [
     "Automatické řazení — nejpoužívanější a nejnovější weby se dostanou nahoru.",
     "Režimy řazení — přepínejte mezi Nejpoužívanější, Nejnavštěvovanější a Nedávné.",

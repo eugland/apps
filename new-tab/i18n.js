@@ -59,7 +59,9 @@
       var img = figure.querySelector("img");
       img.src = t.images + img.getAttribute("data-file");
       img.alt = t.captions[i];
-      figure.querySelector("figcaption").textContent = t.captions[i];
+      var caption = figure.querySelector("figcaption");
+      caption.replaceChildren(element("h3", t.tour[i].title));
+      if (t.tour[i].body) caption.appendChild(element("p", t.tour[i].body));
     });
 
     var video = document.getElementById("demo");

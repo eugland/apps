@@ -8,7 +8,7 @@
   "cta": "Legg til i Chrome",
   "demo": "Se den i bruk",
   "featuresTitle": "FUNKSJONER",
-  "features": [
+  "tour": [
     {
       "title": "Automatisk rangering",
       "body": "de mest brukte og nyeste nettstedene havner øverst."
@@ -18,20 +18,26 @@
       "body": "bytt mellom Mest brukt, Mest besøkt og Nylig."
     },
     {
-      "title": "Filtrer mens du skriver",
-      "body": "begynn å skrive, så snevres rutenettet inn med en gang; finnes ingen treff, søkes det i hele historikken."
-    },
-    {
       "title": "Tastaturet først",
       "body": "piltaster for å flytte, Enter for å åpne, Alt+1–9 for de ni første. Hold inne Alt for å se numrene."
     },
     {
-      "title": "Søk fra ny fane",
-      "body": "søk sendes til nettleserens standard søkemotor."
-    },
-    {
       "title": "Fest og skjul",
       "body": "fest de viktige nettstedene, skjul dem du ikke vil se (med angre)."
+    },
+    {
+      "title": "Lyst og mørkt tema",
+      "body": "automatisk, eller velg lyst/mørkt."
+    }
+  ],
+  "features": [
+    {
+      "title": "Filtrer mens du skriver",
+      "body": "begynn å skrive, så snevres rutenettet inn med en gang; finnes ingen treff, søkes det i hele historikken."
+    },
+    {
+      "title": "Søk fra ny fane",
+      "body": "søk sendes til nettleserens standard søkemotor."
     },
     {
       "title": "Blokkeringsliste",
@@ -40,10 +46,6 @@
     {
       "title": "Fleksible innstillinger",
       "body": "vis 12–100 fliser; ranger etter siste måned, år eller hele tiden."
-    },
-    {
-      "title": "Lyst og mørkt tema",
-      "body": "automatisk, eller velg lyst/mørkt."
     },
     {
       "title": "Klokke og hilsen, valgfrie og kan slås av.",
@@ -58,7 +60,6 @@
       "body": "rangeringen oppdateres i bakgrunnen, så hver nye fane åpnes med en gang."
     }
   ],
-  "shots": "Skjermbilder",
   "captions": [
     "Automatisk rangering — de mest brukte og nyeste nettstedene havner øverst.",
     "Rangeringsmoduser — bytt mellom Mest brukt, Mest besøkt og Nylig.",

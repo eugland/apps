@@ -8,7 +8,7 @@
   "cta": "Lisää Chromeen",
   "demo": "Katso, miten se toimii",
   "featuresTitle": "OMINAISUUDET",
-  "features": [
+  "tour": [
     {
       "title": "Automaattinen järjestys",
       "body": "eniten käytetyt ja viimeksi käydyt sivustot nousevat ylös."
@@ -18,20 +18,26 @@
       "body": "vaihda tilojen Eniten käytetyt, Eniten käydyt ja Viimeisimmät välillä."
     },
     {
-      "title": "Suodatus kirjoittamalla",
-      "body": "aloita kirjoittaminen, niin ruudukko rajautuu heti; jos mikään ei täsmää, haetaan koko historiasta."
-    },
-    {
       "title": "Näppäimistö edellä",
       "body": "nuolinäppäimillä liikutaan, Enter avaa, Alt+1–9 avaa ensimmäiset yhdeksän. Pidä Alt pohjassa nähdäksesi numerot."
     },
     {
-      "title": "Haku uudesta välilehdestä",
-      "body": "haut menevät selaimesi oletushakukoneeseen."
-    },
-    {
       "title": "Kiinnitä ja piilota",
       "body": "kiinnitä tärkeät sivustot, piilota tarpeettomat (kumoamismahdollisuudella)."
+    },
+    {
+      "title": "Vaalea ja tumma teema",
+      "body": "automaattinen tai pakotettu vaalea/tumma."
+    }
+  ],
+  "features": [
+    {
+      "title": "Suodatus kirjoittamalla",
+      "body": "aloita kirjoittaminen, niin ruudukko rajautuu heti; jos mikään ei täsmää, haetaan koko historiasta."
+    },
+    {
+      "title": "Haku uudesta välilehdestä",
+      "body": "haut menevät selaimesi oletushakukoneeseen."
     },
     {
       "title": "Estolista",
@@ -40,10 +46,6 @@
     {
       "title": "Joustavat asetukset",
       "body": "näytä 12–100 ruutua; järjestä viime kuukauden, vuoden tai koko ajan mukaan."
-    },
-    {
-      "title": "Vaalea ja tumma teema",
-      "body": "automaattinen tai pakotettu vaalea/tumma."
     },
     {
       "title": "Kello ja tervehdys, valinnaisia ja poistettavissa.",
@@ -58,7 +60,6 @@
       "body": "järjestys päivittyy taustalla, joten jokainen uusi välilehti avautuu heti."
     }
   ],
-  "shots": "Kuvakaappaukset",
   "captions": [
     "Automaattinen järjestys — eniten käytetyt ja viimeksi käydyt sivustot nousevat ylös.",
     "Järjestystilat — vaihda tilojen Eniten käytetyt, Eniten käydyt ja Viimeisimmät välillä.",

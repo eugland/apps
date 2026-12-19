@@ -8,7 +8,7 @@
   "cta": "Lägg till i Chrome",
   "demo": "Se den i aktion",
   "featuresTitle": "FUNKTIONER",
-  "features": [
+  "tour": [
     {
       "title": "Automatisk rangordning",
       "body": "dina mest använda och senaste webbplatser hamnar överst."
@@ -18,20 +18,26 @@
       "body": "växla mellan Mest använda, Mest besökta och Senaste."
     },
     {
-      "title": "Filtrera medan du skriver",
-      "body": "börja skriva så krymper rutnätet direkt; om inget matchar söks hela historiken."
-    },
-    {
       "title": "Tangentbordet först",
       "body": "piltangenter för att flytta, Enter för att öppna, Alt+1–9 för de nio första. Håll ned Alt för att se siffrorna."
     },
     {
-      "title": "Sök från den nya fliken",
-      "body": "sökningar går till webbläsarens standardsökmotor."
-    },
-    {
       "title": "Fäst och dölj",
       "body": "fäst de viktiga webbplatserna, dölj dem du inte vill se (med ångra)."
+    },
+    {
+      "title": "Ljust och mörkt tema",
+      "body": "automatiskt, eller välj ljust/mörkt."
+    }
+  ],
+  "features": [
+    {
+      "title": "Filtrera medan du skriver",
+      "body": "börja skriva så krymper rutnätet direkt; om inget matchar söks hela historiken."
+    },
+    {
+      "title": "Sök från den nya fliken",
+      "body": "sökningar går till webbläsarens standardsökmotor."
     },
     {
       "title": "Blockeringslista",
@@ -40,10 +46,6 @@
     {
       "title": "Flexibla inställningar",
       "body": "visa 12–100 rutor; rangordna efter senaste månaden, året eller hela tiden."
-    },
-    {
-      "title": "Ljust och mörkt tema",
-      "body": "automatiskt, eller välj ljust/mörkt."
     },
     {
       "title": "Klocka och hälsning, valfria och går att stänga av.",
@@ -58,7 +60,6 @@
       "body": "rangordningen uppdateras i bakgrunden, så varje ny flik öppnas direkt."
     }
   ],
-  "shots": "Skärmbilder",
   "captions": [
     "Automatisk rangordning — dina mest använda och senaste webbplatser hamnar överst.",
     "Rangordningslägen — växla mellan Mest använda, Mest besökta och Senaste.",

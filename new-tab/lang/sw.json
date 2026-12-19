@@ -8,7 +8,7 @@
   "cta": "Ongeza kwenye Chrome",
   "demo": "Ione ikifanya kazi",
   "featuresTitle": "VIPENGELE",
-  "features": [
+  "tour": [
     {
       "title": "Mpangilio wa kiotomatiki",
       "body": "tovuti unazotumia zaidi na za hivi karibuni hupanda juu."
@@ -18,20 +18,26 @@
       "body": "badilisha kati ya Zinazotumika zaidi, Zinazotembelewa zaidi na Za hivi karibuni."
     },
     {
-      "title": "Chuja kwa kuandika",
-      "body": "anza kuandika na gridi inapunguka mara moja; kama hakuna kinacholingana, hutafuta historia yako yote."
-    },
-    {
       "title": "Kibodi kwanza",
       "body": "vitufe vya mishale kusogea, Enter kufungua, Alt+1–9 kwa tovuti tisa za kwanza. Shikilia Alt kuona namba."
     },
     {
-      "title": "Tafuta kutoka kichupo kipya",
-      "body": "utafutaji unaenda kwenye injini ya utafutaji chaguomsingi ya kivinjari chako."
-    },
-    {
       "title": "Bandika na ficha",
       "body": "bandika tovuti muhimu, ficha usizozihitaji (pamoja na kutendua)."
+    },
+    {
+      "title": "Mandhari angavu na meusi",
+      "body": "kiotomatiki, au chagua angavu/meusi."
+    }
+  ],
+  "features": [
+    {
+      "title": "Chuja kwa kuandika",
+      "body": "anza kuandika na gridi inapunguka mara moja; kama hakuna kinacholingana, hutafuta historia yako yote."
+    },
+    {
+      "title": "Tafuta kutoka kichupo kipya",
+      "body": "utafutaji unaenda kwenye injini ya utafutaji chaguomsingi ya kivinjari chako."
     },
     {
       "title": "Orodha ya kuzuia",
@@ -40,10 +46,6 @@
     {
       "title": "Vidhibiti vinavyonyumbulika",
       "body": "onyesha vigae 12–100; panga kwa mwezi uliopita, mwaka au muda wote."
-    },
-    {
-      "title": "Mandhari angavu na meusi",
-      "body": "kiotomatiki, au chagua angavu/meusi."
     },
     {
       "title": "Saa na salamu, za hiari na zinaweza kuzimwa.",
@@ -58,7 +60,6 @@
       "body": "mpangilio husasishwa chinichini, kwa hivyo kila kichupo kipya hufunguka mara moja."
     }
   ],
-  "shots": "Picha za skrini",
   "captions": [
     "Mpangilio wa kiotomatiki — tovuti unazotumia zaidi na za hivi karibuni hupanda juu.",
     "Hali za mpangilio — badilisha kati ya Zinazotumika zaidi, Zinazotembelewa zaidi na Za hivi karibuni.",

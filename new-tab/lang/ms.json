@@ -8,7 +8,7 @@
   "cta": "Tambah pada Chrome",
   "demo": "Lihat cara ia berfungsi",
   "featuresTitle": "CIRI-CIRI",
-  "features": [
+  "tour": [
     {
       "title": "Kedudukan automatik",
       "body": "laman yang paling kerap dan paling baharu anda gunakan naik ke atas."
@@ -18,20 +18,26 @@
       "body": "tukar antara Paling kerap digunakan, Paling kerap dilawati dan Terkini."
     },
     {
-      "title": "Tapis sambil menaip",
-      "body": "mula menaip dan grid terus mengecil; jika tiada padanan, seluruh sejarah anda akan dicari."
-    },
-    {
       "title": "Papan kekunci dahulu",
       "body": "kekunci anak panah untuk bergerak, Enter untuk membuka, Alt+1–9 untuk sembilan yang pertama. Tahan Alt untuk melihat nombornya."
     },
     {
-      "title": "Cari dari tab baharu",
-      "body": "pertanyaan dihantar ke enjin carian lalai pelayar anda."
-    },
-    {
       "title": "Sematkan & sembunyikan",
       "body": "sematkan laman penting, sembunyikan yang tidak diperlukan (boleh dibuat asal)."
+    },
+    {
+      "title": "Tema cerah & gelap",
+      "body": "automatik, atau pilih cerah/gelap."
+    }
+  ],
+  "features": [
+    {
+      "title": "Tapis sambil menaip",
+      "body": "mula menaip dan grid terus mengecil; jika tiada padanan, seluruh sejarah anda akan dicari."
+    },
+    {
+      "title": "Cari dari tab baharu",
+      "body": "pertanyaan dihantar ke enjin carian lalai pelayar anda."
     },
     {
       "title": "Senarai sekatan",
@@ -40,10 +46,6 @@
     {
       "title": "Kawalan fleksibel",
       "body": "paparkan 12–100 jubin; susun mengikut bulan lepas, tahun lepas atau sepanjang masa."
-    },
-    {
-      "title": "Tema cerah & gelap",
-      "body": "automatik, atau pilih cerah/gelap."
     },
     {
       "title": "Jam dan ucapan, pilihan dan boleh dimatikan.",
@@ -58,7 +60,6 @@
       "body": "kedudukan dikemas kini di latar belakang, jadi setiap tab baharu dibuka serta-merta."
     }
   ],
-  "shots": "Tangkapan skrin",
   "captions": [
     "Kedudukan automatik — laman yang paling kerap dan paling baharu anda gunakan naik ke atas.",
     "Mod kedudukan — tukar antara Paling kerap digunakan, Paling kerap dilawati dan Terkini.",

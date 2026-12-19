@@ -8,7 +8,7 @@
   "cta": "Adaugă în Chrome",
   "demo": "Vezi-l în acțiune",
   "featuresTitle": "FUNCȚII",
-  "features": [
+  "tour": [
     {
       "title": "Clasament automat",
       "body": "site-urile cele mai folosite și cele mai recente urcă în top."
@@ -18,20 +18,26 @@
       "body": "comută între Cele mai folosite, Cele mai vizitate și Recente."
     },
     {
-      "title": "Filtrare la tastare",
-      "body": "începe să tastezi și grila se restrânge imediat; dacă nu se potrivește nimic, se caută în tot istoricul."
-    },
-    {
       "title": "Tastatura pe primul loc",
       "body": "săgeți pentru deplasare, Enter pentru deschidere, Alt+1–9 pentru primele nouă. Ține apăsat Alt ca să vezi numerele."
     },
     {
-      "title": "Căutare din fila nouă",
-      "body": "căutările merg la motorul de căutare implicit al browserului."
-    },
-    {
       "title": "Fixare și ascundere",
       "body": "fixează site-urile importante, ascunde-le pe cele nedorite (cu anulare)."
+    },
+    {
+      "title": "Temă luminoasă și întunecată",
+      "body": "automat sau la alegere."
+    }
+  ],
+  "features": [
+    {
+      "title": "Filtrare la tastare",
+      "body": "începe să tastezi și grila se restrânge imediat; dacă nu se potrivește nimic, se caută în tot istoricul."
+    },
+    {
+      "title": "Căutare din fila nouă",
+      "body": "căutările merg la motorul de căutare implicit al browserului."
     },
     {
       "title": "Listă de blocare",
@@ -40,10 +46,6 @@
     {
       "title": "Setări flexibile",
       "body": "afișează 12–100 de casete; clasează după ultima lună, ultimul an sau tot timpul."
-    },
-    {
-      "title": "Temă luminoasă și întunecată",
-      "body": "automat sau la alegere."
     },
     {
       "title": "Ceas și salut, opționale și dezactivabile.",
@@ -58,7 +60,6 @@
       "body": "clasamentul se actualizează în fundal, așa că fiecare filă nouă se deschide imediat."
     }
   ],
-  "shots": "Capturi de ecran",
   "captions": [
     "Clasament automat — site-urile cele mai folosite și cele mai recente urcă în top.",
     "Moduri de clasament — comută între Cele mai folosite, Cele mai vizitate și Recente.",

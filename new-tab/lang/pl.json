@@ -8,7 +8,7 @@
   "cta": "Dodaj do Chrome",
   "demo": "Zobacz, jak działa",
   "featuresTitle": "FUNKCJE",
-  "features": [
+  "tour": [
     {
       "title": "Automatyczny ranking",
       "body": "najczęściej i najświeżej używane strony trafiają na górę."
@@ -18,20 +18,26 @@
       "body": "przełączaj między Najczęściej używane, Najczęściej odwiedzane i Ostatnie."
     },
     {
-      "title": "Filtrowanie podczas pisania",
-      "body": "zacznij pisać, a siatka od razu się zawęzi; jeśli nic nie pasuje, przeszukiwana jest cała historia."
-    },
-    {
       "title": "Najpierw klawiatura",
       "body": "strzałki do poruszania się, Enter do otwierania, Alt+1–9 dla pierwszych dziewięciu. Przytrzymaj Alt, aby zobaczyć numery."
     },
     {
-      "title": "Wyszukiwanie z nowej karty",
-      "body": "zapytania trafiają do domyślnej wyszukiwarki przeglądarki."
-    },
-    {
       "title": "Przypinanie i ukrywanie",
       "body": "przypnij ważne strony, ukryj niepotrzebne (z cofaniem)."
+    },
+    {
+      "title": "Jasny i ciemny motyw",
+      "body": "automatycznie lub wybrany jasny/ciemny."
+    }
+  ],
+  "features": [
+    {
+      "title": "Filtrowanie podczas pisania",
+      "body": "zacznij pisać, a siatka od razu się zawęzi; jeśli nic nie pasuje, przeszukiwana jest cała historia."
+    },
+    {
+      "title": "Wyszukiwanie z nowej karty",
+      "body": "zapytania trafiają do domyślnej wyszukiwarki przeglądarki."
     },
     {
       "title": "Lista blokowanych",
@@ -40,10 +46,6 @@
     {
       "title": "Elastyczne ustawienia",
       "body": "pokazuj 12–100 kafelków; ranking z ostatniego miesiąca, roku lub całego czasu."
-    },
-    {
-      "title": "Jasny i ciemny motyw",
-      "body": "automatycznie lub wybrany jasny/ciemny."
     },
     {
       "title": "Zegar i powitanie, opcjonalne i do wyłączenia.",
@@ -58,7 +60,6 @@
       "body": "ranking odświeża się w tle, więc każda nowa karta otwiera się od razu."
     }
   ],
-  "shots": "Zrzuty ekranu",
   "captions": [
     "Automatyczny ranking — najczęściej i najświeżej używane strony trafiają na górę.",
     "Tryby rankingu — przełączaj między Najczęściej używane, Najczęściej odwiedzane i Ostatnie.",

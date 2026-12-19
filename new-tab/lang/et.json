@@ -8,7 +8,7 @@
   "cta": "Lisa Chrome'i",
   "demo": "Vaata seda töös",
   "featuresTitle": "FUNKTSIOONID",
-  "features": [
+  "tour": [
     {
       "title": "Automaatne järjestus",
       "body": "enim kasutatud ja hiljutised saidid tõusevad üles."
@@ -18,20 +18,26 @@
       "body": "vahetage režiimide Enim kasutatud, Enim külastatud ja Hiljutised vahel."
     },
     {
-      "title": "Filtreerimine tippides",
-      "body": "hakake tippima ja ruudustik kitseneb kohe; kui midagi ei sobi, otsitakse kogu ajaloost."
-    },
-    {
       "title": "Klaviatuur eelkõige",
       "body": "nooleklahvidega liikumine, Enter avamiseks, Alt+1–9 esimese üheksa jaoks. Numbrite nägemiseks hoidke all klahvi Alt."
     },
     {
-      "title": "Otsing uuelt vahelehelt",
-      "body": "päringud lähevad brauseri vaikeotsingumootorisse."
-    },
-    {
       "title": "Kinnitamine ja peitmine",
       "body": "kinnitage olulised saidid, peitke ebavajalikud (koos tagasivõtmisega)."
+    },
+    {
+      "title": "Hele ja tume teema",
+      "body": "automaatne või sundhele/-tume."
+    }
+  ],
+  "features": [
+    {
+      "title": "Filtreerimine tippides",
+      "body": "hakake tippima ja ruudustik kitseneb kohe; kui midagi ei sobi, otsitakse kogu ajaloost."
+    },
+    {
+      "title": "Otsing uuelt vahelehelt",
+      "body": "päringud lähevad brauseri vaikeotsingumootorisse."
     },
     {
       "title": "Blokeeringute loend",
@@ -40,10 +46,6 @@
     {
       "title": "Paindlikud seaded",
       "body": "näidake 12–100 paani; järjestage viimase kuu, aasta või kogu aja järgi."
-    },
-    {
-      "title": "Hele ja tume teema",
-      "body": "automaatne või sundhele/-tume."
     },
     {
       "title": "Kell ja tervitus, valikulised ja väljalülitatavad.",
@@ -58,7 +60,6 @@
       "body": "järjestus värskendub taustal, nii et iga uus vaheleht avaneb kohe."
     }
   ],
-  "shots": "Ekraanipildid",
   "captions": [
     "Automaatne järjestus — enim kasutatud ja hiljutised saidid tõusevad üles.",
     "Järjestusrežiimid — vahetage režiimide Enim kasutatud, Enim külastatud ja Hiljutised vahel.",

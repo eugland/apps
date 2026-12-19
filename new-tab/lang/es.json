@@ -8,7 +8,7 @@
   "cta": "Añadir a Chrome",
   "demo": "Míralo en acción",
   "featuresTitle": "FUNCIONES",
-  "features": [
+  "tour": [
     {
       "title": "Clasificación automática",
       "body": "los sitios que más usas y los más recientes suben arriba."
@@ -18,20 +18,26 @@
       "body": "cambia entre Más usados, Más visitados y Recientes."
     },
     {
-      "title": "Filtro al escribir",
-      "body": "empieza a escribir y la cuadrícula se reduce al instante; si nada coincide, busca en todo tu historial."
-    },
-    {
       "title": "Primero el teclado",
       "body": "flechas para moverte, Intro para abrir, Alt+1–9 para los nueve primeros. Mantén pulsada Alt para ver los números."
     },
     {
-      "title": "Busca desde la nueva pestaña",
-      "body": "las búsquedas van al buscador predeterminado de tu navegador."
-    },
-    {
       "title": "Fijar y ocultar",
       "body": "fija los sitios importantes y oculta los que no quieras (con deshacer)."
+    },
+    {
+      "title": "Tema claro y oscuro",
+      "body": "automático, o fuerza claro/oscuro."
+    }
+  ],
+  "features": [
+    {
+      "title": "Filtro al escribir",
+      "body": "empieza a escribir y la cuadrícula se reduce al instante; si nada coincide, busca en todo tu historial."
+    },
+    {
+      "title": "Busca desde la nueva pestaña",
+      "body": "las búsquedas van al buscador predeterminado de tu navegador."
     },
     {
       "title": "Lista de bloqueo",
@@ -40,10 +46,6 @@
     {
       "title": "Controles flexibles",
       "body": "muestra de 12 a 100 mosaicos; clasifica por el último mes, el último año o todo el tiempo."
-    },
-    {
-      "title": "Tema claro y oscuro",
-      "body": "automático, o fuerza claro/oscuro."
     },
     {
       "title": "Reloj y saludo, opcionales y desactivables.",
@@ -58,7 +60,6 @@
       "body": "la clasificación se actualiza en segundo plano, así que cada nueva pestaña se abre al momento."
     }
   ],
-  "shots": "Capturas de pantalla",
   "captions": [
     "Clasificación automática — los sitios que más usas y los más recientes suben arriba.",
     "Modos de clasificación — cambia entre Más usados, Más visitados y Recientes.",

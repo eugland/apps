@@ -8,7 +8,7 @@
   "cta": "Pridať do Chromu",
   "demo": "Pozrite si, ako funguje",
   "featuresTitle": "FUNKCIE",
-  "features": [
+  "tour": [
     {
       "title": "Automatické poradie",
       "body": "najpoužívanejšie a najnovšie weby sa dostanú navrch."
@@ -18,20 +18,26 @@
       "body": "prepínajte medzi Najpoužívanejšie, Najnavštevovanejšie a Nedávne."
     },
     {
-      "title": "Filtrovanie písaním",
-      "body": "začnite písať a mriežka sa okamžite zúži; ak sa nič nezhoduje, prehľadá sa celá história."
-    },
-    {
       "title": "Klávesnica na prvom mieste",
       "body": "šípkami sa pohybujete, Enter otvára, Alt+1–9 otvorí prvých deväť. Podržaním Alt zobrazíte čísla."
     },
     {
-      "title": "Vyhľadávanie z novej karty",
-      "body": "dopyty idú do predvoleného vyhľadávača prehliadača."
-    },
-    {
       "title": "Pripnutie a skrytie",
       "body": "pripnite dôležité weby, skryte nepotrebné (s možnosťou vrátiť späť)."
+    },
+    {
+      "title": "Svetlý a tmavý motív",
+      "body": "automaticky alebo vynútene svetlý/tmavý."
+    }
+  ],
+  "features": [
+    {
+      "title": "Filtrovanie písaním",
+      "body": "začnite písať a mriežka sa okamžite zúži; ak sa nič nezhoduje, prehľadá sa celá história."
+    },
+    {
+      "title": "Vyhľadávanie z novej karty",
+      "body": "dopyty idú do predvoleného vyhľadávača prehliadača."
     },
     {
       "title": "Zoznam blokovaných",
@@ -40,10 +46,6 @@
     {
       "title": "Flexibilné ovládanie",
       "body": "zobrazte 12–100 dlaždíc; zoraďte podľa posledného mesiaca, roka alebo celého obdobia."
-    },
-    {
-      "title": "Svetlý a tmavý motív",
-      "body": "automaticky alebo vynútene svetlý/tmavý."
     },
     {
       "title": "Hodiny a pozdrav, voliteľné a vypínateľné.",
@@ -58,7 +60,6 @@
       "body": "poradie sa obnovuje na pozadí, takže každá nová karta sa otvorí hneď."
     }
   ],
-  "shots": "Snímky obrazovky",
   "captions": [
     "Automatické poradie — najpoužívanejšie a najnovšie weby sa dostanú navrch.",
     "Režimy poradia — prepínajte medzi Najpoužívanejšie, Najnavštevovanejšie a Nedávne.",

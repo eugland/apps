@@ -8,7 +8,7 @@
   "cta": "Pievienot pārlūkam Chrome",
   "demo": "Skatiet to darbībā",
   "featuresTitle": "FUNKCIJAS",
-  "features": [
+  "tour": [
     {
       "title": "Automātiska kārtošana",
       "body": "visvairāk izmantotās un nesen apmeklētās vietnes nonāk augšā."
@@ -18,20 +18,26 @@
       "body": "pārslēdzieties starp “Visvairāk izmantotās”, “Visvairāk apmeklētās” un “Nesenās”."
     },
     {
-      "title": "Filtrēšana rakstot",
-      "body": "sāciet rakstīt, un režģis uzreiz sašaurinās; ja nekas neatbilst, tiek meklēts visā vēsturē."
-    },
-    {
       "title": "Vispirms tastatūra",
       "body": "ar bultiņām pārvietojieties, ar Enter atveriet, ar Alt+1–9 atveriet pirmās deviņas. Turiet Alt, lai redzētu numurus."
     },
     {
-      "title": "Meklēšana no jaunās cilnes",
-      "body": "vaicājumi tiek nosūtīti pārlūka noklusējuma meklētājprogrammai."
-    },
-    {
       "title": "Piespraust un paslēpt",
       "body": "piespraudiet svarīgās vietnes, paslēpiet nevajadzīgās (ar atsaukšanu)."
+    },
+    {
+      "title": "Gaišs un tumšs motīvs",
+      "body": "automātiski vai izvēlēts gaišs/tumšs."
+    }
+  ],
+  "features": [
+    {
+      "title": "Filtrēšana rakstot",
+      "body": "sāciet rakstīt, un režģis uzreiz sašaurinās; ja nekas neatbilst, tiek meklēts visā vēsturē."
+    },
+    {
+      "title": "Meklēšana no jaunās cilnes",
+      "body": "vaicājumi tiek nosūtīti pārlūka noklusējuma meklētājprogrammai."
     },
     {
       "title": "Bloķēto saraksts",
@@ -40,10 +46,6 @@
     {
       "title": "Elastīgi iestatījumi",
       "body": "rādiet 12–100 elementus; kārtojiet pēc pēdējā mēneša, gada vai visa laika."
-    },
-    {
-      "title": "Gaišs un tumšs motīvs",
-      "body": "automātiski vai izvēlēts gaišs/tumšs."
     },
     {
       "title": "Pulkstenis un sveiciens",
@@ -58,7 +60,6 @@
       "body": "kārtojums tiek atjaunināts fonā, tāpēc katra jaunā cilne atveras uzreiz."
     }
   ],
-  "shots": "Ekrānuzņēmumi",
   "captions": [
     "Automātiska kārtošana — visvairāk izmantotās un nesen apmeklētās vietnes nonāk augšā.",
     "Kārtošanas režīmi — pārslēdzieties starp “Visvairāk izmantotās”, “Visvairāk apmeklētās” un “Nesenās”.",

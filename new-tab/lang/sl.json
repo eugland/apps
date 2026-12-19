@@ -8,7 +8,7 @@
   "cta": "Dodaj v Chrome",
   "demo": "Oglejte si ga v akciji",
   "featuresTitle": "FUNKCIJE",
-  "features": [
+  "tour": [
     {
       "title": "Samodejna razvrstitev",
       "body": "najbolj uporabljana in nedavna spletna mesta se dvignejo na vrh."
@@ -18,20 +18,26 @@
       "body": "preklapljajte med Najbolj uporabljana, Najbolj obiskana in Nedavna."
     },
     {
-      "title": "Filtriranje med tipkanjem",
-      "body": "začnite tipkati in mreža se takoj zoži; če nič ne ustreza, se preišče celotna zgodovina."
-    },
-    {
       "title": "Najprej tipkovnica",
       "body": "puščice za premikanje, Enter za odpiranje, Alt+1–9 za prvih devet. Držite Alt, da vidite številke."
     },
     {
-      "title": "Iskanje iz novega zavihka",
-      "body": "poizvedbe gredo v privzeti iskalnik brskalnika."
-    },
-    {
       "title": "Pripni in skrij",
       "body": "pripnite pomembna spletna mesta, skrijte nepotrebna (z razveljavitvijo)."
+    },
+    {
+      "title": "Svetla in temna tema",
+      "body": "samodejno ali izbrana svetla/temna."
+    }
+  ],
+  "features": [
+    {
+      "title": "Filtriranje med tipkanjem",
+      "body": "začnite tipkati in mreža se takoj zoži; če nič ne ustreza, se preišče celotna zgodovina."
+    },
+    {
+      "title": "Iskanje iz novega zavihka",
+      "body": "poizvedbe gredo v privzeti iskalnik brskalnika."
     },
     {
       "title": "Seznam blokiranih",
@@ -40,10 +46,6 @@
     {
       "title": "Prilagodljive nastavitve",
       "body": "prikažite 12–100 ploščic; razvrstite po zadnjem mesecu, letu ali celotnem obdobju."
-    },
-    {
-      "title": "Svetla in temna tema",
-      "body": "samodejno ali izbrana svetla/temna."
     },
     {
       "title": "Ura in pozdrav, neobvezna in ju je mogoče izklopiti.",
@@ -58,7 +60,6 @@
       "body": "razvrstitev se osvežuje v ozadju, zato se vsak nov zavihek odpre takoj."
     }
   ],
-  "shots": "Posnetki zaslona",
   "captions": [
     "Samodejna razvrstitev — najbolj uporabljana in nedavna spletna mesta se dvignejo na vrh.",
     "Načini razvrščanja — preklapljajte med Najbolj uporabljana, Najbolj obiskana in Nedavna.",

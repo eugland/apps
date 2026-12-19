@@ -8,7 +8,7 @@
   "cta": "Ajouter à Chrome",
   "demo": "Voir en action",
   "featuresTitle": "FONCTIONNALITÉS",
-  "features": [
+  "tour": [
     {
       "title": "Classement automatique",
       "body": "vos sites les plus utilisés et les plus récents remontent en tête."
@@ -18,20 +18,26 @@
       "body": "basculez entre Les plus utilisés, Les plus visités et Récents."
     },
     {
-      "title": "Filtrage à la frappe",
-      "body": "commencez à taper et la grille se réduit instantanément ; si rien ne correspond, tout votre historique est parcouru."
-    },
-    {
       "title": "Le clavier d’abord",
       "body": "flèches pour se déplacer, Entrée pour ouvrir, Alt+1–9 pour les neuf premiers. Maintenez Alt pour afficher les numéros."
     },
     {
-      "title": "Recherche depuis le nouvel onglet",
-      "body": "les requêtes partent vers le moteur de recherche par défaut de votre navigateur."
-    },
-    {
       "title": "Épingler et masquer",
       "body": "épinglez les sites importants, masquez les autres (avec annulation)."
+    },
+    {
+      "title": "Thème clair et sombre",
+      "body": "automatique, ou forcé clair/sombre."
+    }
+  ],
+  "features": [
+    {
+      "title": "Filtrage à la frappe",
+      "body": "commencez à taper et la grille se réduit instantanément ; si rien ne correspond, tout votre historique est parcouru."
+    },
+    {
+      "title": "Recherche depuis le nouvel onglet",
+      "body": "les requêtes partent vers le moteur de recherche par défaut de votre navigateur."
     },
     {
       "title": "Liste de blocage",
@@ -40,10 +46,6 @@
     {
       "title": "Réglages flexibles",
       "body": "affichez de 12 à 100 tuiles ; classez sur le dernier mois, la dernière année ou depuis toujours."
-    },
-    {
-      "title": "Thème clair et sombre",
-      "body": "automatique, ou forcé clair/sombre."
     },
     {
       "title": "Horloge et message d’accueil, facultatifs et désactivables.",
@@ -58,7 +60,6 @@
       "body": "le classement se met à jour en arrière-plan, chaque nouvel onglet s’ouvre donc immédiatement."
     }
   ],
-  "shots": "Captures d'écran",
   "captions": [
     "Classement automatique — vos sites les plus utilisés et les plus récents remontent en tête.",
     "Modes de classement — basculez entre Les plus utilisés, Les plus visités et Récents.",

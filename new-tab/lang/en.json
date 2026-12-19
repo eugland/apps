@@ -8,7 +8,7 @@
   "cta": "Add to Chrome — it's free",
   "demo": "See it in action",
   "featuresTitle": "FEATURES",
-  "features": [
+  "tour": [
     {
       "title": "Automatic ranking",
       "body": "your most-used and most-recent sites rise to the top."
@@ -18,20 +18,26 @@
       "body": "switch between Most Used, Most Visited, and Recent."
     },
     {
-      "title": "Type-to-filter launcher",
-      "body": "start typing to narrow the grid instantly; if nothing matches, it searches your whole history."
-    },
-    {
       "title": "Keyboard first",
       "body": "arrow keys to move, Enter to open, Alt+1–9 for the top nine. Hold Alt to see the numbers."
     },
     {
-      "title": "Search from the new tab",
-      "body": "queries go to your browser's default search engine."
-    },
-    {
       "title": "Pin & hide",
       "body": "pin the sites that matter, hide the ones you don't (with undo)."
+    },
+    {
+      "title": "Light & dark theme",
+      "body": "auto, or force light/dark."
+    }
+  ],
+  "features": [
+    {
+      "title": "Type-to-filter launcher",
+      "body": "start typing to narrow the grid instantly; if nothing matches, it searches your whole history."
+    },
+    {
+      "title": "Search from the new tab",
+      "body": "queries go to your browser's default search engine."
     },
     {
       "title": "Blocklist",
@@ -40,10 +46,6 @@
     {
       "title": "Flexible controls",
       "body": "show 12–100 tiles; rank by last month, year, or all time."
-    },
-    {
-      "title": "Light & dark theme",
-      "body": "auto, or force light/dark."
     },
     {
       "title": "Clock + greeting, optional and toggleable.",
@@ -58,7 +60,6 @@
       "body": "the ranking refreshes in the background, so every new tab opens immediately."
     }
   ],
-  "shots": "Screenshots",
   "captions": [
     "Automatic ranking — your most-used and most-recent sites rise to the top.",
     "Ranking modes — switch between Most Used, Most Visited, and Recent.",
