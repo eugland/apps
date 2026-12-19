@@ -1,0 +1,73 @@
+{
+  "lang": "sk",
+  "dir": "ltr",
+  "images": "images/i18n/sk/",
+  "title": "Najnavštevovanejšie a nedávne: Nová karta",
+  "description": "Nová karta zobrazuje vaše top-N najčastejšie používané stránky, zoradené lokálne podľa frekvencie. Nič neopúšťa vaše zariadenie.",
+  "lead": "Najnavštevovanejšie a nedávne: Nová karta nahradí stránku novej karty prehľadnou mriežkou webov, ktoré naozaj používate — automaticky zoradených podľa toho, ako často A ako nedávno ich navštevujete (frecency). Žiadne ručné nastavovanie, žiadne kanály, žiadny neporiadok. Všetko sa počíta lokálne vo vašom zariadení; história nikdy neopustí prehliadač.",
+  "cta": "Pridať do Chromu",
+  "demo": "Pozrite si, ako funguje",
+  "featuresTitle": "FUNKCIE",
+  "features": [
+    {
+      "title": "Automatické poradie",
+      "body": "najpoužívanejšie a najnovšie weby sa dostanú navrch."
+    },
+    {
+      "title": "Režimy poradia",
+      "body": "prepínajte medzi Najpoužívanejšie, Najnavštevovanejšie a Nedávne."
+    },
+    {
+      "title": "Filtrovanie písaním",
+      "body": "začnite písať a mriežka sa okamžite zúži; ak sa nič nezhoduje, prehľadá sa celá história."
+    },
+    {
+      "title": "Klávesnica na prvom mieste",
+      "body": "šípkami sa pohybujete, Enter otvára, Alt+1–9 otvorí prvých deväť. Podržaním Alt zobrazíte čísla."
+    },
+    {
+      "title": "Vyhľadávanie z novej karty",
+      "body": "dopyty idú do predvoleného vyhľadávača prehliadača."
+    },
+    {
+      "title": "Pripnutie a skrytie",
+      "body": "pripnite dôležité weby, skryte nepotrebné (s možnosťou vrátiť späť)."
+    },
+    {
+      "title": "Zoznam blokovaných",
+      "body": "blokujte jednotlivé domény alebo vzory so zástupnými znakmi."
+    },
+    {
+      "title": "Flexibilné ovládanie",
+      "body": "zobrazte 12–100 dlaždíc; zoraďte podľa posledného mesiaca, roka alebo celého obdobia."
+    },
+    {
+      "title": "Svetlý a tmavý motív",
+      "body": "automaticky alebo vynútene svetlý/tmavý."
+    },
+    {
+      "title": "Hodiny a pozdrav, voliteľné a vypínateľné.",
+      "body": ""
+    },
+    {
+      "title": "51 jazykov, plne preložené.",
+      "body": ""
+    },
+    {
+      "title": "Okamžite",
+      "body": "poradie sa obnovuje na pozadí, takže každá nová karta sa otvorí hneď."
+    }
+  ],
+  "shots": "Snímky obrazovky",
+  "captions": [
+    "Automatické poradie — najpoužívanejšie a najnovšie weby sa dostanú navrch.",
+    "Režimy poradia — prepínajte medzi Najpoužívanejšie, Najnavštevovanejšie a Nedávne.",
+    "Klávesnica na prvom mieste — šípkami sa pohybujete, Enter otvára, Alt+1–9 otvorí prvých deväť. Podržaním Alt zobrazíte čísla.",
+    "Pripnutie a skrytie — pripnite dôležité weby, skryte nepotrebné (s možnosťou vrátiť späť).",
+    "Svetlý a tmavý motív — automaticky alebo vynútene svetlý/tmavý."
+  ],
+  "privacyTitle": "SÚKROMIE OD ZÁKLADU",
+  "privacy": "História prehliadania sa číta lokálne len kvôli zoradeniu webov a nikdy sa nenahráva, nepredáva ani nezdieľa. Žiadne účty. Žiadne reklamy. Žiadna analytika. Žiadne sledovanie.",
+  "privacyLink": "Zásady ochrany súkromia",
+  "support": "Podpora"
+}

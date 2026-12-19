@@ -1,0 +1,73 @@
+{
+  "lang": "fr",
+  "dir": "ltr",
+  "images": "images/i18n/fr/",
+  "title": "Les plus visités et récents : Nouvel onglet",
+  "description": "Nouvel onglet affichant vos sites les plus utilisés, classés localement selon la frecency. Rien ne quitte votre appareil.",
+  "lead": "Les plus visités et récents : Nouvel onglet remplace votre page Nouvel onglet par une grille épurée des sites que vous utilisez vraiment — classés automatiquement selon la fréquence ET la récence de vos visites (frecency). Aucune configuration manuelle, aucun fil d’actualité, aucun encombrement. Tout est calculé localement sur votre appareil ; votre historique ne quitte jamais le navigateur.",
+  "cta": "Ajouter à Chrome",
+  "demo": "Voir en action",
+  "featuresTitle": "FONCTIONNALITÉS",
+  "features": [
+    {
+      "title": "Classement automatique",
+      "body": "vos sites les plus utilisés et les plus récents remontent en tête."
+    },
+    {
+      "title": "Modes de classement",
+      "body": "basculez entre Les plus utilisés, Les plus visités et Récents."
+    },
+    {
+      "title": "Filtrage à la frappe",
+      "body": "commencez à taper et la grille se réduit instantanément ; si rien ne correspond, tout votre historique est parcouru."
+    },
+    {
+      "title": "Le clavier d’abord",
+      "body": "flèches pour se déplacer, Entrée pour ouvrir, Alt+1–9 pour les neuf premiers. Maintenez Alt pour afficher les numéros."
+    },
+    {
+      "title": "Recherche depuis le nouvel onglet",
+      "body": "les requêtes partent vers le moteur de recherche par défaut de votre navigateur."
+    },
+    {
+      "title": "Épingler et masquer",
+      "body": "épinglez les sites importants, masquez les autres (avec annulation)."
+    },
+    {
+      "title": "Liste de blocage",
+      "body": "bloquez des domaines précis ou des motifs avec caractères génériques."
+    },
+    {
+      "title": "Réglages flexibles",
+      "body": "affichez de 12 à 100 tuiles ; classez sur le dernier mois, la dernière année ou depuis toujours."
+    },
+    {
+      "title": "Thème clair et sombre",
+      "body": "automatique, ou forcé clair/sombre."
+    },
+    {
+      "title": "Horloge et message d’accueil, facultatifs et désactivables.",
+      "body": ""
+    },
+    {
+      "title": "51 langues, entièrement traduit.",
+      "body": ""
+    },
+    {
+      "title": "Instantané",
+      "body": "le classement se met à jour en arrière-plan, chaque nouvel onglet s’ouvre donc immédiatement."
+    }
+  ],
+  "shots": "Captures d'écran",
+  "captions": [
+    "Classement automatique — vos sites les plus utilisés et les plus récents remontent en tête.",
+    "Modes de classement — basculez entre Les plus utilisés, Les plus visités et Récents.",
+    "Le clavier d’abord — flèches pour se déplacer, Entrée pour ouvrir, Alt+1–9 pour les neuf premiers. Maintenez Alt pour afficher les numéros.",
+    "Épingler et masquer — épinglez les sites importants, masquez les autres (avec annulation).",
+    "Thème clair et sombre — automatique, ou forcé clair/sombre."
+  ],
+  "privacyTitle": "CONFIDENTIEL PAR CONCEPTION",
+  "privacy": "Votre historique de navigation est lu localement pour classer les sites et n’est jamais envoyé, vendu ni partagé. Pas de compte. Pas de publicité. Pas de statistiques. Pas de pistage.",
+  "privacyLink": "Politique de confidentialité",
+  "support": "Assistance"
+}

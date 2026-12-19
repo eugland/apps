@@ -1,0 +1,73 @@
+{
+  "lang": "cs",
+  "dir": "ltr",
+  "images": "images/i18n/cs/",
+  "title": "Nejnavštěvovanější a nedávné: Nová karta",
+  "description": "Nová záložka ukazující vaše nejpoužívanější stránky, seřazené lokálně podle frekvence. Nic neopouští vaše zařízení.",
+  "lead": "Nejnavštěvovanější a nedávné: Nová karta nahradí stránku nové karty přehlednou mřížkou webů, které opravdu používáte — automaticky seřazených podle toho, jak často A jak nedávno je navštěvujete (frecency). Žádné ruční nastavování, žádné kanály, žádný nepořádek. Vše se počítá lokálně ve vašem zařízení; historie nikdy neopustí prohlížeč.",
+  "cta": "Přidat do Chromu",
+  "demo": "Podívejte se, jak funguje",
+  "featuresTitle": "FUNKCE",
+  "features": [
+    {
+      "title": "Automatické řazení",
+      "body": "nejpoužívanější a nejnovější weby se dostanou nahoru."
+    },
+    {
+      "title": "Režimy řazení",
+      "body": "přepínejte mezi Nejpoužívanější, Nejnavštěvovanější a Nedávné."
+    },
+    {
+      "title": "Filtrování psaním",
+      "body": "začněte psát a mřížka se okamžitě zúží; když nic neodpovídá, prohledá se celá historie."
+    },
+    {
+      "title": "Klávesnice na prvním místě",
+      "body": "šipkami se pohybujete, Enter otevírá, Alt+1–9 otevře prvních devět. Podržením Alt zobrazíte čísla."
+    },
+    {
+      "title": "Vyhledávání z nové karty",
+      "body": "dotazy jdou do výchozího vyhledávače prohlížeče."
+    },
+    {
+      "title": "Připnutí a skrytí",
+      "body": "připněte důležité weby, skryjte nepotřebné (s možností vrátit zpět)."
+    },
+    {
+      "title": "Seznam blokovaných",
+      "body": "blokujte jednotlivé domény nebo vzory se zástupnými znaky."
+    },
+    {
+      "title": "Flexibilní ovládání",
+      "body": "zobrazte 12–100 dlaždic; řaďte podle posledního měsíce, roku nebo celé doby."
+    },
+    {
+      "title": "Světlý a tmavý motiv",
+      "body": "automaticky, nebo vynuceně světlý/tmavý."
+    },
+    {
+      "title": "Hodiny a pozdrav, volitelné a vypínatelné.",
+      "body": ""
+    },
+    {
+      "title": "51 jazyků, plně přeloženo.",
+      "body": ""
+    },
+    {
+      "title": "Okamžité",
+      "body": "řazení se obnovuje na pozadí, takže každá nová karta se otevře hned."
+    }
+  ],
+  "shots": "Snímky obrazovky",
+  "captions": [
+    "Automatické řazení — nejpoužívanější a nejnovější weby se dostanou nahoru.",
+    "Režimy řazení — přepínejte mezi Nejpoužívanější, Nejnavštěvovanější a Nedávné.",
+    "Klávesnice na prvním místě — šipkami se pohybujete, Enter otevírá, Alt+1–9 otevře prvních devět. Podržením Alt zobrazíte čísla.",
+    "Připnutí a skrytí — připněte důležité weby, skryjte nepotřebné (s možností vrátit zpět).",
+    "Světlý a tmavý motiv — automaticky, nebo vynuceně světlý/tmavý."
+  ],
+  "privacyTitle": "SOUKROMÍ OD ZÁKLADU",
+  "privacy": "Historie prohlížení se čte lokálně jen kvůli řazení webů a nikdy se nenahrává, neprodává ani nesdílí. Žádné účty. Žádné reklamy. Žádná analytika. Žádné sledování.",
+  "privacyLink": "Zásady ochrany soukromí",
+  "support": "Podpora"
+}

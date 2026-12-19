@@ -1,0 +1,73 @@
+{
+  "lang": "lt",
+  "dir": "ltr",
+  "images": "images/i18n/lt/",
+  "title": "Dažniausiai lankomi: Naujas skirtukas",
+  "description": "Privatus naujas skirtukas: dažniausiai lankomos svetainės pagal dažnumą ir naujumą. Viskas lieka jūsų įrenginyje.",
+  "lead": "Dažniausiai lankomi: Naujas skirtukas pakeičia naujo skirtuko puslapį tvarkingu tinkleliu iš svetainių, kuriomis iš tikrųjų naudojatės — automatiškai surikiuotų pagal tai, kaip dažnai IR kaip neseniai jas lankote (frecency). Jokio rankinio nustatymo, jokių sklaidos kanalų, jokios netvarkos. Viskas apskaičiuojama vietoje jūsų įrenginyje; jūsų istorija niekada nepalieka naršyklės.",
+  "cta": "Pridėti prie „Chrome“",
+  "demo": "Pažiūrėkite, kaip veikia",
+  "featuresTitle": "FUNKCIJOS",
+  "features": [
+    {
+      "title": "Automatinis reitingavimas",
+      "body": "dažniausiai ir neseniai naudotos svetainės iškyla į viršų."
+    },
+    {
+      "title": "Reitingavimo režimai",
+      "body": "perjunkite tarp „Dažniausiai naudojamos“, „Dažniausiai lankomos“ ir „Naujausios“."
+    },
+    {
+      "title": "Filtravimas rašant",
+      "body": "pradėkite rašyti ir tinklelis iškart susiaurėja; jei niekas neatitinka, ieškoma visoje istorijoje."
+    },
+    {
+      "title": "Pirmiausia klaviatūra",
+      "body": "rodyklėmis judama, Enter atidaro, Alt+1–9 atidaro pirmąsias devynias. Laikykite Alt, kad pamatytumėte numerius."
+    },
+    {
+      "title": "Paieška iš naujo skirtuko",
+      "body": "užklausos siunčiamos į numatytąjį naršyklės paieškos variklį."
+    },
+    {
+      "title": "Prisegimas ir slėpimas",
+      "body": "prisekite svarbias svetaines, paslėpkite nereikalingas (su anuliavimu)."
+    },
+    {
+      "title": "Blokuojamųjų sąrašas",
+      "body": "blokuokite atskirus domenus arba šablonus su pakaitos simboliais."
+    },
+    {
+      "title": "Lankstūs nustatymai",
+      "body": "rodykite 12–100 plytelių; reitinguokite pagal paskutinį mėnesį, metus ar visą laiką."
+    },
+    {
+      "title": "Šviesi ir tamsi tema",
+      "body": "automatiškai arba pasirinkite šviesią/tamsią."
+    },
+    {
+      "title": "Laikrodis ir pasisveikinimas",
+      "body": "pasirenkami ir išjungiami."
+    },
+    {
+      "title": "51 kalba, visiškai išversta.",
+      "body": ""
+    },
+    {
+      "title": "Akimirksniu",
+      "body": "reitingas atnaujinamas fone, todėl kiekvienas naujas skirtukas atsidaro iškart."
+    }
+  ],
+  "shots": "Ekrano kopijos",
+  "captions": [
+    "Automatinis reitingavimas — dažniausiai ir neseniai naudotos svetainės iškyla į viršų.",
+    "Reitingavimo režimai — perjunkite tarp „Dažniausiai naudojamos“, „Dažniausiai lankomos“ ir „Naujausios“.",
+    "Pirmiausia klaviatūra — rodyklėmis judama, Enter atidaro, Alt+1–9 atidaro pirmąsias devynias. Laikykite Alt, kad pamatytumėte numerius.",
+    "Prisegimas ir slėpimas — prisekite svarbias svetaines, paslėpkite nereikalingas (su anuliavimu).",
+    "Šviesi ir tamsi tema — automatiškai arba pasirinkite šviesią/tamsią."
+  ],
+  "privacyTitle": "PRIVATUMAS IŠ ESMĖS",
+  "privacy": "Naršymo istorija skaitoma tik vietoje, kad būtų surikiuotos svetainės, ir niekada neįkeliama, neparduodama ir nebendrinama. Jokių paskyrų. Jokių reklamų. Jokios analitikos. Jokio sekimo.",
+  "privacyLink": "Privatumo politika",
+  "support": "Pagalba"
+}

@@ -1,0 +1,73 @@
+{
+  "lang": "pl",
+  "dir": "ltr",
+  "images": "images/i18n/pl/",
+  "title": "Najczęściej odwiedzane: Nowa karta",
+  "description": "Prywatna nowa karta: najczęściej odwiedzane strony według częstotliwości i świeżości. Wszystko zostaje na Twoim urządzeniu.",
+  "lead": "Najczęściej odwiedzane: Nowa karta zastępuje stronę nowej karty przejrzystą siatką stron, z których naprawdę korzystasz — automatycznie uszeregowanych według tego, jak często I jak niedawno je odwiedzasz (frecency). Bez ręcznej konfiguracji, bez kanałów, bez bałaganu. Wszystko jest liczone lokalnie na Twoim urządzeniu; historia nigdy nie opuszcza przeglądarki.",
+  "cta": "Dodaj do Chrome",
+  "demo": "Zobacz, jak działa",
+  "featuresTitle": "FUNKCJE",
+  "features": [
+    {
+      "title": "Automatyczny ranking",
+      "body": "najczęściej i najświeżej używane strony trafiają na górę."
+    },
+    {
+      "title": "Tryby rankingu",
+      "body": "przełączaj między Najczęściej używane, Najczęściej odwiedzane i Ostatnie."
+    },
+    {
+      "title": "Filtrowanie podczas pisania",
+      "body": "zacznij pisać, a siatka od razu się zawęzi; jeśli nic nie pasuje, przeszukiwana jest cała historia."
+    },
+    {
+      "title": "Najpierw klawiatura",
+      "body": "strzałki do poruszania się, Enter do otwierania, Alt+1–9 dla pierwszych dziewięciu. Przytrzymaj Alt, aby zobaczyć numery."
+    },
+    {
+      "title": "Wyszukiwanie z nowej karty",
+      "body": "zapytania trafiają do domyślnej wyszukiwarki przeglądarki."
+    },
+    {
+      "title": "Przypinanie i ukrywanie",
+      "body": "przypnij ważne strony, ukryj niepotrzebne (z cofaniem)."
+    },
+    {
+      "title": "Lista blokowanych",
+      "body": "blokuj pojedyncze domeny lub wzorce z symbolami wieloznacznymi."
+    },
+    {
+      "title": "Elastyczne ustawienia",
+      "body": "pokazuj 12–100 kafelków; ranking z ostatniego miesiąca, roku lub całego czasu."
+    },
+    {
+      "title": "Jasny i ciemny motyw",
+      "body": "automatycznie lub wybrany jasny/ciemny."
+    },
+    {
+      "title": "Zegar i powitanie, opcjonalne i do wyłączenia.",
+      "body": ""
+    },
+    {
+      "title": "51 języków, pełne tłumaczenie.",
+      "body": ""
+    },
+    {
+      "title": "Natychmiast",
+      "body": "ranking odświeża się w tle, więc każda nowa karta otwiera się od razu."
+    }
+  ],
+  "shots": "Zrzuty ekranu",
+  "captions": [
+    "Automatyczny ranking — najczęściej i najświeżej używane strony trafiają na górę.",
+    "Tryby rankingu — przełączaj między Najczęściej używane, Najczęściej odwiedzane i Ostatnie.",
+    "Najpierw klawiatura — strzałki do poruszania się, Enter do otwierania, Alt+1–9 dla pierwszych dziewięciu. Przytrzymaj Alt, aby zobaczyć numery.",
+    "Przypinanie i ukrywanie — przypnij ważne strony, ukryj niepotrzebne (z cofaniem).",
+    "Jasny i ciemny motyw — automatycznie lub wybrany jasny/ciemny."
+  ],
+  "privacyTitle": "PRYWATNOŚĆ W ZAŁOŻENIU",
+  "privacy": "Historia przeglądania jest odczytywana tylko lokalnie, aby uszeregować strony, i nigdy nie jest wysyłana, sprzedawana ani udostępniana. Bez kont. Bez reklam. Bez analityki. Bez śledzenia.",
+  "privacyLink": "Polityka prywatności",
+  "support": "Pomoc"
+}

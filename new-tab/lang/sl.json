@@ -1,0 +1,73 @@
+{
+  "lang": "sl",
+  "dir": "ltr",
+  "images": "images/i18n/sl/",
+  "title": "Najpogosteje obiskani: Nov zavihek",
+  "description": "Nova kartica prikazuje vaše najbolj uporabljane strani, razvrščene lokalno po frekvenci in svežini. Nič ne zapusti vaše naprave.",
+  "lead": "Najpogosteje obiskani: Nov zavihek zamenja stran novega zavihka s preglednim mrežnim prikazom spletnih mest, ki jih res uporabljate — samodejno razvrščenih glede na to, kako pogosto IN kako nedavno jih obiskujete (frecency). Brez ročne nastavitve, brez virov, brez nereda. Vse se izračuna lokalno v vaši napravi; vaša zgodovina nikoli ne zapusti brskalnika.",
+  "cta": "Dodaj v Chrome",
+  "demo": "Oglejte si ga v akciji",
+  "featuresTitle": "FUNKCIJE",
+  "features": [
+    {
+      "title": "Samodejna razvrstitev",
+      "body": "najbolj uporabljana in nedavna spletna mesta se dvignejo na vrh."
+    },
+    {
+      "title": "Načini razvrščanja",
+      "body": "preklapljajte med Najbolj uporabljana, Najbolj obiskana in Nedavna."
+    },
+    {
+      "title": "Filtriranje med tipkanjem",
+      "body": "začnite tipkati in mreža se takoj zoži; če nič ne ustreza, se preišče celotna zgodovina."
+    },
+    {
+      "title": "Najprej tipkovnica",
+      "body": "puščice za premikanje, Enter za odpiranje, Alt+1–9 za prvih devet. Držite Alt, da vidite številke."
+    },
+    {
+      "title": "Iskanje iz novega zavihka",
+      "body": "poizvedbe gredo v privzeti iskalnik brskalnika."
+    },
+    {
+      "title": "Pripni in skrij",
+      "body": "pripnite pomembna spletna mesta, skrijte nepotrebna (z razveljavitvijo)."
+    },
+    {
+      "title": "Seznam blokiranih",
+      "body": "blokirajte posamezne domene ali vzorce z nadomestnimi znaki."
+    },
+    {
+      "title": "Prilagodljive nastavitve",
+      "body": "prikažite 12–100 ploščic; razvrstite po zadnjem mesecu, letu ali celotnem obdobju."
+    },
+    {
+      "title": "Svetla in temna tema",
+      "body": "samodejno ali izbrana svetla/temna."
+    },
+    {
+      "title": "Ura in pozdrav, neobvezna in ju je mogoče izklopiti.",
+      "body": ""
+    },
+    {
+      "title": "51 jezikov, v celoti prevedeno.",
+      "body": ""
+    },
+    {
+      "title": "Takoj",
+      "body": "razvrstitev se osvežuje v ozadju, zato se vsak nov zavihek odpre takoj."
+    }
+  ],
+  "shots": "Posnetki zaslona",
+  "captions": [
+    "Samodejna razvrstitev — najbolj uporabljana in nedavna spletna mesta se dvignejo na vrh.",
+    "Načini razvrščanja — preklapljajte med Najbolj uporabljana, Najbolj obiskana in Nedavna.",
+    "Najprej tipkovnica — puščice za premikanje, Enter za odpiranje, Alt+1–9 za prvih devet. Držite Alt, da vidite številke.",
+    "Pripni in skrij — pripnite pomembna spletna mesta, skrijte nepotrebna (z razveljavitvijo).",
+    "Svetla in temna tema — samodejno ali izbrana svetla/temna."
+  ],
+  "privacyTitle": "ZASEBNOST ŽE PO ZASNOVI",
+  "privacy": "Zgodovina brskanja se bere samo lokalno za razvrščanje spletnih mest in se nikoli ne naloži, proda ali deli. Brez računov. Brez oglasov. Brez analitike. Brez sledenja.",
+  "privacyLink": "Pravilnik o zasebnosti",
+  "support": "Podpora"
+}

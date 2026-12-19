@@ -1,14 +1,15 @@
 #!/usr/bin/env node
-// Builds the New Tab landing page in every language: new-tab/index.html is
-// English and new-tab/<language>/index.html the rest. The listing texts and
+// Builds the New Tab landing page: one URL, new-tab/index.html, written in
+// English, plus new-tab/lang/<language>.json for every language. new-tab/i18n.js
+// shows the visitor's language from those files. The listing texts and
 // messages.json come from the extension repo (its scripts/sync-site.mjs);
 // strings.json holds the few words only the website needs.
 //
-//   node new-tab/src/build.mjs           write the pages
-//   node new-tab/src/build.mjs --check   fail if a page is out of date
+//   node new-tab/src/build.mjs           write the page and language files
+//   node new-tab/src/build.mjs --check   fail if any of them is out of date
 
 import { existsSync } from "node:fs";
-import { mkdir, readdir, readFile, writeFile } from "node:fs/promises";
+import { mkdir, readdir, readFile, rm, writeFile } from "node:fs/promises";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 
@@ -30,7 +31,6 @@ const strings = JSON.parse(await readFile(path.join(SRC, "strings.json"), "utf8"
 const messages = JSON.parse(await readFile(path.join(SRC, "messages.json"), "utf8"));
 const locales = Object.keys(messages).sort();
 const tag = (locale) => locale.replace("_", "-");
-const dirOf = (locale) => (locale === "en" ? "" : `${tag(locale)}/`);
 const nativeName = (locale) => {
   const name = new Intl.DisplayNames([tag(locale)], { type: "language" }).of(tag(locale));
   return name.charAt(0).toLocaleUpperCase(tag(locale)) + name.slice(1);
@@ -57,35 +57,119 @@ function parseListing(text, locale) {
   };
 }
 
-function page(locale, listing) {
+function translation(locale, listing) {
   const s = strings[locale];
   const m = messages[locale];
   if (!s) throw new Error(`${locale}: missing from strings.json`);
-  const up = locale === "en" ? "" : "../";
-  const shots = `${up}images/i18n/${locale}/`;
-  const alternates = locales.map((other) =>
-    `<link rel="alternate" hreflang="${tag(other)}" href="${SITE}${dirOf(other)}">`).join("\n  ");
-  const options = locales.map((other) =>
-    `<option value="${up}${dirOf(other) || "./"}" lang="${tag(other)}"${other === locale ? " selected" : ""}>${esc(nativeName(other))}</option>`).join("");
-  const cards = listing.features.map((f) =>
+  return {
+    lang: tag(locale),
+    dir: RTL.has(locale) ? "rtl" : "ltr",
+    images: `images/i18n/${locale}/`,
+    title: m.extName,
+    description: m.extDescription,
+    lead: listing.intro,
+    cta: s.cta,
+    demo: s.demo,
+    featuresTitle: listing.featuresTitle,
+    features: listing.features.map(({ title, body }) => ({ title, body })),
+    shots: s.shots,
+    captions: SHOTS.map(([, bullet]) => listing.features[bullet].full),
+    privacyTitle: listing.privacyTitle,
+    privacy: listing.privacy,
+    privacyLink: m.privacyLink,
+    support: s.support,
+  };
+}
+
+function page(t) {
+  const options = locales.map((locale) =>
+    `<option value="${tag(locale)}" lang="${tag(locale)}"${locale === "en" ? " selected" : ""}>${esc(nativeName(locale))}</option>`).join("");
+  const cards = t.features.map((f) =>
     `<div class="card"><h3>${esc(f.title)}</h3>${f.body ? `<p>${esc(f.body)}</p>` : ""}</div>`).join("\n        ");
-  const figures = SHOTS.map(([file, bullet]) => {
-    const caption = esc(listing.features[bullet].full);
-    return `<figure><img src="${shots}${file}" alt="${caption}" width="1280" height="800" loading="lazy"><figcaption>${caption}</figcaption></figure>`;
-  }).join("\n        ");
+  const figures = SHOTS.map(([file], i) =>
+    `<figure><img src="${t.images}${file}" data-file="${file}" alt="${esc(t.captions[i])}" width="1280" height="800" loading="lazy"><figcaption>${esc(t.captions[i])}</figcaption></figure>`).join("\n        ");
 
   return `<!doctype html>
-<html lang="${tag(locale)}" dir="${RTL.has(locale) ? "rtl" : "ltr"}">
+<html lang="${t.lang}" dir="${t.dir}">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <title>${esc(m.extName)}</title>
-  <meta name="description" content="${esc(m.extDescription)}">
-  <link rel="canonical" href="${SITE}${dirOf(locale)}">
-  ${alternates}
-  <link rel="alternate" hreflang="x-default" href="${SITE}">
-  <link rel="icon" href="${up}images/icon.svg" type="image/svg+xml">
-  <style>
+  <title>${esc(t.title)}</title>
+  <meta name="description" content="${esc(t.description)}">
+  <link rel="canonical" href="${SITE}">
+  <link rel="icon" href="images/icon.svg" type="image/svg+xml">
+  <script>
+    // Hidden until i18n.js swaps in the visitor's language, so English doesn't flash first.
+    try {
+      var wanted = localStorage.getItem("newTabSiteLang") || (navigator.languages || [navigator.language])[0] || "en";
+      if (!/^en\\b/i.test(wanted)) document.documentElement.classList.add("i18n-wait");
+    } catch (e) {}
+  </script>
+${STYLE}
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <img class="icon" src="images/icon.svg" alt="" width="88" height="88">
+      <h1 data-t="title">${esc(t.title)}</h1>
+      <p class="lead" data-t="lead">${esc(t.lead)}</p>
+      <a class="btn" id="cta" data-t="cta" href="${STORE}?hl=${t.lang}" target="_blank" rel="noopener">${esc(t.cta)}</a>
+    </div>
+  </header>
+
+  <section class="demo">
+    <div class="wrap">
+      <h2 data-t="demo">${esc(t.demo)}</h2>
+      <video id="demo" controls playsinline preload="metadata" poster="${t.images}demo-poster.jpg">
+        <source src="${t.images}demo.webm" type="video/webm">
+        <source src="${t.images}demo.mp4" type="video/mp4">
+      </video>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <h2 class="eyebrow" data-t="featuresTitle">${esc(t.featuresTitle)}</h2>
+      <div class="features" id="features">
+        ${cards}
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <h2 data-t="shots">${esc(t.shots)}</h2>
+      <div class="shots" id="shots">
+        ${figures}
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="privacy">
+        <h2 class="eyebrow" data-t="privacyTitle">${esc(t.privacyTitle)}</h2>
+        <p data-t="privacy">${esc(t.privacy)}</p>
+        <a href="privacy.html" data-t="privacyLink">${esc(t.privacyLink)}</a>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="wrap">
+      <a href="../support.html?app=new-tab" data-t="support">${esc(t.support)}</a>
+      <a href="privacy.html" data-t="privacyLink">${esc(t.privacyLink)}</a>
+      <a href="https://github.com/eugland/apps">GitHub</a>
+      <div><select id="lang" aria-label="Language">${options}</select></div>
+    </div>
+  </footer>
+  <script src="i18n.js"></script>
+</body>
+</html>
+`;
+}
+
+const STYLE = `  <style>
     :root{
       color-scheme:light dark;
       --bg:#f6f7f9; --surface:#fff; --border:#e2e6ee; --ink:#202124; --muted:#5f6368; --accent:#1a73e8;
@@ -96,6 +180,7 @@ function page(locale, listing) {
       :root{--bg:#202124; --surface:#2b2c2f; --border:#3c4043; --ink:#e8eaed; --muted:#bdc1c6; --accent:#8ab4f8; --shadow:0 10px 30px rgba(0,0,0,.35)}
     }
     *{box-sizing:border-box}
+    .i18n-wait body{visibility:hidden}
     body{margin:0;background:var(--bg);color:var(--ink)}
     a{color:var(--accent);text-decoration:none}
     a:hover{text-decoration:underline}
@@ -125,112 +210,45 @@ function page(locale, listing) {
     footer{border-top:1px solid var(--border);padding:32px 0 56px;text-align:center;color:var(--muted);font-size:.92rem}
     footer a{margin:0 10px}
     footer select{margin-top:16px;font:inherit;padding:6px 10px;border-radius:8px;border:1px solid var(--border);background:var(--surface);color:var(--ink)}
-  </style>
-</head>
-<body>
-  <header>
-    <div class="wrap">
-      <img class="icon" src="${up}images/icon.svg" alt="" width="88" height="88">
-      <h1>${esc(m.extName)}</h1>
-      <p class="lead">${esc(listing.intro)}</p>
-      <a class="btn" href="${STORE}?hl=${tag(locale)}" target="_blank" rel="noopener">${esc(s.cta)}</a>
-    </div>
-  </header>
-
-  <section class="demo">
-    <div class="wrap">
-      <h2>${esc(s.demo)}</h2>
-      <video controls playsinline preload="metadata" poster="${shots}demo-poster.jpg">
-        <source src="${shots}demo.webm" type="video/webm">
-        <source src="${shots}demo.mp4" type="video/mp4">
-      </video>
-    </div>
-  </section>
-
-  <section>
-    <div class="wrap">
-      <h2 class="eyebrow">${esc(listing.featuresTitle)}</h2>
-      <div class="features">
-        ${cards}
-      </div>
-    </div>
-  </section>
-
-  <section>
-    <div class="wrap">
-      <h2>${esc(s.shots)}</h2>
-      <div class="shots">
-        ${figures}
-      </div>
-    </div>
-  </section>
-
-  <section>
-    <div class="wrap">
-      <div class="privacy">
-        <h2 class="eyebrow">${esc(listing.privacyTitle)}</h2>
-        <p>${esc(listing.privacy)}</p>
-        <a href="${up}privacy.html">${esc(m.privacyLink)}</a>
-      </div>
-    </div>
-  </section>
-
-  <footer>
-    <div class="wrap">
-      <a href="${up}../support.html?app=new-tab">${esc(s.support)}</a>
-      <a href="${up}privacy.html">${esc(m.privacyLink)}</a>
-      <a href="https://github.com/eugland/apps">GitHub</a>
-      <div><select aria-label="Language" onchange="localStorage.setItem('newTabSiteLang', this.selectedOptions[0].lang); location.href = this.value">${options}</select></div>
-    </div>
-  </footer>
-${locale === "en" ? `
-  <script>
-    (function () {
-      if (localStorage.getItem("newTabSiteLang")) return;
-      var have = ${JSON.stringify(locales.map(tag))};
-      var wanted = navigator.languages || [navigator.language];
-      for (var i = 0; i < wanted.length; i++) {
-        var code = wanted[i];
-        var match = have.indexOf(code) >= 0 ? code
-          : /^zh-(TW|HK|MO)|Hant/i.test(code) ? "zh-TW"
-          : /^zh/i.test(code) ? "zh-CN"
-          : /^pt-BR/i.test(code) ? "pt-BR"
-          : /^pt/i.test(code) ? "pt-PT"
-          : /^(nb|nn)\\b/i.test(code) ? "no"
-          : have.indexOf(code.split("-")[0]) >= 0 ? code.split("-")[0] : "";
-        if (match === "en") return;
-        if (match) { location.replace(match + "/" + location.search + location.hash); return; }
-      }
-    })();
-  </script>
-` : ""}</body>
-</html>
-`;
-}
+  </style>`;
 
 const check = process.argv.includes("--check");
-const stale = [];
+const outputs = new Map();
 for (const locale of locales) {
   const listing = parseListing(await readFile(path.join(SRC, `listing/${locale}.txt`), "utf8"), locale);
-  const html = page(locale, listing);
-  for (const ref of html.matchAll(/(?:src|poster|href)="((?:\.\.\/)*images\/[^"]+)"/g)) {
-    if (!existsSync(path.resolve(APP, dirOf(locale), ref[1]))) stale.push(`${locale}: missing ${ref[1]}`);
-  }
-  const file = path.join(APP, dirOf(locale), "index.html");
-  if (check) {
-    const current = existsSync(file) ? await readFile(file, "utf8") : "";
-    if (current !== html) stale.push(`${path.relative(APP, file)} is out of date`);
-  } else {
-    await mkdir(path.dirname(file), { recursive: true });
-    await writeFile(file, html);
+  const t = translation(locale, listing);
+  outputs.set(`lang/${t.lang}.json`, JSON.stringify(t, null, 2) + "\n");
+  if (locale === "en") outputs.set("index.html", page(t));
+}
+
+const stale = [];
+for (const locale of locales) {
+  for (const file of [...SHOTS.map(([name]) => name), "demo-poster.jpg", "demo.webm", "demo.mp4"]) {
+    if (!existsSync(path.join(APP, "images/i18n", locale, file))) stale.push(`${locale}: missing images/i18n/${locale}/${file}`);
   }
 }
-const extra = (await readdir(APP, { withFileTypes: true }))
-  .filter((d) => d.isDirectory() && d.name !== "src" && /^[a-z]{2,3}(-[A-Z]{2})?$/.test(d.name) && !locales.map(tag).includes(d.name));
-for (const d of extra) stale.push(`${d.name}/ is not a language in messages.json`);
+const expected = new Set([...outputs.keys()].filter((f) => f.startsWith("lang/")).map((f) => f.slice(5)));
+const leftovers = existsSync(path.join(APP, "lang")) ? (await readdir(path.join(APP, "lang"))).filter((f) => !expected.has(f)) : [];
+const oldPages = (await readdir(APP, { withFileTypes: true }))
+  .filter((d) => d.isDirectory() && /^[a-z]{2,3}(-[A-Z]{2})?$/.test(d.name) && locales.map(tag).includes(d.name))
+  .map((d) => d.name);
+
+if (check) {
+  for (const [file, content] of outputs) {
+    const current = existsSync(path.join(APP, file)) ? await readFile(path.join(APP, file), "utf8") : "";
+    if (current !== content) stale.push(`${file} is out of date`);
+  }
+  for (const f of leftovers) stale.push(`lang/${f} is not a language in messages.json`);
+  for (const d of oldPages) stale.push(`${d}/ is an old per-language page; the site now has one URL`);
+} else {
+  await mkdir(path.join(APP, "lang"), { recursive: true });
+  for (const [file, content] of outputs) await writeFile(path.join(APP, file), content);
+  for (const f of leftovers) await rm(path.join(APP, "lang", f));
+  for (const d of oldPages) await rm(path.join(APP, d), { recursive: true });
+}
 if (stale.length) {
   console.error(stale.join("\n"));
   if (check) console.error("Run: node new-tab/src/build.mjs");
   process.exit(1);
 }
-console.log(check ? `All ${locales.length} pages are up to date.` : `Wrote ${locales.length} pages.`);
+console.log(check ? `The page and ${expected.size} languages are up to date.` : `Wrote the page and ${expected.size} languages.`);

@@ -1,0 +1,73 @@
+{
+  "lang": "de",
+  "dir": "ltr",
+  "images": "images/i18n/de/",
+  "title": "Meistbesucht & Kürzlich: Neuer Tab",
+  "description": "Neuer Tab zeigt Ihre Top-N am häufigsten verwendeten Seiten, lokal nach Frecency sortiert. Nichts verlässt Ihr Gerät.",
+  "lead": "Meistbesucht & Kürzlich: Neuer Tab ersetzt Ihre Neuer-Tab-Seite durch ein übersichtliches Raster der Websites, die Sie wirklich nutzen — automatisch sortiert danach, wie oft UND wie kürzlich Sie sie besuchen (Frecency). Keine manuelle Einrichtung, keine Feeds, kein Durcheinander. Alles wird lokal auf Ihrem Gerät berechnet; Ihr Verlauf verlässt den Browser nie.",
+  "cta": "Zu Chrome hinzufügen",
+  "demo": "In Aktion ansehen",
+  "featuresTitle": "FUNKTIONEN",
+  "features": [
+    {
+      "title": "Automatisches Ranking",
+      "body": "Ihre meistgenutzten und zuletzt besuchten Websites rücken nach oben."
+    },
+    {
+      "title": "Ranking-Modi",
+      "body": "wechseln Sie zwischen „Meistgenutzt“, „Meistbesucht“ und „Zuletzt“."
+    },
+    {
+      "title": "Filtern beim Tippen",
+      "body": "einfach lostippen, und das Raster wird sofort eingegrenzt; passt nichts, wird der gesamte Verlauf durchsucht."
+    },
+    {
+      "title": "Tastatur zuerst",
+      "body": "Pfeiltasten zum Bewegen, Enter zum Öffnen, Alt+1–9 für die ersten neun. Halten Sie Alt gedrückt, um die Nummern zu sehen."
+    },
+    {
+      "title": "Suche direkt im neuen Tab",
+      "body": "Anfragen gehen an die Standardsuchmaschine Ihres Browsers."
+    },
+    {
+      "title": "Anheften & ausblenden",
+      "body": "heften Sie wichtige Websites an, blenden Sie unerwünschte aus (mit Rückgängig)."
+    },
+    {
+      "title": "Sperrliste",
+      "body": "sperren Sie einzelne Domains oder Muster mit Platzhaltern."
+    },
+    {
+      "title": "Flexible Einstellungen",
+      "body": "12–100 Kacheln anzeigen; nach letztem Monat, Jahr oder gesamter Zeit sortieren."
+    },
+    {
+      "title": "Helles & dunkles Design",
+      "body": "automatisch oder fest hell/dunkel."
+    },
+    {
+      "title": "Uhr und Begrüßung, optional und abschaltbar.",
+      "body": ""
+    },
+    {
+      "title": "51 Sprachen, vollständig übersetzt.",
+      "body": ""
+    },
+    {
+      "title": "Sofort da",
+      "body": "das Ranking wird im Hintergrund aktualisiert, sodass jeder neue Tab sofort öffnet."
+    }
+  ],
+  "shots": "Screenshots",
+  "captions": [
+    "Automatisches Ranking — Ihre meistgenutzten und zuletzt besuchten Websites rücken nach oben.",
+    "Ranking-Modi — wechseln Sie zwischen „Meistgenutzt“, „Meistbesucht“ und „Zuletzt“.",
+    "Tastatur zuerst — Pfeiltasten zum Bewegen, Enter zum Öffnen, Alt+1–9 für die ersten neun. Halten Sie Alt gedrückt, um die Nummern zu sehen.",
+    "Anheften & ausblenden — heften Sie wichtige Websites an, blenden Sie unerwünschte aus (mit Rückgängig).",
+    "Helles & dunkles Design — automatisch oder fest hell/dunkel."
+  ],
+  "privacyTitle": "PRIVAT VON GRUND AUF",
+  "privacy": "Ihr Browserverlauf wird nur lokal gelesen, um Websites zu sortieren, und niemals hochgeladen, verkauft oder geteilt. Keine Konten. Keine Werbung. Keine Analysen. Kein Tracking.",
+  "privacyLink": "Datenschutzerklärung",
+  "support": "Support"
+}

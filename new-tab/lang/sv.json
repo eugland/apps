@@ -1,0 +1,73 @@
+{
+  "lang": "sv",
+  "dir": "ltr",
+  "images": "images/i18n/sv/",
+  "title": "Mest besökta & Senaste: Ny flik",
+  "description": "Ny flik som visar dina topp-N mest använda webbplatser, rankade lokalt efter frekvens. Ingenting lämnar din enhet.",
+  "lead": "Mest besökta & Senaste: Ny flik ersätter sidan för ny flik med ett luftigt rutnät av de webbplatser du faktiskt använder — automatiskt rangordnade efter hur ofta OCH hur nyligen du besöker dem (frecency). Ingen manuell inställning, inga flöden, inget krångel. Allt beräknas lokalt på din enhet; din historik lämnar aldrig webbläsaren.",
+  "cta": "Lägg till i Chrome",
+  "demo": "Se den i aktion",
+  "featuresTitle": "FUNKTIONER",
+  "features": [
+    {
+      "title": "Automatisk rangordning",
+      "body": "dina mest använda och senaste webbplatser hamnar överst."
+    },
+    {
+      "title": "Rangordningslägen",
+      "body": "växla mellan Mest använda, Mest besökta och Senaste."
+    },
+    {
+      "title": "Filtrera medan du skriver",
+      "body": "börja skriva så krymper rutnätet direkt; om inget matchar söks hela historiken."
+    },
+    {
+      "title": "Tangentbordet först",
+      "body": "piltangenter för att flytta, Enter för att öppna, Alt+1–9 för de nio första. Håll ned Alt för att se siffrorna."
+    },
+    {
+      "title": "Sök från den nya fliken",
+      "body": "sökningar går till webbläsarens standardsökmotor."
+    },
+    {
+      "title": "Fäst och dölj",
+      "body": "fäst de viktiga webbplatserna, dölj dem du inte vill se (med ångra)."
+    },
+    {
+      "title": "Blockeringslista",
+      "body": "blockera enskilda domäner eller mönster med jokertecken."
+    },
+    {
+      "title": "Flexibla inställningar",
+      "body": "visa 12–100 rutor; rangordna efter senaste månaden, året eller hela tiden."
+    },
+    {
+      "title": "Ljust och mörkt tema",
+      "body": "automatiskt, eller välj ljust/mörkt."
+    },
+    {
+      "title": "Klocka och hälsning, valfria och går att stänga av.",
+      "body": ""
+    },
+    {
+      "title": "51 språk, helt översatt.",
+      "body": ""
+    },
+    {
+      "title": "Direkt",
+      "body": "rangordningen uppdateras i bakgrunden, så varje ny flik öppnas direkt."
+    }
+  ],
+  "shots": "Skärmbilder",
+  "captions": [
+    "Automatisk rangordning — dina mest använda och senaste webbplatser hamnar överst.",
+    "Rangordningslägen — växla mellan Mest använda, Mest besökta och Senaste.",
+    "Tangentbordet först — piltangenter för att flytta, Enter för att öppna, Alt+1–9 för de nio första. Håll ned Alt för att se siffrorna.",
+    "Fäst och dölj — fäst de viktiga webbplatserna, dölj dem du inte vill se (med ångra).",
+    "Ljust och mörkt tema — automatiskt, eller välj ljust/mörkt."
+  ],
+  "privacyTitle": "PRIVAT FRÅN GRUNDEN",
+  "privacy": "Din webbhistorik läses bara lokalt för att rangordna webbplatser och laddas aldrig upp, säljs eller delas. Inga konton. Inga annonser. Ingen analys. Ingen spårning.",
+  "privacyLink": "Integritetspolicy",
+  "support": "Support"
+}

@@ -11,9 +11,10 @@ Live: https://eugland.github.io/apps/
 ```
 index.html          Landing hub linking to each app
 new-tab/            Most Visited & Recent: New Tab
-  index.html          landing page, English (generated)
-  <language>/         landing page in 50 more languages (generated)
-  src/                what the pages are built from; build.mjs builds them
+  index.html          landing page, one URL for every language (generated)
+  lang/               the page's text in 51 languages (generated)
+  i18n.js             shows the visitor's language
+  src/                what the page is built from; build.mjs builds it
   privacy.html        privacy policy
   images/ audio/ scripts/
 wechat/             WeChat Image Downloader

@@ -1,0 +1,73 @@
+{
+  "lang": "en",
+  "dir": "ltr",
+  "images": "images/i18n/en/",
+  "title": "Most Visited & Recent: New Tab",
+  "description": "A private new tab that ranks your most visited sites by frequency and recency—all computed locally on your device.",
+  "lead": "Most Visited & Recent: New Tab replaces your new-tab page with a clean grid of the sites you actually use — ranked automatically by how often AND how recently you visit (frecency). No manual setup, no feeds, no clutter. Everything is computed locally on your device; your history never leaves the browser.",
+  "cta": "Add to Chrome — it's free",
+  "demo": "See it in action",
+  "featuresTitle": "FEATURES",
+  "features": [
+    {
+      "title": "Automatic ranking",
+      "body": "your most-used and most-recent sites rise to the top."
+    },
+    {
+      "title": "Ranking modes",
+      "body": "switch between Most Used, Most Visited, and Recent."
+    },
+    {
+      "title": "Type-to-filter launcher",
+      "body": "start typing to narrow the grid instantly; if nothing matches, it searches your whole history."
+    },
+    {
+      "title": "Keyboard first",
+      "body": "arrow keys to move, Enter to open, Alt+1–9 for the top nine. Hold Alt to see the numbers."
+    },
+    {
+      "title": "Search from the new tab",
+      "body": "queries go to your browser's default search engine."
+    },
+    {
+      "title": "Pin & hide",
+      "body": "pin the sites that matter, hide the ones you don't (with undo)."
+    },
+    {
+      "title": "Blocklist",
+      "body": "block individual domains or wildcard patterns."
+    },
+    {
+      "title": "Flexible controls",
+      "body": "show 12–100 tiles; rank by last month, year, or all time."
+    },
+    {
+      "title": "Light & dark theme",
+      "body": "auto, or force light/dark."
+    },
+    {
+      "title": "Clock + greeting, optional and toggleable.",
+      "body": ""
+    },
+    {
+      "title": "51 languages, fully localized.",
+      "body": ""
+    },
+    {
+      "title": "Instant",
+      "body": "the ranking refreshes in the background, so every new tab opens immediately."
+    }
+  ],
+  "shots": "Screenshots",
+  "captions": [
+    "Automatic ranking — your most-used and most-recent sites rise to the top.",
+    "Ranking modes — switch between Most Used, Most Visited, and Recent.",
+    "Keyboard first — arrow keys to move, Enter to open, Alt+1–9 for the top nine. Hold Alt to see the numbers.",
+    "Pin & hide — pin the sites that matter, hide the ones you don't (with undo).",
+    "Light & dark theme — auto, or force light/dark."
+  ],
+  "privacyTitle": "PRIVATE BY DESIGN",
+  "privacy": "Your browsing history is read locally to rank sites and is never uploaded, sold, or shared. No accounts. No ads. No analytics. No tracking.",
+  "privacyLink": "Privacy policy",
+  "support": "Support"
+}

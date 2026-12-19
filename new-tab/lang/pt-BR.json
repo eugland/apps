@@ -1,0 +1,73 @@
+{
+  "lang": "pt-BR",
+  "dir": "ltr",
+  "images": "images/i18n/pt_BR/",
+  "title": "Mais visitados e recentes: Nova aba",
+  "description": "Nova aba mostrando seus sites mais usados, classificados localmente por frequência. Nada sai do seu dispositivo.",
+  "lead": "Mais visitados e recentes: Nova aba substitui a página de nova guia por uma grade limpa com os sites que você realmente usa — classificados automaticamente pela frequência E pela recência das suas visitas (frecency). Sem configuração manual, sem feeds, sem bagunça. Tudo é calculado localmente no seu dispositivo; seu histórico nunca sai do navegador.",
+  "cta": "Adicionar ao Chrome",
+  "demo": "Veja em ação",
+  "featuresTitle": "RECURSOS",
+  "features": [
+    {
+      "title": "Classificação automática",
+      "body": "os sites que você mais usa e os mais recentes sobem para o topo."
+    },
+    {
+      "title": "Modos de classificação",
+      "body": "alterne entre Mais usados, Mais visitados e Recentes."
+    },
+    {
+      "title": "Filtro ao digitar",
+      "body": "comece a digitar e a grade se reduz na hora; se nada corresponder, a busca vai para todo o seu histórico."
+    },
+    {
+      "title": "Teclado em primeiro lugar",
+      "body": "setas para navegar, Enter para abrir, Alt+1–9 para os nove primeiros. Segure Alt para ver os números."
+    },
+    {
+      "title": "Pesquise pela nova guia",
+      "body": "as buscas vão para o mecanismo de pesquisa padrão do navegador."
+    },
+    {
+      "title": "Fixar e ocultar",
+      "body": "fixe os sites importantes e oculte os que você não quer (com desfazer)."
+    },
+    {
+      "title": "Lista de bloqueio",
+      "body": "bloqueie domínios específicos ou padrões com curingas."
+    },
+    {
+      "title": "Controles flexíveis",
+      "body": "mostre de 12 a 100 blocos; classifique pelo último mês, último ano ou todo o período."
+    },
+    {
+      "title": "Tema claro e escuro",
+      "body": "automático, ou escolha claro/escuro."
+    },
+    {
+      "title": "Relógio e saudação, opcionais e desativáveis.",
+      "body": ""
+    },
+    {
+      "title": "51 idiomas, totalmente traduzido.",
+      "body": ""
+    },
+    {
+      "title": "Instantâneo",
+      "body": "a classificação é atualizada em segundo plano, então cada nova guia abre na hora."
+    }
+  ],
+  "shots": "Capturas de tela",
+  "captions": [
+    "Classificação automática — os sites que você mais usa e os mais recentes sobem para o topo.",
+    "Modos de classificação — alterne entre Mais usados, Mais visitados e Recentes.",
+    "Teclado em primeiro lugar — setas para navegar, Enter para abrir, Alt+1–9 para os nove primeiros. Segure Alt para ver os números.",
+    "Fixar e ocultar — fixe os sites importantes e oculte os que você não quer (com desfazer).",
+    "Tema claro e escuro — automático, ou escolha claro/escuro."
+  ],
+  "privacyTitle": "PRIVADO DESDE A CONCEPÇÃO",
+  "privacy": "Seu histórico de navegação é lido localmente para classificar os sites e nunca é enviado, vendido ou compartilhado. Sem contas. Sem anúncios. Sem análises. Sem rastreamento.",
+  "privacyLink": "Política de privacidade",
+  "support": "Suporte"
+}

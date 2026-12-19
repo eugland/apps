@@ -1,0 +1,73 @@
+{
+  "lang": "hr",
+  "dir": "ltr",
+  "images": "images/i18n/hr/",
+  "title": "Najposjećeniji i nedavni: Nova kartica",
+  "description": "Privatna nova kartica: vaše najposjećenije stranice, poredane po učestalosti i nedavnosti. Sve ostaje na vašem uređaju.",
+  "lead": "Najposjećeniji i nedavni: Nova kartica zamjenjuje stranicu nove kartice preglednom mrežom stranica koje stvarno koristite — automatski poredanih prema tome koliko često I koliko nedavno ih posjećujete (frecency). Bez ručnog postavljanja, bez feedova, bez nereda. Sve se izračunava lokalno na vašem uređaju; vaša povijest nikad ne napušta preglednik.",
+  "cta": "Dodaj u Chrome",
+  "demo": "Pogledajte kako radi",
+  "featuresTitle": "ZNAČAJKE",
+  "features": [
+    {
+      "title": "Automatsko rangiranje",
+      "body": "najkorištenije i najnovije stranice penju se na vrh."
+    },
+    {
+      "title": "Načini rangiranja",
+      "body": "prebacujte između Najkorištenije, Najposjećenije i Nedavno."
+    },
+    {
+      "title": "Filtriranje tipkanjem",
+      "body": "počnite tipkati i mreža se odmah suzi; ako ništa ne odgovara, pretražuje se cijela povijest."
+    },
+    {
+      "title": "Tipkovnica na prvom mjestu",
+      "body": "strelice za kretanje, Enter za otvaranje, Alt+1–9 za prvih devet. Držite Alt da vidite brojeve."
+    },
+    {
+      "title": "Pretraživanje iz nove kartice",
+      "body": "upiti idu zadanoj tražilici vašeg preglednika."
+    },
+    {
+      "title": "Prikvači i sakrij",
+      "body": "prikvačite važne stranice, sakrijte nepotrebne (s poništavanjem)."
+    },
+    {
+      "title": "Popis blokiranih",
+      "body": "blokirajte pojedine domene ili uzorke sa zamjenskim znakovima."
+    },
+    {
+      "title": "Fleksibilne postavke",
+      "body": "prikažite 12–100 pločica; rangirajte po zadnjem mjesecu, godini ili cijelom razdoblju."
+    },
+    {
+      "title": "Svijetla i tamna tema",
+      "body": "automatski ili prisilno svijetla/tamna."
+    },
+    {
+      "title": "Sat i pozdrav, neobavezni i mogu se isključiti.",
+      "body": ""
+    },
+    {
+      "title": "51 jezik, potpuno prevedeno.",
+      "body": ""
+    },
+    {
+      "title": "Trenutačno",
+      "body": "rangiranje se osvježava u pozadini, pa se svaka nova kartica odmah otvara."
+    }
+  ],
+  "shots": "Snimke zaslona",
+  "captions": [
+    "Automatsko rangiranje — najkorištenije i najnovije stranice penju se na vrh.",
+    "Načini rangiranja — prebacujte između Najkorištenije, Najposjećenije i Nedavno.",
+    "Tipkovnica na prvom mjestu — strelice za kretanje, Enter za otvaranje, Alt+1–9 za prvih devet. Držite Alt da vidite brojeve.",
+    "Prikvači i sakrij — prikvačite važne stranice, sakrijte nepotrebne (s poništavanjem).",
+    "Svijetla i tamna tema — automatski ili prisilno svijetla/tamna."
+  ],
+  "privacyTitle": "PRIVATNOST PO DIZAJNU",
+  "privacy": "Vaša povijest pregledavanja čita se samo lokalno radi rangiranja stranica i nikad se ne prenosi, ne prodaje niti dijeli. Bez računa. Bez oglasa. Bez analitike. Bez praćenja.",
+  "privacyLink": "Pravila o privatnosti",
+  "support": "Podrška"
+}

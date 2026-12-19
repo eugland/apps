@@ -12,5 +12,5 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 24
-      - name: Every language page is built from the current sources
+      - name: The page and its languages are built from the current sources
         run: node new-tab/src/build.mjs --check

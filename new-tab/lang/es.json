@@ -1,0 +1,73 @@
+{
+  "lang": "es",
+  "dir": "ltr",
+  "images": "images/i18n/es/",
+  "title": "Más visitados y recientes: Pestaña nueva",
+  "description": "Nueva pestaña que muestra tus sitios más usados, ordenados localmente por frecuencia. Nada sale de tu dispositivo.",
+  "lead": "Más visitados y recientes: Pestaña nueva sustituye la página de nueva pestaña por una cuadrícula limpia con los sitios que realmente usas — ordenados automáticamente según la frecuencia Y la recencia de tus visitas (frecency). Sin configuración manual, sin feeds, sin desorden. Todo se calcula localmente en tu dispositivo; tu historial nunca sale del navegador.",
+  "cta": "Añadir a Chrome",
+  "demo": "Míralo en acción",
+  "featuresTitle": "FUNCIONES",
+  "features": [
+    {
+      "title": "Clasificación automática",
+      "body": "los sitios que más usas y los más recientes suben arriba."
+    },
+    {
+      "title": "Modos de clasificación",
+      "body": "cambia entre Más usados, Más visitados y Recientes."
+    },
+    {
+      "title": "Filtro al escribir",
+      "body": "empieza a escribir y la cuadrícula se reduce al instante; si nada coincide, busca en todo tu historial."
+    },
+    {
+      "title": "Primero el teclado",
+      "body": "flechas para moverte, Intro para abrir, Alt+1–9 para los nueve primeros. Mantén pulsada Alt para ver los números."
+    },
+    {
+      "title": "Busca desde la nueva pestaña",
+      "body": "las búsquedas van al buscador predeterminado de tu navegador."
+    },
+    {
+      "title": "Fijar y ocultar",
+      "body": "fija los sitios importantes y oculta los que no quieras (con deshacer)."
+    },
+    {
+      "title": "Lista de bloqueo",
+      "body": "bloquea dominios concretos o patrones con comodines."
+    },
+    {
+      "title": "Controles flexibles",
+      "body": "muestra de 12 a 100 mosaicos; clasifica por el último mes, el último año o todo el tiempo."
+    },
+    {
+      "title": "Tema claro y oscuro",
+      "body": "automático, o fuerza claro/oscuro."
+    },
+    {
+      "title": "Reloj y saludo, opcionales y desactivables.",
+      "body": ""
+    },
+    {
+      "title": "51 idiomas, totalmente traducido.",
+      "body": ""
+    },
+    {
+      "title": "Instantáneo",
+      "body": "la clasificación se actualiza en segundo plano, así que cada nueva pestaña se abre al momento."
+    }
+  ],
+  "shots": "Capturas de pantalla",
+  "captions": [
+    "Clasificación automática — los sitios que más usas y los más recientes suben arriba.",
+    "Modos de clasificación — cambia entre Más usados, Más visitados y Recientes.",
+    "Primero el teclado — flechas para moverte, Intro para abrir, Alt+1–9 para los nueve primeros. Mantén pulsada Alt para ver los números.",
+    "Fijar y ocultar — fija los sitios importantes y oculta los que no quieras (con deshacer).",
+    "Tema claro y oscuro — automático, o fuerza claro/oscuro."
+  ],
+  "privacyTitle": "PRIVADO POR DISEÑO",
+  "privacy": "Tu historial de navegación se lee localmente para clasificar los sitios y nunca se sube, se vende ni se comparte. Sin cuentas. Sin anuncios. Sin analíticas. Sin rastreo.",
+  "privacyLink": "Política de privacidad",
+  "support": "Soporte"
+}

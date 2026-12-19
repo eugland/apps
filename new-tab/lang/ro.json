@@ -1,0 +1,73 @@
+{
+  "lang": "ro",
+  "dir": "ltr",
+  "images": "images/i18n/ro/",
+  "title": "Cele mai vizitate și recente: Filă nouă",
+  "description": "Filă nouă care afișează site-urile tale top-N cele mai utilizate, clasate local după frecvență. Nimic nu părăsește dispozitivul tău.",
+  "lead": "Cele mai vizitate și recente: Filă nouă înlocuiește pagina de filă nouă cu o grilă aerisită a site-urilor pe care le folosești cu adevărat — ordonate automat după cât de des ȘI cât de recent le vizitezi (frecency). Fără configurare manuală, fără fluxuri, fără aglomerație. Totul se calculează local, pe dispozitivul tău; istoricul tău nu părăsește niciodată browserul.",
+  "cta": "Adaugă în Chrome",
+  "demo": "Vezi-l în acțiune",
+  "featuresTitle": "FUNCȚII",
+  "features": [
+    {
+      "title": "Clasament automat",
+      "body": "site-urile cele mai folosite și cele mai recente urcă în top."
+    },
+    {
+      "title": "Moduri de clasament",
+      "body": "comută între Cele mai folosite, Cele mai vizitate și Recente."
+    },
+    {
+      "title": "Filtrare la tastare",
+      "body": "începe să tastezi și grila se restrânge imediat; dacă nu se potrivește nimic, se caută în tot istoricul."
+    },
+    {
+      "title": "Tastatura pe primul loc",
+      "body": "săgeți pentru deplasare, Enter pentru deschidere, Alt+1–9 pentru primele nouă. Ține apăsat Alt ca să vezi numerele."
+    },
+    {
+      "title": "Căutare din fila nouă",
+      "body": "căutările merg la motorul de căutare implicit al browserului."
+    },
+    {
+      "title": "Fixare și ascundere",
+      "body": "fixează site-urile importante, ascunde-le pe cele nedorite (cu anulare)."
+    },
+    {
+      "title": "Listă de blocare",
+      "body": "blochează domenii individuale sau modele cu metacaractere."
+    },
+    {
+      "title": "Setări flexibile",
+      "body": "afișează 12–100 de casete; clasează după ultima lună, ultimul an sau tot timpul."
+    },
+    {
+      "title": "Temă luminoasă și întunecată",
+      "body": "automat sau la alegere."
+    },
+    {
+      "title": "Ceas și salut, opționale și dezactivabile.",
+      "body": ""
+    },
+    {
+      "title": "51 de limbi, traducere completă.",
+      "body": ""
+    },
+    {
+      "title": "Instant",
+      "body": "clasamentul se actualizează în fundal, așa că fiecare filă nouă se deschide imediat."
+    }
+  ],
+  "shots": "Capturi de ecran",
+  "captions": [
+    "Clasament automat — site-urile cele mai folosite și cele mai recente urcă în top.",
+    "Moduri de clasament — comută între Cele mai folosite, Cele mai vizitate și Recente.",
+    "Tastatura pe primul loc — săgeți pentru deplasare, Enter pentru deschidere, Alt+1–9 pentru primele nouă. Ține apăsat Alt ca să vezi numerele.",
+    "Fixare și ascundere — fixează site-urile importante, ascunde-le pe cele nedorite (cu anulare).",
+    "Temă luminoasă și întunecată — automat sau la alegere."
+  ],
+  "privacyTitle": "PRIVAT PRIN DESIGN",
+  "privacy": "Istoricul de navigare este citit local doar pentru a ordona site-urile și nu este niciodată încărcat, vândut sau partajat. Fără conturi. Fără reclame. Fără analize. Fără urmărire.",
+  "privacyLink": "Politică de confidențialitate",
+  "support": "Asistență"
+}

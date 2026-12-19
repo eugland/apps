@@ -1,0 +1,73 @@
+{
+  "lang": "tr",
+  "dir": "ltr",
+  "images": "images/i18n/tr/",
+  "title": "En Çok Ziyaret Edilen: Yeni Sekme",
+  "description": "En çok kullanılan sitelerinizin yerel olarak frecency sırasına göre listelendiği yeni sekme. Hiçbir şey cihazınızdan çıkmaz.",
+  "lead": "En Çok Ziyaret Edilen: Yeni Sekme, yeni sekme sayfanızı gerçekten kullandığınız sitelerden oluşan düzenli bir ızgarayla değiştirir — siteleri ne sıklıkla VE ne kadar yakın zamanda ziyaret ettiğinize göre otomatik sıralar (frecency). Elle kurulum yok, akış yok, karmaşa yok. Her şey cihazınızda yerel olarak hesaplanır; geçmişiniz tarayıcıdan asla çıkmaz.",
+  "cta": "Chrome'a ekle",
+  "demo": "Nasıl çalıştığını görün",
+  "featuresTitle": "ÖZELLİKLER",
+  "features": [
+    {
+      "title": "Otomatik sıralama",
+      "body": "en çok ve en son kullandığınız siteler en üste çıkar."
+    },
+    {
+      "title": "Sıralama modları",
+      "body": "En çok kullanılan, En çok ziyaret edilen ve Son kullanılan arasında geçiş yapın."
+    },
+    {
+      "title": "Yazarak filtreleme",
+      "body": "yazmaya başlayın, ızgara anında daralsın; eşleşme yoksa tüm geçmişinizde arama yapılır."
+    },
+    {
+      "title": "Önce klavye",
+      "body": "hareket için ok tuşları, açmak için Enter, ilk dokuz site için Alt+1–9. Numaraları görmek için Alt tuşunu basılı tutun."
+    },
+    {
+      "title": "Yeni sekmeden arama",
+      "body": "sorgular tarayıcınızın varsayılan arama motoruna gider."
+    },
+    {
+      "title": "Sabitle ve gizle",
+      "body": "önemli siteleri sabitleyin, istemediklerinizi gizleyin (geri alınabilir)."
+    },
+    {
+      "title": "Engelleme listesi",
+      "body": "tek tek alan adlarını veya joker karakterli kalıpları engelleyin."
+    },
+    {
+      "title": "Esnek ayarlar",
+      "body": "12–100 kutucuk gösterin; son ay, son yıl veya tüm zamanlara göre sıralayın."
+    },
+    {
+      "title": "Açık ve koyu tema",
+      "body": "otomatik ya da açık/koyu seçin."
+    },
+    {
+      "title": "Saat ve karşılama mesajı, isteğe bağlı ve kapatılabilir.",
+      "body": ""
+    },
+    {
+      "title": "51 dil, tamamen çevrilmiş.",
+      "body": ""
+    },
+    {
+      "title": "Anında",
+      "body": "sıralama arka planda yenilenir, böylece her yeni sekme hemen açılır."
+    }
+  ],
+  "shots": "Ekran görüntüleri",
+  "captions": [
+    "Otomatik sıralama — en çok ve en son kullandığınız siteler en üste çıkar.",
+    "Sıralama modları — En çok kullanılan, En çok ziyaret edilen ve Son kullanılan arasında geçiş yapın.",
+    "Önce klavye — hareket için ok tuşları, açmak için Enter, ilk dokuz site için Alt+1–9. Numaraları görmek için Alt tuşunu basılı tutun.",
+    "Sabitle ve gizle — önemli siteleri sabitleyin, istemediklerinizi gizleyin (geri alınabilir).",
+    "Açık ve koyu tema — otomatik ya da açık/koyu seçin."
+  ],
+  "privacyTitle": "TASARIMDAN GİZLİLİK",
+  "privacy": "Tarama geçmişiniz yalnızca siteleri sıralamak için cihazınızda okunur; asla yüklenmez, satılmaz veya paylaşılmaz. Hesap yok. Reklam yok. Analiz yok. İzleme yok.",
+  "privacyLink": "Gizlilik politikası",
+  "support": "Destek"
+}

@@ -6,59 +6,14 @@
   <title>Most Visited &amp; Recent: New Tab</title>
   <meta name="description" content="A private new tab that ranks your most visited sites by frequency and recency—all computed locally on your device.">
   <link rel="canonical" href="https://eugland.github.io/apps/new-tab/">
-  <link rel="alternate" hreflang="am" href="https://eugland.github.io/apps/new-tab/am/">
-  <link rel="alternate" hreflang="ar" href="https://eugland.github.io/apps/new-tab/ar/">
-  <link rel="alternate" hreflang="bg" href="https://eugland.github.io/apps/new-tab/bg/">
-  <link rel="alternate" hreflang="bn" href="https://eugland.github.io/apps/new-tab/bn/">
-  <link rel="alternate" hreflang="ca" href="https://eugland.github.io/apps/new-tab/ca/">
-  <link rel="alternate" hreflang="cs" href="https://eugland.github.io/apps/new-tab/cs/">
-  <link rel="alternate" hreflang="da" href="https://eugland.github.io/apps/new-tab/da/">
-  <link rel="alternate" hreflang="de" href="https://eugland.github.io/apps/new-tab/de/">
-  <link rel="alternate" hreflang="el" href="https://eugland.github.io/apps/new-tab/el/">
-  <link rel="alternate" hreflang="en" href="https://eugland.github.io/apps/new-tab/">
-  <link rel="alternate" hreflang="es" href="https://eugland.github.io/apps/new-tab/es/">
-  <link rel="alternate" hreflang="et" href="https://eugland.github.io/apps/new-tab/et/">
-  <link rel="alternate" hreflang="fa" href="https://eugland.github.io/apps/new-tab/fa/">
-  <link rel="alternate" hreflang="fi" href="https://eugland.github.io/apps/new-tab/fi/">
-  <link rel="alternate" hreflang="fil" href="https://eugland.github.io/apps/new-tab/fil/">
-  <link rel="alternate" hreflang="fr" href="https://eugland.github.io/apps/new-tab/fr/">
-  <link rel="alternate" hreflang="gu" href="https://eugland.github.io/apps/new-tab/gu/">
-  <link rel="alternate" hreflang="he" href="https://eugland.github.io/apps/new-tab/he/">
-  <link rel="alternate" hreflang="hi" href="https://eugland.github.io/apps/new-tab/hi/">
-  <link rel="alternate" hreflang="hr" href="https://eugland.github.io/apps/new-tab/hr/">
-  <link rel="alternate" hreflang="hu" href="https://eugland.github.io/apps/new-tab/hu/">
-  <link rel="alternate" hreflang="id" href="https://eugland.github.io/apps/new-tab/id/">
-  <link rel="alternate" hreflang="it" href="https://eugland.github.io/apps/new-tab/it/">
-  <link rel="alternate" hreflang="ja" href="https://eugland.github.io/apps/new-tab/ja/">
-  <link rel="alternate" hreflang="kn" href="https://eugland.github.io/apps/new-tab/kn/">
-  <link rel="alternate" hreflang="ko" href="https://eugland.github.io/apps/new-tab/ko/">
-  <link rel="alternate" hreflang="lt" href="https://eugland.github.io/apps/new-tab/lt/">
-  <link rel="alternate" hreflang="lv" href="https://eugland.github.io/apps/new-tab/lv/">
-  <link rel="alternate" hreflang="ml" href="https://eugland.github.io/apps/new-tab/ml/">
-  <link rel="alternate" hreflang="mr" href="https://eugland.github.io/apps/new-tab/mr/">
-  <link rel="alternate" hreflang="ms" href="https://eugland.github.io/apps/new-tab/ms/">
-  <link rel="alternate" hreflang="nl" href="https://eugland.github.io/apps/new-tab/nl/">
-  <link rel="alternate" hreflang="no" href="https://eugland.github.io/apps/new-tab/no/">
-  <link rel="alternate" hreflang="pl" href="https://eugland.github.io/apps/new-tab/pl/">
-  <link rel="alternate" hreflang="pt-BR" href="https://eugland.github.io/apps/new-tab/pt-BR/">
-  <link rel="alternate" hreflang="pt-PT" href="https://eugland.github.io/apps/new-tab/pt-PT/">
-  <link rel="alternate" hreflang="ro" href="https://eugland.github.io/apps/new-tab/ro/">
-  <link rel="alternate" hreflang="ru" href="https://eugland.github.io/apps/new-tab/ru/">
-  <link rel="alternate" hreflang="sk" href="https://eugland.github.io/apps/new-tab/sk/">
-  <link rel="alternate" hreflang="sl" href="https://eugland.github.io/apps/new-tab/sl/">
-  <link rel="alternate" hreflang="sr" href="https://eugland.github.io/apps/new-tab/sr/">
-  <link rel="alternate" hreflang="sv" href="https://eugland.github.io/apps/new-tab/sv/">
-  <link rel="alternate" hreflang="sw" href="https://eugland.github.io/apps/new-tab/sw/">
-  <link rel="alternate" hreflang="ta" href="https://eugland.github.io/apps/new-tab/ta/">
-  <link rel="alternate" hreflang="te" href="https://eugland.github.io/apps/new-tab/te/">
-  <link rel="alternate" hreflang="th" href="https://eugland.github.io/apps/new-tab/th/">
-  <link rel="alternate" hreflang="tr" href="https://eugland.github.io/apps/new-tab/tr/">
-  <link rel="alternate" hreflang="uk" href="https://eugland.github.io/apps/new-tab/uk/">
-  <link rel="alternate" hreflang="vi" href="https://eugland.github.io/apps/new-tab/vi/">
-  <link rel="alternate" hreflang="zh-CN" href="https://eugland.github.io/apps/new-tab/zh-CN/">
-  <link rel="alternate" hreflang="zh-TW" href="https://eugland.github.io/apps/new-tab/zh-TW/">
-  <link rel="alternate" hreflang="x-default" href="https://eugland.github.io/apps/new-tab/">
   <link rel="icon" href="images/icon.svg" type="image/svg+xml">
+  <script>
+    // Hidden until i18n.js swaps in the visitor's language, so English doesn't flash first.
+    try {
+      var wanted = localStorage.getItem("newTabSiteLang") || (navigator.languages || [navigator.language])[0] || "en";
+      if (!/^en\b/i.test(wanted)) document.documentElement.classList.add("i18n-wait");
+    } catch (e) {}
+  </script>
   <style>
     :root{
       color-scheme:light dark;
@@ -70,6 +25,7 @@
       :root{--bg:#202124; --surface:#2b2c2f; --border:#3c4043; --ink:#e8eaed; --muted:#bdc1c6; --accent:#8ab4f8; --shadow:0 10px 30px rgba(0,0,0,.35)}
     }
     *{box-sizing:border-box}
+    .i18n-wait body{visibility:hidden}
     body{margin:0;background:var(--bg);color:var(--ink)}
     a{color:var(--accent);text-decoration:none}
     a:hover{text-decoration:underline}
@@ -105,16 +61,16 @@
   <header>
     <div class="wrap">
       <img class="icon" src="images/icon.svg" alt="" width="88" height="88">
-      <h1>Most Visited &amp; Recent: New Tab</h1>
-      <p class="lead">Most Visited &amp; Recent: New Tab replaces your new-tab page with a clean grid of the sites you actually use — ranked automatically by how often AND how recently you visit (frecency). No manual setup, no feeds, no clutter. Everything is computed locally on your device; your history never leaves the browser.</p>
-      <a class="btn" href="https://chromewebstore.google.com/detail/jmejngpjngbinoebfecfbacjieffjjhm?hl=en" target="_blank" rel="noopener">Add to Chrome — it's free</a>
+      <h1 data-t="title">Most Visited &amp; Recent: New Tab</h1>
+      <p class="lead" data-t="lead">Most Visited &amp; Recent: New Tab replaces your new-tab page with a clean grid of the sites you actually use — ranked automatically by how often AND how recently you visit (frecency). No manual setup, no feeds, no clutter. Everything is computed locally on your device; your history never leaves the browser.</p>
+      <a class="btn" id="cta" data-t="cta" href="https://chromewebstore.google.com/detail/jmejngpjngbinoebfecfbacjieffjjhm?hl=en" target="_blank" rel="noopener">Add to Chrome — it's free</a>
     </div>
   </header>
 
   <section class="demo">
     <div class="wrap">
-      <h2>See it in action</h2>
-      <video controls playsinline preload="metadata" poster="images/i18n/en/demo-poster.jpg">
+      <h2 data-t="demo">See it in action</h2>
+      <video id="demo" controls playsinline preload="metadata" poster="images/i18n/en/demo-poster.jpg">
         <source src="images/i18n/en/demo.webm" type="video/webm">
         <source src="images/i18n/en/demo.mp4" type="video/mp4">
       </video>
@@ -123,8 +79,8 @@
 
   <section>
     <div class="wrap">
-      <h2 class="eyebrow">FEATURES</h2>
-      <div class="features">
+      <h2 class="eyebrow" data-t="featuresTitle">FEATURES</h2>
+      <div class="features" id="features">
         <div class="card"><h3>Automatic ranking</h3><p>your most-used and most-recent sites rise to the top.</p></div>
         <div class="card"><h3>Ranking modes</h3><p>switch between Most Used, Most Visited, and Recent.</p></div>
         <div class="card"><h3>Type-to-filter launcher</h3><p>start typing to narrow the grid instantly; if nothing matches, it searches your whole history.</p></div>
@@ -143,13 +99,13 @@
 
   <section>
     <div class="wrap">
-      <h2>Screenshots</h2>
-      <div class="shots">
-        <figure><img src="images/i18n/en/screenshot-1-overview.png" alt="Automatic ranking — your most-used and most-recent sites rise to the top." width="1280" height="800" loading="lazy"><figcaption>Automatic ranking — your most-used and most-recent sites rise to the top.</figcaption></figure>
-        <figure><img src="images/i18n/en/screenshot-2-ranking.png" alt="Ranking modes — switch between Most Used, Most Visited, and Recent." width="1280" height="800" loading="lazy"><figcaption>Ranking modes — switch between Most Used, Most Visited, and Recent.</figcaption></figure>
-        <figure><img src="images/i18n/en/screenshot-3-shortcuts.png" alt="Keyboard first — arrow keys to move, Enter to open, Alt+1–9 for the top nine. Hold Alt to see the numbers." width="1280" height="800" loading="lazy"><figcaption>Keyboard first — arrow keys to move, Enter to open, Alt+1–9 for the top nine. Hold Alt to see the numbers.</figcaption></figure>
-        <figure><img src="images/i18n/en/screenshot-4-settings.png" alt="Pin &amp; hide — pin the sites that matter, hide the ones you don't (with undo)." width="1280" height="800" loading="lazy"><figcaption>Pin &amp; hide — pin the sites that matter, hide the ones you don't (with undo).</figcaption></figure>
-        <figure><img src="images/i18n/en/screenshot-5-dark-private.png" alt="Light &amp; dark theme — auto, or force light/dark." width="1280" height="800" loading="lazy"><figcaption>Light &amp; dark theme — auto, or force light/dark.</figcaption></figure>
+      <h2 data-t="shots">Screenshots</h2>
+      <div class="shots" id="shots">
+        <figure><img src="images/i18n/en/screenshot-1-overview.png" data-file="screenshot-1-overview.png" alt="Automatic ranking — your most-used and most-recent sites rise to the top." width="1280" height="800" loading="lazy"><figcaption>Automatic ranking — your most-used and most-recent sites rise to the top.</figcaption></figure>
+        <figure><img src="images/i18n/en/screenshot-2-ranking.png" data-file="screenshot-2-ranking.png" alt="Ranking modes — switch between Most Used, Most Visited, and Recent." width="1280" height="800" loading="lazy"><figcaption>Ranking modes — switch between Most Used, Most Visited, and Recent.</figcaption></figure>
+        <figure><img src="images/i18n/en/screenshot-3-shortcuts.png" data-file="screenshot-3-shortcuts.png" alt="Keyboard first — arrow keys to move, Enter to open, Alt+1–9 for the top nine. Hold Alt to see the numbers." width="1280" height="800" loading="lazy"><figcaption>Keyboard first — arrow keys to move, Enter to open, Alt+1–9 for the top nine. Hold Alt to see the numbers.</figcaption></figure>
+        <figure><img src="images/i18n/en/screenshot-4-settings.png" data-file="screenshot-4-settings.png" alt="Pin &amp; hide — pin the sites that matter, hide the ones you don't (with undo)." width="1280" height="800" loading="lazy"><figcaption>Pin &amp; hide — pin the sites that matter, hide the ones you don't (with undo).</figcaption></figure>
+        <figure><img src="images/i18n/en/screenshot-5-dark-private.png" data-file="screenshot-5-dark-private.png" alt="Light &amp; dark theme — auto, or force light/dark." width="1280" height="800" loading="lazy"><figcaption>Light &amp; dark theme — auto, or force light/dark.</figcaption></figure>
       </div>
     </div>
   </section>
@@ -157,40 +113,21 @@
   <section>
     <div class="wrap">
       <div class="privacy">
-        <h2 class="eyebrow">PRIVATE BY DESIGN</h2>
-        <p>Your browsing history is read locally to rank sites and is never uploaded, sold, or shared. No accounts. No ads. No analytics. No tracking.</p>
-        <a href="privacy.html">Privacy policy</a>
+        <h2 class="eyebrow" data-t="privacyTitle">PRIVATE BY DESIGN</h2>
+        <p data-t="privacy">Your browsing history is read locally to rank sites and is never uploaded, sold, or shared. No accounts. No ads. No analytics. No tracking.</p>
+        <a href="privacy.html" data-t="privacyLink">Privacy policy</a>
       </div>
     </div>
   </section>
 
   <footer>
     <div class="wrap">
-      <a href="../support.html?app=new-tab">Support</a>
-      <a href="privacy.html">Privacy policy</a>
+      <a href="../support.html?app=new-tab" data-t="support">Support</a>
+      <a href="privacy.html" data-t="privacyLink">Privacy policy</a>
       <a href="https://github.com/eugland/apps">GitHub</a>
-      <div><select aria-label="Language" onchange="localStorage.setItem('newTabSiteLang', this.selectedOptions[0].lang); location.href = this.value"><option value="am/" lang="am">አማርኛ</option><option value="ar/" lang="ar">العربية</option><option value="bg/" lang="bg">Български</option><option value="bn/" lang="bn">বাংলা</option><option value="ca/" lang="ca">Català</option><option value="cs/" lang="cs">Čeština</option><option value="da/" lang="da">Dansk</option><option value="de/" lang="de">Deutsch</option><option value="el/" lang="el">Ελληνικά</option><option value="./" lang="en" selected>English</option><option value="es/" lang="es">Español</option><option value="et/" lang="et">Eesti</option><option value="fa/" lang="fa">فارسی</option><option value="fi/" lang="fi">Suomi</option><option value="fil/" lang="fil">Filipino</option><option value="fr/" lang="fr">Français</option><option value="gu/" lang="gu">ગુજરાતી</option><option value="he/" lang="he">עברית</option><option value="hi/" lang="hi">हिन्दी</option><option value="hr/" lang="hr">Hrvatski</option><option value="hu/" lang="hu">Magyar</option><option value="id/" lang="id">Indonesia</option><option value="it/" lang="it">Italiano</option><option value="ja/" lang="ja">日本語</option><option value="kn/" lang="kn">ಕನ್ನಡ</option><option value="ko/" lang="ko">한국어</option><option value="lt/" lang="lt">Lietuvių</option><option value="lv/" lang="lv">Latviešu</option><option value="ml/" lang="ml">മലയാളം</option><option value="mr/" lang="mr">मराठी</option><option value="ms/" lang="ms">Melayu</option><option value="nl/" lang="nl">Nederlands</option><option value="no/" lang="no">Norsk</option><option value="pl/" lang="pl">Polski</option><option value="pt-BR/" lang="pt-BR">Português (Brasil)</option><option value="pt-PT/" lang="pt-PT">Português europeu</option><option value="ro/" lang="ro">Română</option><option value="ru/" lang="ru">Русский</option><option value="sk/" lang="sk">Slovenčina</option><option value="sl/" lang="sl">Slovenščina</option><option value="sr/" lang="sr">Српски</option><option value="sv/" lang="sv">Svenska</option><option value="sw/" lang="sw">Kiswahili</option><option value="ta/" lang="ta">தமிழ்</option><option value="te/" lang="te">తెలుగు</option><option value="th/" lang="th">ไทย</option><option value="tr/" lang="tr">Türkçe</option><option value="uk/" lang="uk">Українська</option><option value="vi/" lang="vi">Tiếng Việt</option><option value="zh-CN/" lang="zh-CN">中文（中国）</option><option value="zh-TW/" lang="zh-TW">中文（台灣）</option></select></div>
+      <div><select id="lang" aria-label="Language"><option value="am" lang="am">አማርኛ</option><option value="ar" lang="ar">العربية</option><option value="bg" lang="bg">Български</option><option value="bn" lang="bn">বাংলা</option><option value="ca" lang="ca">Català</option><option value="cs" lang="cs">Čeština</option><option value="da" lang="da">Dansk</option><option value="de" lang="de">Deutsch</option><option value="el" lang="el">Ελληνικά</option><option value="en" lang="en" selected>English</option><option value="es" lang="es">Español</option><option value="et" lang="et">Eesti</option><option value="fa" lang="fa">فارسی</option><option value="fi" lang="fi">Suomi</option><option value="fil" lang="fil">Filipino</option><option value="fr" lang="fr">Français</option><option value="gu" lang="gu">ગુજરાતી</option><option value="he" lang="he">עברית</option><option value="hi" lang="hi">हिन्दी</option><option value="hr" lang="hr">Hrvatski</option><option value="hu" lang="hu">Magyar</option><option value="id" lang="id">Indonesia</option><option value="it" lang="it">Italiano</option><option value="ja" lang="ja">日本語</option><option value="kn" lang="kn">ಕನ್ನಡ</option><option value="ko" lang="ko">한국어</option><option value="lt" lang="lt">Lietuvių</option><option value="lv" lang="lv">Latviešu</option><option value="ml" lang="ml">മലയാളം</option><option value="mr" lang="mr">मराठी</option><option value="ms" lang="ms">Melayu</option><option value="nl" lang="nl">Nederlands</option><option value="no" lang="no">Norsk</option><option value="pl" lang="pl">Polski</option><option value="pt-BR" lang="pt-BR">Português (Brasil)</option><option value="pt-PT" lang="pt-PT">Português europeu</option><option value="ro" lang="ro">Română</option><option value="ru" lang="ru">Русский</option><option value="sk" lang="sk">Slovenčina</option><option value="sl" lang="sl">Slovenščina</option><option value="sr" lang="sr">Српски</option><option value="sv" lang="sv">Svenska</option><option value="sw" lang="sw">Kiswahili</option><option value="ta" lang="ta">தமிழ்</option><option value="te" lang="te">తెలుగు</option><option value="th" lang="th">ไทย</option><option value="tr" lang="tr">Türkçe</option><option value="uk" lang="uk">Українська</option><option value="vi" lang="vi">Tiếng Việt</option><option value="zh-CN" lang="zh-CN">中文（中国）</option><option value="zh-TW" lang="zh-TW">中文（台灣）</option></select></div>
     </div>
   </footer>
-
-  <script>
-    (function () {
-      if (localStorage.getItem("newTabSiteLang")) return;
-      var have = ["am","ar","bg","bn","ca","cs","da","de","el","en","es","et","fa","fi","fil","fr","gu","he","hi","hr","hu","id","it","ja","kn","ko","lt","lv","ml","mr","ms","nl","no","pl","pt-BR","pt-PT","ro","ru","sk","sl","sr","sv","sw","ta","te","th","tr","uk","vi","zh-CN","zh-TW"];
-      var wanted = navigator.languages || [navigator.language];
-      for (var i = 0; i < wanted.length; i++) {
-        var code = wanted[i];
-        var match = have.indexOf(code) >= 0 ? code
-          : /^zh-(TW|HK|MO)|Hant/i.test(code) ? "zh-TW"
-          : /^zh/i.test(code) ? "zh-CN"
-          : /^pt-BR/i.test(code) ? "pt-BR"
-          : /^pt/i.test(code) ? "pt-PT"
-          : /^(nb|nn)\b/i.test(code) ? "no"
-          : have.indexOf(code.split("-")[0]) >= 0 ? code.split("-")[0] : "";
-        if (match === "en") return;
-        if (match) { location.replace(match + "/" + location.search + location.hash); return; }
-      }
-    })();
-  </script>
+  <script src="i18n.js"></script>
 </body>
 </html>

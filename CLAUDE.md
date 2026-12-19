@@ -9,13 +9,15 @@ Live: https://eugland.github.io/apps/
 ## Layout
 - `index.html` — hub linking each app
 - `new-tab/` — Most Visited & Recent: New Tab (landing + privacy)
-  - The landing page exists in 51 languages: `new-tab/index.html` (English) and
-    `new-tab/<language>/index.html`. They are generated: edit `new-tab/src/`,
-    then run `node new-tab/src/build.mjs`. Never edit the generated pages.
+  - The landing page has one URL in 51 languages. `new-tab/index.html` is the
+    English page; `new-tab/i18n.js` swaps in the visitor's browser language (or
+    the one they picked) from `new-tab/lang/<language>.json`. Never put a
+    language in the URL path. The page and the JSON files are generated: edit
+    `new-tab/src/`, then run `node new-tab/src/build.mjs`.
   - `new-tab/src/listing/`, `messages.json` and `images/i18n/` come from the
     extension repo: run `node scripts/sync-site.mjs <this repo>` there.
     `strings.json` holds the few words only the website needs.
-  - CI (`.github/workflows/new-tab.yml`) fails when a page is out of date.
+  - CI (`.github/workflows/new-tab.yml`) fails when the page or a language file is out of date.
 - `wechat/` — WeChat Image Downloader (landing + privacy)
 
 ## Source repos (the actual extension code)
