@@ -84,7 +84,7 @@ function page(locale, listing) {
   <link rel="canonical" href="${SITE}${dirOf(locale)}">
   ${alternates}
   <link rel="alternate" hreflang="x-default" href="${SITE}">
-  <link rel="icon" href="${up}images/icon-128.png">
+  <link rel="icon" href="${up}images/icon.svg" type="image/svg+xml">
   <style>
     :root{
       color-scheme:light dark;
@@ -130,7 +130,7 @@ function page(locale, listing) {
 <body>
   <header>
     <div class="wrap">
-      <img class="icon" src="${up}images/icon-128.png" alt="" width="88" height="88">
+      <img class="icon" src="${up}images/icon.svg" alt="" width="88" height="88">
       <h1>${esc(m.extName)}</h1>
       <p class="lead">${esc(listing.intro)}</p>
       <a class="btn" href="${STORE}?hl=${tag(locale)}" target="_blank" rel="noopener">${esc(s.cta)}</a>
