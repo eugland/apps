@@ -18,7 +18,8 @@ Live: https://eugland.github.io/apps/
     extension repo: run `node scripts/sync-site.mjs <this repo>` there.
     `strings.json` holds the few words only the website needs.
   - CI (`.github/workflows/new-tab.yml`) fails when the page or a language file is out of date.
-- `wechat/` — WeChat Image Downloader (landing + privacy)
+- `wechat/` — WeChat rednote Image Post Downloader (landing + privacy)
+  - Screenshots in `wechat/images/shot-*.png` are the English store screenshots from the extension repo.
 
 ## Source repos (the actual extension code)
 - New Tab: https://github.com/eugland/most-used-newtab

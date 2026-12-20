@@ -3,11 +3,12 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <title>Privacy policy — WeChat Image Downloader</title>
+  <title>Privacy policy — WeChat rednote Image Post Downloader</title>
+  <link rel="icon" href="images/icon.svg" type="image/svg+xml">
   <style>
     :root{color-scheme:light dark;font:16px/1.65 system-ui,-apple-system,"Segoe UI",sans-serif}
     body{max-width:760px;margin:0 auto;padding:48px 24px;background:#fff;color:#202124}
-    h1{line-height:1.15}h2{margin-top:2rem}a{color:#07c160}
+    h1{line-height:1.15}h2{margin-top:2rem}a{color:#06803f}
     .back{display:inline-block;margin-bottom:24px;font-size:.95rem}
     @media(prefers-color-scheme:dark){body{background:#202124;color:#e8eaed}a{color:#4bd287}}
   </style>
@@ -15,27 +16,46 @@
 <body>
   <main>
     <a class="back" href="index.html">&larr; Back to home</a>
-    <h1>Privacy policy for WeChat Image Downloader</h1>
-    <p><strong>Last updated:</strong> September 4, 2026</p>
-    <p>WeChat Image Downloader works entirely inside your browser. It does not collect, transmit, sell, or share personal information or browsing data with the developer or any third party.</p>
+    <h1>Privacy policy for WeChat rednote Image Post Downloader</h1>
+    <p><strong>Last updated:</strong> December 20, 2026. Applies to version 2.3.0 and later.</p>
+    <p>WeChat rednote Image Post Downloader (earlier name: WeChat Image Download) is a browser extension that saves the images, and optionally the text, of the post open in your tab to your own computer.</p>
 
-    <h2>Data used by the extension</h2>
-    <p>When you click the download button on a WeChat post, the extension reads the images in that page and downloads them to your computer. Images are fetched directly by your browser from WeChat's image servers and saved to your Downloads folder. Nothing is sent to a developer-operated server.</p>
-    <p>The extension stores your preferences (filename prefix, button position, minimum image size, and whether the button is shown) in Chrome's local extension storage on your device. It has no account system, advertising, analytics, or telemetry.</p>
+    <h2>What the extension collects</h2>
+    <p>Nothing. The extension has no server, no account, no analytics and no advertising. It does not send your browsing history, the pages you read, or the files you save to the developer or to anyone else.</p>
     <p>The extension's use of information received from Chrome APIs adheres to the Chrome Web Store User Data Policy, including its Limited Use requirements.</p>
+
+    <h2>What it reads, and why</h2>
+    <ul>
+      <li><strong>The post in the current tab.</strong> On <code>mp.weixin.qq.com</code>, and on <code>xiaohongshu.com</code> and <code>rednote.com</code> if you turn Xiaohongshu support on, the extension reads the page to find the post's images, title, author and date. This is used only to download the images and name the files.</li>
+      <li><strong>The post's images.</strong> They are fetched from the site's own image servers, the same ones your browser already loads them from, and saved to your Downloads folder.</li>
+      <li><strong>Your download history for files this extension saved.</strong> It is checked so that a second click does not save the same files again.</li>
+    </ul>
+    <p>All of this stays in your browser and on your computer.</p>
+
+    <h2>What it stores</h2>
+    <p>Only your settings: filename prefix, folder and title options, minimum image size, whether to save the article text, and the on-page button's visibility and position. They are kept in Chrome's extension storage. If you use Chrome sync, Chrome syncs them between your own browsers, except the place you dragged the button to, which stays on this computer.</p>
 
     <h2>Permissions</h2>
     <ul>
-      <li><strong>Downloads:</strong> Saves the selected images to your computer.</li>
-      <li><strong>Storage:</strong> Saves your settings locally.</li>
-      <li><strong>Host access (mp.weixin.qq.com, *.qpic.cn):</strong> Reads images on WeChat post pages and fetches them from WeChat's image servers so they can be downloaded.</li>
+      <li><strong>Downloads:</strong> Saves the files, and checks which ones were already saved.</li>
+      <li><strong>Storage:</strong> Keeps your settings.</li>
+      <li><strong>Offscreen:</strong> Builds large files in the background before saving them.</li>
+      <li><strong>Scripting and activeTab:</strong> Add the download button to Xiaohongshu pages after you turn that support on, and let the popup see which page you are on.</li>
+      <li><strong>Host access (mp.weixin.qq.com, *.qpic.cn):</strong> Reads the WeChat post and fetches its images from WeChat's image servers.</li>
+      <li><strong>Optional host access (xiaohongshu.com, rednote.com, xhscdn.com, rednotecdn.com):</strong> Asked for only when you turn Xiaohongshu support on. Turning it off removes the access.</li>
     </ul>
 
-    <h2>Retention and deletion</h2>
-    <p>Locally stored settings remain in Chrome until you change them, clear extension storage, or uninstall the extension. Because no data is sent to the developer, the developer has no remote copy to retain or delete. Downloaded images are ordinary files under your control.</p>
+    <h2>Saved files</h2>
+    <p>Files you save are ordinary files on your computer. A saved <code>article.html</code> or <code>note.html</code> contains the post's text and a link to the original post, without the share or tracking parameters of the address you opened. What you do with saved files, and the rights of the people who made the posts, are your responsibility.</p>
 
-    <h2>Changes</h2>
-    <p>This policy may be updated if the extension's behavior changes. The latest version will remain available on this page.</p>
+    <h2>Retention and deletion</h2>
+    <p>Settings remain in Chrome until you change them, clear extension storage, or uninstall the extension. Because no data is sent to the developer, the developer has no remote copy to retain or delete.</p>
+
+    <h2>Not affiliated</h2>
+    <p>This extension is an independent tool. It is not made, endorsed or sponsored by Tencent, WeChat or Xiaohongshu.</p>
+
+    <h2>Changes and contact</h2>
+    <p>This policy may be updated if the extension's behavior changes. The latest version will remain available on this page. Questions and reports: use the <a href="../support.html?app=wechat">support page</a>.</p>
   </main>
 </body>
 </html>

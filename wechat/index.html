@@ -1,145 +1,203 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" dir="ltr">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <meta name="description" content="One-click download of every image from a WeChat (mp.weixin.qq.com) post. Icons filtered out, files saved with sortable, author-tagged names. Runs entirely on your device.">
-  <title>WeChat Image Downloader</title>
+  <title>WeChat rednote Image Post Downloader</title>
+  <meta name="description" content="Unofficial: save every image of a WeChat post or Xiaohongshu note in one click, with sortable, author-tagged filenames. Runs entirely in your browser.">
+  <link rel="canonical" href="https://eugland.github.io/apps/wechat/">
+  <link rel="icon" href="images/icon.svg" type="image/svg+xml">
   <style>
     :root{
       color-scheme:light dark;
-      --bg:#f6f7f9; --surface:#ffffff; --border:#e2e6ee;
-      --ink:#202124; --muted:#5f6368; --accent:#07c160; --accent-ink:#059c4d;
-      --shadow:0 10px 30px rgba(20,40,80,.10);
-      font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+      --bg:#f6f8f7; --surface:#fff; --border:#e1e7e4; --ink:#17221e; --muted:#56645e;
+      --accent:#06803f; --accent-ink:#fff; --tint:#e6f6ec;
+      --shadow:0 10px 30px rgba(10,50,35,.10);
+      font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans",sans-serif;
     }
     @media(prefers-color-scheme:dark){
-      :root{
-        --bg:#202124; --surface:#2b2c2f; --border:#3c4043;
-        --ink:#e8eaed; --muted:#bdc1c6; --accent:#4bd287; --accent-ink:#4bd287;
-        --shadow:0 10px 30px rgba(0,0,0,.35);
-      }
+      :root{--bg:#141917; --surface:#1d2421; --border:#2f3a35; --ink:#e7eeea; --muted:#a7b5ae;
+        --accent:#4bd287; --accent-ink:#06241a; --tint:#18302a; --shadow:0 10px 30px rgba(0,0,0,.4)}
     }
     *{box-sizing:border-box}
     body{margin:0;background:var(--bg);color:var(--ink)}
     a{color:var(--accent);text-decoration:none}
     a:hover{text-decoration:underline}
-    .wrap{max-width:960px;margin:0 auto;padding:0 24px}
-    img{max-width:100%;height:auto;display:block}
+    .wrap{max-width:1160px;margin:0 auto;padding:0 24px}
+    img{max-width:100%;display:block}
+    h2{font-size:1.35rem;letter-spacing:-.02em;margin:0}
+    code{font-size:.92em}
+    .round{width:40px;height:40px;border-radius:50%;border:1px solid var(--border);background:var(--surface);color:var(--ink);
+      font-size:22px;line-height:1;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;box-shadow:var(--shadow)}
+    .round:hover{border-color:var(--accent);color:var(--accent)}
 
-    header{padding:80px 0 56px;text-align:center}
-    .icon{width:88px;height:88px;border-radius:20px;margin:0 auto 24px;box-shadow:var(--shadow)}
-    h1{font-size:clamp(2.1rem,6vw,3.4rem);line-height:1.05;letter-spacing:-.04em;margin:0 0 16px}
-    .lead{color:var(--muted);font-size:clamp(1.05rem,2.5vw,1.3rem);max-width:640px;margin:0 auto}
-    .cta{margin-top:32px;display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
-    .btn{display:inline-block;padding:12px 22px;border-radius:999px;font-weight:600}
-    .btn.primary{background:var(--accent);color:#fff}
-    @media(prefers-color-scheme:dark){.btn.primary{color:#202124}}
-    .btn.ghost{border:1px solid var(--border);background:var(--surface);color:var(--ink)}
+    .top{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--bg) 86%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--border)}
+    .top .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;height:56px}
+    .brand{display:flex;align-items:center;gap:10px;color:var(--ink);font-weight:650;min-width:0}
+    .brand span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+    .brand:hover{text-decoration:none}
+    .brand img{width:28px;height:28px;border-radius:7px}
+    .top .home{font-size:.9rem;white-space:nowrap}
 
-    section{padding:56px 0}
-    h2{font-size:clamp(1.5rem,4vw,2rem);letter-spacing:-.02em;margin:0 0 8px}
-    .sub{color:var(--muted);margin:0 0 32px}
+    .hero{background:radial-gradient(circle at 85% 0%,var(--tint),transparent 60%)}
+    .hero .wrap{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:48px;align-items:center;padding-top:48px;padding-bottom:48px}
+    .icon{width:72px;height:72px;border-radius:18px;margin-bottom:20px}
+    h1{font-size:clamp(1.9rem,3.6vw,2.8rem);line-height:1.08;letter-spacing:-.03em;margin:0 0 14px}
+    .lead{color:var(--muted);font-size:1.08rem;margin:0}
+    .note{color:var(--muted);font-size:.85rem;margin:14px 0 0}
+    .btn{display:inline-flex;align-items:center;margin-top:26px;padding:14px 30px;border-radius:999px;font-weight:700;font-size:1.05rem;
+      background:var(--accent);color:var(--accent-ink);box-shadow:0 8px 24px rgba(6,128,63,.3);transition:transform .15s}
+    .btn:hover{text-decoration:none;transform:translateY(-1px)}
+    .media{border-radius:18px;overflow:hidden;box-shadow:0 24px 60px rgba(10,50,35,.22);border:1px solid var(--border)}
+    .media img{width:100%;height:auto}
 
-    /* How it works */
-    .steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
-    .step{background:var(--surface);border:1px solid var(--border);border-radius:16px;padding:22px;position:relative}
-    .step .n{width:28px;height:28px;border-radius:50%;background:var(--accent);color:#fff;display:grid;place-items:center;font-weight:700;font-size:.9rem;margin-bottom:12px}
-    @media(prefers-color-scheme:dark){.step .n{color:#202124}}
-    .step h3{margin:0 0 6px;font-size:1.05rem}
-    .step p{margin:0;color:var(--muted);font-size:.97rem}
+    .features-band{padding:32px 0 40px}
+    .features-band h2{margin-bottom:16px}
+    .tour{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:16px;margin-bottom:16px}
+    .tour figure{grid-column:span 2;margin:0;background:var(--surface);border:1px solid var(--border);border-radius:14px;overflow:hidden;box-shadow:var(--shadow)}
+    .tour figure:nth-child(-n+2){grid-column:span 3}
+    .shot{display:block;width:100%;padding:0;border:0;border-bottom:1px solid var(--border);background:var(--surface);cursor:zoom-in;overflow:hidden}
+    .shot img{width:100%;height:auto;aspect-ratio:16/10;object-fit:cover;transition:transform .25s}
+    .shot:hover img{transform:scale(1.03)}
+    .shot:focus-visible{outline:3px solid var(--accent);outline-offset:-3px}
+    .tour figcaption{padding:12px 16px 14px}
+    .tour h3{margin:0 0 2px;font-size:1rem;line-height:1.3}
+    .tour p{margin:0;color:var(--muted);font-size:.88rem;line-height:1.45}
+    .features{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+    .card{background:var(--surface);border:1px solid var(--border);border-radius:14px;padding:14px 16px}
+    .card h3{margin:0 0 4px;font-size:.95rem;line-height:1.3}
+    .card p{margin:0;color:var(--muted);font-size:.86rem;line-height:1.45}
 
-    .features{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
-    .card{background:var(--surface);border:1px solid var(--border);border-radius:16px;padding:22px}
-    .card h3{margin:0 0 6px;font-size:1.05rem}
-    .card p{margin:0;color:var(--muted);font-size:.97rem}
-    .emoji{font-size:1.5rem;line-height:1;margin-bottom:12px}
+    .privacy-band{padding:0 0 40px}
+    .privacy{display:flex;align-items:center;gap:20px;background:var(--tint);border-radius:18px;padding:22px 26px}
+    .privacy h2{font-size:1.05rem;margin-bottom:2px}
+    .privacy p{margin:0;color:var(--muted);font-size:.93rem}
+    .privacy .more{flex:0 0 auto;font-weight:600}
+    .shield{flex:0 0 auto;width:44px;height:44px;fill:var(--accent);stroke:none}
+    .shield .tick{fill:none;stroke:var(--accent-ink);stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
 
-    .shots{display:grid;gap:40px}
-    .shot figure{margin:0}
-    .shot img{border-radius:16px;box-shadow:var(--shadow);border:1px solid var(--border)}
-    .shot figcaption{margin-top:12px;color:var(--muted);font-size:.97rem;text-align:center}
-
-    .privacy{background:var(--surface);border:1px solid var(--border);border-radius:20px;padding:36px;text-align:center}
-    .privacy h2{margin-bottom:12px}
-    .privacy p{color:var(--muted);max-width:640px;margin:0 auto 20px}
-
-    footer{border-top:1px solid var(--border);padding:40px 0 64px;text-align:center;color:var(--muted);font-size:.92rem}
+    footer{border-top:1px solid var(--border);padding:20px 0 28px;text-align:center;color:var(--muted);font-size:.9rem}
     footer a{margin:0 10px}
+
+    #viewer{border:0;padding:0;background:transparent;max-width:none;max-height:none;width:100vw;height:100vh;color:#fff}
+    #viewer::backdrop{background:rgba(5,15,11,.88)}
+    #viewer[open]{display:flex;align-items:center;justify-content:center;gap:16px}
+    #viewer figure{margin:0;max-width:min(1280px,86vw)}
+    #viewer img{max-height:80vh;width:auto;margin:0 auto;border-radius:12px}
+    #viewer figcaption{margin-top:12px;text-align:center;color:#d8e4de}
+    #viewer .close{position:absolute;top:18px;right:18px}
+    @media(max-width:900px){
+      .hero .wrap{grid-template-columns:1fr;gap:28px;padding-top:28px;padding-bottom:28px}
+      .copy{text-align:center}
+      .icon{margin:0 auto 16px}
+      .features{grid-template-columns:repeat(2,minmax(0,1fr))}
+      .tour{grid-template-columns:repeat(2,minmax(0,1fr))}
+      .tour figure,.tour figure:nth-child(-n+2){grid-column:auto}
+      .tour figure:first-child{grid-column:1/-1}
+      .privacy{flex-wrap:wrap}
+    }
+    @media(max-width:560px){
+      .tour{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;margin:0 -24px 16px;padding:4px 24px 12px;scroll-padding:0 24px}
+      .tour::-webkit-scrollbar{display:none}
+      .tour figure{flex:0 0 78vw;scroll-snap-align:start}
+      .features{gap:8px}
+      .card{padding:10px 12px}
+      .card h3{font-size:.86rem}
+      .card p{font-size:.78rem}
+      .brand span{display:none}
+      #viewer .side{display:none}
+    }
+    @media(prefers-reduced-motion:reduce){.shot img,.btn{transition:none}}
   </style>
 </head>
 <body>
-  <header>
+  <nav class="top">
     <div class="wrap">
-      <img class="icon" src="images/wx-icon-128.png" alt="WeChat Image Downloader icon" width="88" height="88">
-      <h1>WeChat Image<br>Downloader</h1>
-      <p class="lead">Save every image from a WeChat article or photo post in one click. Icons filtered out automatically, files named so they sort by date and author.</p>
-      <div class="cta">
-        <!-- Replace href with the Chrome Web Store URL once published -->
-        <a class="btn primary" href="#" target="_blank" rel="noopener">Add to Chrome</a>
-        <a class="btn ghost" href="#how">How it works</a>
+      <a class="brand" href="./"><img src="images/icon.svg" alt="" width="28" height="28"><span>WeChat rednote Image Post Downloader</span></a>
+      <a class="home" href="../">All apps</a>
+    </div>
+  </nav>
+
+  <header class="hero">
+    <div class="wrap">
+      <div class="copy">
+        <img class="icon" src="images/icon.svg" alt="" width="72" height="72">
+        <h1>WeChat rednote Image Post Downloader</h1>
+        <p class="lead">Save every image of a WeChat article, a WeChat photo post or a Xiaohongshu note in one click, in the order they appear, with filenames that sort by author and date. You can save an offline copy of the text too.</p>
+        <a class="btn" href="https://chromewebstore.google.com/detail/fcihfhigmoopdejncohhajieeblpmcpd" target="_blank" rel="noopener">Add to Chrome — it's free</a>
+        <p class="note">Unofficial tool. Not affiliated with, endorsed by or sponsored by Tencent, WeChat or Xiaohongshu.</p>
+      </div>
+      <div class="media">
+        <img src="images/shot-2-save-all.png" alt="The extension popup on a WeChat article, ready to download 13 images" width="1280" height="800">
       </div>
     </div>
   </header>
 
-  <section id="how">
+  <section class="features-band">
     <div class="wrap">
-      <h2>Three steps</h2>
-      <p class="sub">No copying URLs, no right-click-save-as, no icons in your folder.</p>
-      <div class="steps">
-        <div class="step"><div class="n">1</div><h3>Open a post</h3><p>Visit any WeChat article or image post on mp.weixin.qq.com.</p></div>
-        <div class="step"><div class="n">2</div><h3>Click the button</h3><p>A small download button sits right by the images. One click.</p></div>
-        <div class="step"><div class="n">3</div><h3>Done</h3><p>Every real photo is saved to your Downloads folder — no icons, no clutter.</p></div>
+      <h2>FEATURES</h2>
+      <div class="tour" id="shots">
+        <figure><button type="button" class="shot"><img src="images/shot-1-open-from-wechat.png" alt="Open in browser — in WeChat, choose Open in default browser to read the article in Chrome." width="1280" height="800" loading="lazy"></button><figcaption><h3>Open in browser</h3><p>in WeChat, choose “Open in default browser” to read the article in Chrome.</p></figcaption></figure>
+        <figure><button type="button" class="shot"><img src="images/shot-2-save-all.png" alt="One click — every image of the post is saved, and the article too if you want." width="1280" height="800" loading="lazy"></button><figcaption><h3>One click</h3><p>every image of the post is saved, and the article too if you want.</p></figcaption></figure>
+        <figure><button type="button" class="shot"><img src="images/shot-3-pick-images.png" alt="Image picker — choose exactly the images you want from thumbnails." width="1280" height="800" loading="lazy"></button><figcaption><h3>Image picker</h3><p>choose exactly the images you want from thumbnails.</p></figcaption></figure>
+        <figure><button type="button" class="shot"><img src="images/shot-4-xiaohongshu.png" alt="Xiaohongshu (rednote) — works on notes too, once you turn it on in Settings." width="1280" height="800" loading="lazy"></button><figcaption><h3>Xiaohongshu (rednote)</h3><p>works on notes too, once you turn it on in Settings.</p></figcaption></figure>
+        <figure><button type="button" class="shot"><img src="images/shot-5-read-offline.png" alt="Offline copy — read saved posts without internet, with a link to the original." width="1280" height="800" loading="lazy"></button><figcaption><h3>Offline copy</h3><p>read saved posts without internet, with a link to the original.</p></figcaption></figure>
       </div>
-    </div>
-  </section>
-
-  <section id="features">
-    <div class="wrap">
-      <h2>Made for WeChat posts</h2>
-      <p class="sub">Handles both classic articles and the newer photo-gallery layout.</p>
       <div class="features">
-        <div class="card"><div class="emoji">⬇️</div><h3>One-click, all images</h3><p>Grabs the whole post at once — not one image at a time.</p></div>
-        <div class="card"><div class="emoji">🚫</div><h3>Icons filtered out</h3><p>Logos, avatars and QR codes are skipped. Only the real photos.</p></div>
-        <div class="card"><div class="emoji">🗂️</div><h3>Sortable filenames</h3><p>Saved as <code>wx_author_20260526_0331_01.jpg</code> — sorts by date automatically.</p></div>
-        <div class="card"><div class="emoji">🖼️</div><h3>Full quality</h3><p>Fetches the original image, not the compressed web preview.</p></div>
-        <div class="card"><div class="emoji">⚙️</div><h3>Your settings</h3><p>Custom filename prefix, button position, and icon-size filter.</p></div>
-        <div class="card"><div class="emoji">🔒</div><h3>Local &amp; private</h3><p>Runs entirely in your browser. No accounts, no servers, no tracking.</p></div>
+        <div class="card"><h3>Sortable filenames</h3><p>author and date in the name, numbered in reading order, for example <code>wx_author_20261218_1432_01.jpg</code>.</p></div>
+        <div class="card"><h3>One folder per post</h3><p>big posts do not fill your Downloads folder. You can turn this off.</p></div>
+        <div class="card"><h3>No duplicates</h3><p>images saved earlier are not saved twice when you click again.</p></div>
+        <div class="card"><h3>Small images skipped</h3><p>icons are left out by a size filter you can change.</p></div>
+        <div class="card"><h3>Retry</h3><p>failed images can be retried with one click.</p></div>
+        <div class="card"><h3>Keyboard shortcut</h3><p>Alt+Shift+D, or the optional button on the page.</p></div>
+        <div class="card"><h3>Light &amp; dark appearance</h3></div>
+        <div class="card"><h3>One post at a time</h3><p>no videos, no bulk download of profiles or feeds.</p></div>
       </div>
     </div>
   </section>
 
-  <section id="screenshots">
-    <div class="wrap">
-      <h2>A closer look</h2>
-      <p class="sub">Screenshots from a real WeChat post.</p>
-      <div class="shots">
-        <div class="shot"><figure><img src="images/wx-shot-1-button.png" alt="Download button beside the images on a WeChat post" width="1280" height="800"><figcaption>The download button sits right by the images.</figcaption></figure></div>
-        <div class="shot"><figure><img src="images/wx-shot-2-downloading.png" alt="Downloading all images at once" width="1280" height="800"><figcaption>One click saves every image in the post.</figcaption></figure></div>
-        <div class="shot"><figure><img src="images/wx-shot-3-settings.png" alt="Extension settings popup" width="1280" height="800"><figcaption>Prefix, button corner, and icon-size filter.</figcaption></figure></div>
-        <div class="shot"><figure><img src="images/wx-shot-4-files.png" alt="Saved files with sortable names" width="1280" height="800"><figcaption>Files named to sort by date and author.</figcaption></figure></div>
+  <section class="privacy-band">
+    <div class="wrap"><div class="privacy">
+      <svg class="shield" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l8 3v6c0 5-3.4 9.4-8 11-4.6-1.6-8-6-8-11V5z"/><path class="tick" d="M8.5 12l2.5 2.5 4.5-5"/></svg>
+      <div>
+        <h2>PRIVATE BY DESIGN</h2>
+        <p>No server, no account, no analytics. Images go from the post's own image servers straight to your computer. Nothing about you or your browsing is sent anywhere.</p>
       </div>
-    </div>
-  </section>
-
-  <section>
-    <div class="wrap">
-      <div class="privacy">
-        <h2>Private by design</h2>
-        <p>Images are fetched and saved entirely inside your browser. Nothing is uploaded to the developer. There are no accounts, ads, analytics, or external tracking.</p>
-        <a class="btn ghost" href="privacy.html">Read the full privacy policy</a>
-      </div>
-    </div>
+      <a class="more" href="privacy.html">Privacy policy</a>
+    </div></div>
   </section>
 
   <footer>
     <div class="wrap">
-      <a href="../new-tab/index.html">New Tab extension</a>
       <a href="../support.html?app=wechat">Support</a>
       <a href="privacy.html">Privacy policy</a>
       <a href="https://github.com/eugland/apps">GitHub</a>
-      <p>© 2026 WeChat Image Downloader</p>
     </div>
   </footer>
+
+  <dialog id="viewer">
+    <button type="button" class="round close" id="viewerClose" aria-label="Close">✕</button>
+    <button type="button" class="round side" id="viewerPrev" aria-label="Previous">‹</button>
+    <figure><img id="viewerImg" alt=""><figcaption id="viewerCaption"></figcaption></figure>
+    <button type="button" class="round side" id="viewerNext" aria-label="Next">›</button>
+  </dialog>
+  <script>
+    // Click a screenshot to see it large; arrow keys or the side buttons move between them.
+    const shots = [...document.querySelectorAll('#shots .shot img')];
+    const viewer = document.getElementById('viewer');
+    let at = 0;
+    function show(i) {
+      at = (i + shots.length) % shots.length;
+      document.getElementById('viewerImg').src = shots[at].src;
+      document.getElementById('viewerImg').alt = shots[at].alt;
+      document.getElementById('viewerCaption').textContent = shots[at].alt;
+    }
+    shots.forEach((img, i) => img.parentElement.addEventListener('click', () => { show(i); viewer.showModal(); }));
+    document.getElementById('viewerClose').addEventListener('click', () => viewer.close());
+    document.getElementById('viewerPrev').addEventListener('click', () => show(at - 1));
+    document.getElementById('viewerNext').addEventListener('click', () => show(at + 1));
+    viewer.addEventListener('click', e => { if (e.target === viewer) viewer.close(); });
+    viewer.addEventListener('keydown', e => { if (e.key === 'ArrowLeft') show(at - 1); if (e.key === 'ArrowRight') show(at + 1); });
+  </script>
 </body>
 </html>
