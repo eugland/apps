@@ -5,18 +5,33 @@
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <title>Privacy policy — WeChat rednote Image Post Downloader</title>
   <link rel="icon" href="images/icon.svg" type="image/svg+xml">
+  <script>
+    // Hidden until lang.js shows the visitor's language, so English doesn't flash first.
+    try {
+      var wanted = localStorage.getItem("wechatSiteLang") || (navigator.languages || [navigator.language])[0] || "en";
+      if (!/^en\b/i.test(wanted)) document.documentElement.classList.add("i18n-wait");
+    } catch (e) {}
+  </script>
   <style>
     :root{color-scheme:light dark;font:16px/1.65 system-ui,-apple-system,"Segoe UI",sans-serif}
     body{max-width:760px;margin:0 auto;padding:48px 24px;background:#fff;color:#202124}
     h1{line-height:1.15}h2{margin-top:2rem}a{color:#06803f}
-    .back{display:inline-block;margin-bottom:24px;font-size:.95rem}
-    @media(prefers-color-scheme:dark){body{background:#202124;color:#e8eaed}a{color:#4bd287}}
+    [hidden]{display:none!important}
+    .i18n-wait body{visibility:hidden}
+    .bar{display:flex;justify-content:space-between;align-items:center;gap:16px;margin-bottom:24px}
+    .back{font-size:.95rem}
+    #lang{font:inherit;font-size:.9rem;padding:6px 10px;border-radius:8px;border:1px solid #c9d2cd;background:#fff;color:inherit}
+    @media(prefers-color-scheme:dark){body{background:#202124;color:#e8eaed}a{color:#4bd287}#lang{border-color:#4a5250;background:#202124}}
   </style>
 </head>
 <body>
-  <main>
-    <a class="back" href="index.html">&larr; Back to home</a>
-    <h1>Privacy policy for WeChat rednote Image Post Downloader</h1>
+  <div class="bar">
+    <a class="back" href="index.html">&larr; <span data-lang="en">Back to home</span><span data-lang="zh-CN" hidden>返回首页</span><span data-lang="zh-TW" hidden>返回首頁</span></a>
+    <select id="lang" aria-label="Language"></select>
+  </div>
+
+  <main data-lang="en">
+    <h1 data-title>Privacy policy for WeChat rednote Image Post Downloader</h1>
     <p><strong>Last updated:</strong> December 20, 2026. Applies to version 2.3.0 and later.</p>
     <p>WeChat rednote Image Post Downloader (earlier name: WeChat Image Download) is a browser extension that saves the images, and optionally the text, of the post open in your tab to your own computer.</p>
 
@@ -57,5 +72,95 @@
     <h2>Changes and contact</h2>
     <p>This policy may be updated if the extension's behavior changes. The latest version will remain available on this page. Questions and reports: use the <a href="../support.html?app=wechat">support page</a>.</p>
   </main>
+
+  <main data-lang="zh-CN" lang="zh-CN" hidden>
+    <h1 data-title>“图片一键下载 - 适用于微信与小红书”隐私政策</h1>
+    <p><strong>最后更新：</strong>2026 年 12 月 20 日。适用于 2.3.0 及之后的版本。</p>
+    <p>“图片一键下载 - 适用于微信与小红书”（英文名 WeChat rednote Image Post Downloader，曾用名 WeChat Image Download）是一款浏览器扩展，用于把当前标签页中帖子的图片（以及可选的正文）保存到你自己的电脑。</p>
+    <p>本政策以英文版为准，中文版仅供参考。</p>
+
+    <h2>扩展收集什么</h2>
+    <p>什么都不收集。本扩展没有服务器，没有账号，没有统计分析，也没有广告。它不会把你的浏览记录、你阅读的页面或你保存的文件发送给开发者或任何其他人。</p>
+    <p>本扩展对从 Chrome API 获得的信息的使用，遵守《Chrome 应用商店用户数据政策》，包括其中的“有限使用”要求。</p>
+
+    <h2>扩展读取什么，以及原因</h2>
+    <ul>
+      <li><strong>当前标签页中的帖子。</strong>在 <code>mp.weixin.qq.com</code> 上，以及在你开启小红书支持后的 <code>xiaohongshu.com</code> 和 <code>rednote.com</code> 上，扩展会读取页面，找出帖子的图片、标题、作者和日期。这些信息只用于下载图片和为文件命名。</li>
+      <li><strong>帖子的图片。</strong>图片从网站自己的图片服务器获取（你的浏览器本来就从这些服务器加载图片），并保存到你的“下载”文件夹。</li>
+      <li><strong>本扩展保存过的文件的下载记录。</strong>用于检查，避免再次点击时重复保存同样的文件。</li>
+    </ul>
+    <p>以上内容都只留在你的浏览器和电脑上。</p>
+
+    <h2>扩展保存什么</h2>
+    <p>只保存你的设置：文件名前缀、文件夹和标题选项、最小图片尺寸、是否保存文章正文，以及页面按钮的显示与位置。设置保存在 Chrome 的扩展存储中。如果你使用 Chrome 同步，Chrome 会在你自己的各个浏览器之间同步这些设置；你拖动按钮后的位置除外，它只保存在这台电脑上。</p>
+
+    <h2>权限</h2>
+    <ul>
+      <li><strong>下载（downloads）：</strong>保存文件，并检查哪些文件已经保存过。</li>
+      <li><strong>存储（storage）：</strong>保存你的设置。</li>
+      <li><strong>离屏文档（offscreen）：</strong>保存前在后台生成较大的文件。</li>
+      <li><strong>脚本（scripting）和 activeTab：</strong>在你开启小红书支持后，把下载按钮添加到小红书页面，并让弹窗知道你当前所在的页面。</li>
+      <li><strong>网站访问权限（mp.weixin.qq.com、*.qpic.cn）：</strong>读取微信帖子，并从微信的图片服务器获取图片。</li>
+      <li><strong>可选的网站访问权限（xiaohongshu.com、rednote.com、xhscdn.com、rednotecdn.com）：</strong>只有在你开启小红书支持时才会请求。关闭后，该权限会被撤销。</li>
+    </ul>
+
+    <h2>已保存的文件</h2>
+    <p>你保存的文件是你电脑上的普通文件。保存的 <code>article.html</code> 或 <code>note.html</code> 包含帖子的正文和原帖链接，链接中不带你打开的地址里的分享或跟踪参数。如何使用已保存的文件，以及尊重帖子作者的权利，由你自己负责。</p>
+
+    <h2>保留与删除</h2>
+    <p>设置会一直保留在 Chrome 中，直到你修改设置、清除扩展存储或卸载扩展。由于没有数据发送给开发者，开发者没有任何远程副本可供保留或删除。</p>
+
+    <h2>无关联声明</h2>
+    <p>本扩展是独立工具，并非由腾讯、微信或小红书开发，也未获其认可或赞助。</p>
+
+    <h2>变更与联系</h2>
+    <p>如果扩展的行为发生变化，本政策可能会更新。最新版本会一直保留在本页面。如有疑问或问题反馈，请使用<a href="../support.html?app=wechat">支持页面</a>。</p>
+  </main>
+
+  <main data-lang="zh-TW" lang="zh-TW" hidden>
+    <h1 data-title>「圖片一鍵下載 - 適用於微信與小紅書」隱私權政策</h1>
+    <p><strong>最後更新：</strong>2026 年 12 月 20 日。適用於 2.3.0 及之後的版本。</p>
+    <p>「圖片一鍵下載 - 適用於微信與小紅書」（英文名稱 WeChat rednote Image Post Downloader，舊名 WeChat Image Download）是一款瀏覽器擴充功能，用於把目前分頁中貼文的圖片（以及可選的內文）儲存到你自己的電腦。</p>
+    <p>本政策以英文版為準，中文版僅供參考。</p>
+
+    <h2>擴充功能收集什麼</h2>
+    <p>什麼都不收集。本擴充功能沒有伺服器，沒有帳號，沒有統計分析，也沒有廣告。它不會把你的瀏覽紀錄、你閱讀的頁面或你儲存的檔案傳送給開發者或任何其他人。</p>
+    <p>本擴充功能對從 Chrome API 取得的資訊的使用，遵守《Chrome 線上應用程式商店使用者資料政策》，包括其中的「有限使用」規定。</p>
+
+    <h2>擴充功能讀取什麼，以及原因</h2>
+    <ul>
+      <li><strong>目前分頁中的貼文。</strong>在 <code>mp.weixin.qq.com</code> 上，以及在你開啟小紅書支援後的 <code>xiaohongshu.com</code> 和 <code>rednote.com</code> 上，擴充功能會讀取頁面，找出貼文的圖片、標題、作者和日期。這些資訊只用於下載圖片和為檔案命名。</li>
+      <li><strong>貼文的圖片。</strong>圖片從網站自己的圖片伺服器取得（你的瀏覽器本來就從這些伺服器載入圖片），並儲存到你的「下載」資料夾。</li>
+      <li><strong>本擴充功能儲存過的檔案的下載紀錄。</strong>用於檢查，避免再次點擊時重複儲存同樣的檔案。</li>
+    </ul>
+    <p>以上內容都只留在你的瀏覽器和電腦上。</p>
+
+    <h2>擴充功能儲存什麼</h2>
+    <p>只儲存你的設定：檔名前綴、資料夾和標題選項、最小圖片尺寸、是否儲存文章內文，以及頁面按鈕的顯示與位置。設定儲存在 Chrome 的擴充功能儲存空間中。如果你使用 Chrome 同步，Chrome 會在你自己的各個瀏覽器之間同步這些設定；你拖曳按鈕後的位置除外，它只儲存在這台電腦上。</p>
+
+    <h2>權限</h2>
+    <ul>
+      <li><strong>下載（downloads）：</strong>儲存檔案，並檢查哪些檔案已經儲存過。</li>
+      <li><strong>儲存空間（storage）：</strong>儲存你的設定。</li>
+      <li><strong>螢幕外文件（offscreen）：</strong>儲存前在背景產生較大的檔案。</li>
+      <li><strong>指令碼（scripting）和 activeTab：</strong>在你開啟小紅書支援後，把下載按鈕加到小紅書頁面，並讓彈出視窗知道你目前所在的頁面。</li>
+      <li><strong>網站存取權限（mp.weixin.qq.com、*.qpic.cn）：</strong>讀取微信貼文，並從微信的圖片伺服器取得圖片。</li>
+      <li><strong>可選的網站存取權限（xiaohongshu.com、rednote.com、xhscdn.com、rednotecdn.com）：</strong>只有在你開啟小紅書支援時才會要求。關閉後，該權限會被撤銷。</li>
+    </ul>
+
+    <h2>已儲存的檔案</h2>
+    <p>你儲存的檔案是你電腦上的一般檔案。儲存的 <code>article.html</code> 或 <code>note.html</code> 包含貼文的內文和原貼文連結，連結中不帶你開啟的網址裡的分享或追蹤參數。如何使用已儲存的檔案，以及尊重貼文作者的權利，由你自己負責。</p>
+
+    <h2>保留與刪除</h2>
+    <p>設定會一直保留在 Chrome 中，直到你修改設定、清除擴充功能儲存空間或解除安裝擴充功能。由於沒有資料傳送給開發者，開發者沒有任何遠端副本可供保留或刪除。</p>
+
+    <h2>無關聯聲明</h2>
+    <p>本擴充功能是獨立工具，並非由騰訊、微信或小紅書開發，也未獲其認可或贊助。</p>
+
+    <h2>變更與聯絡</h2>
+    <p>如果擴充功能的行為有所變更，本政策可能會更新。最新版本會一直保留在本頁面。如有疑問或問題回報，請使用<a href="../support.html?app=wechat">支援頁面</a>。</p>
+  </main>
+
+  <script src="lang.js"></script>
 </body>
 </html>

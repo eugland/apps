@@ -7,6 +7,13 @@
   <meta name="description" content="Unofficial: save every image of a WeChat post or Xiaohongshu note in one click, with sortable, author-tagged filenames. Runs entirely in your browser.">
   <link rel="canonical" href="https://eugland.github.io/apps/wechat/">
   <link rel="icon" href="images/icon.svg" type="image/svg+xml">
+  <script>
+    // Hidden until lang.js swaps in the visitor's language, so English doesn't flash first.
+    try {
+      var wanted = localStorage.getItem("wechatSiteLang") || (navigator.languages || [navigator.language])[0] || "en";
+      if (!/^en\b/i.test(wanted)) document.documentElement.classList.add("i18n-wait");
+    } catch (e) {}
+  </script>
   <style>
     :root{
       color-scheme:light dark;
@@ -20,6 +27,8 @@
         --accent:#4bd287; --accent-ink:#06241a; --tint:#18302a; --shadow:0 10px 30px rgba(0,0,0,.4)}
     }
     *{box-sizing:border-box}
+    [hidden]{display:none!important}
+    .i18n-wait body{visibility:hidden}
     body{margin:0;background:var(--bg);color:var(--ink)}
     a{color:var(--accent);text-decoration:none}
     a:hover{text-decoration:underline}
@@ -37,7 +46,9 @@
     .brand span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
     .brand:hover{text-decoration:none}
     .brand img{width:28px;height:28px;border-radius:7px}
+    .top .side{display:flex;align-items:center;gap:14px}
     .top .home{font-size:.9rem;white-space:nowrap}
+    #lang{font:inherit;font-size:.9rem;padding:6px 10px;border-radius:8px;border:1px solid var(--border);background:var(--surface);color:var(--ink);max-width:45vw}
 
     .hero{background:radial-gradient(circle at 85% 0%,var(--tint),transparent 60%)}
     .hero .wrap{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:48px;align-items:center;padding-top:48px;padding-bottom:48px}
@@ -113,8 +124,8 @@
 <body>
   <nav class="top">
     <div class="wrap">
-      <a class="brand" href="./"><img src="images/icon.svg" alt="" width="28" height="28"><span>WeChat rednote Image Post Downloader</span></a>
-      <a class="home" href="../">All apps</a>
+      <a class="brand" href="./"><img src="images/icon.svg" alt="" width="28" height="28"><span data-t="title">WeChat rednote Image Post Downloader</span></a>
+      <div class="side"><a class="home" href="../" data-t="allApps">All apps</a><select id="lang" aria-label="Language"></select></div>
     </div>
   </nav>
 
@@ -122,36 +133,36 @@
     <div class="wrap">
       <div class="copy">
         <img class="icon" src="images/icon.svg" alt="" width="72" height="72">
-        <h1>WeChat rednote Image Post Downloader</h1>
-        <p class="lead">Save every image of a WeChat article, a WeChat photo post or a Xiaohongshu note in one click, in the order they appear, with filenames that sort by author and date. You can save an offline copy of the text too.</p>
-        <a class="btn" href="https://chromewebstore.google.com/detail/fcihfhigmoopdejncohhajieeblpmcpd" target="_blank" rel="noopener">Add to Chrome — it's free</a>
-        <p class="note">Unofficial tool. Not affiliated with, endorsed by or sponsored by Tencent, WeChat or Xiaohongshu.</p>
+        <h1 data-t="title">WeChat rednote Image Post Downloader</h1>
+        <p class="lead" data-t="lead">Save every image of a WeChat article, a WeChat photo post or a Xiaohongshu note in one click, in the order they appear, with filenames that sort by author and date. You can save an offline copy of the text too.</p>
+        <a class="btn" data-t="cta" data-href="store" href="https://chromewebstore.google.com/detail/fcihfhigmoopdejncohhajieeblpmcpd" target="_blank" rel="noopener">Add to Chrome — it's free</a>
+        <p class="note" data-t="note">Unofficial tool. Not affiliated with, endorsed by or sponsored by Tencent, WeChat or Xiaohongshu.</p>
       </div>
       <div class="media">
-        <img src="images/shot-2-save-all.png" alt="The extension popup on a WeChat article, ready to download 13 images" width="1280" height="800">
+        <img src="images/en/shot-2-save-all.png" data-file="shot-2-save-all.png" data-alt="s2" alt="One click — every image of the post is saved, and the article too if you want." width="1280" height="800">
       </div>
     </div>
   </header>
 
   <section class="features-band">
     <div class="wrap">
-      <h2>FEATURES</h2>
+      <h2 data-t="featuresTitle">FEATURES</h2>
       <div class="tour" id="shots">
-        <figure><button type="button" class="shot"><img src="images/shot-1-open-from-wechat.png" alt="Open in browser — in WeChat, choose Open in default browser to read the article in Chrome." width="1280" height="800" loading="lazy"></button><figcaption><h3>Open in browser</h3><p>in WeChat, choose “Open in default browser” to read the article in Chrome.</p></figcaption></figure>
-        <figure><button type="button" class="shot"><img src="images/shot-2-save-all.png" alt="One click — every image of the post is saved, and the article too if you want." width="1280" height="800" loading="lazy"></button><figcaption><h3>One click</h3><p>every image of the post is saved, and the article too if you want.</p></figcaption></figure>
-        <figure><button type="button" class="shot"><img src="images/shot-3-pick-images.png" alt="Image picker — choose exactly the images you want from thumbnails." width="1280" height="800" loading="lazy"></button><figcaption><h3>Image picker</h3><p>choose exactly the images you want from thumbnails.</p></figcaption></figure>
-        <figure><button type="button" class="shot"><img src="images/shot-4-xiaohongshu.png" alt="Xiaohongshu (rednote) — works on notes too, once you turn it on in Settings." width="1280" height="800" loading="lazy"></button><figcaption><h3>Xiaohongshu (rednote)</h3><p>works on notes too, once you turn it on in Settings.</p></figcaption></figure>
-        <figure><button type="button" class="shot"><img src="images/shot-5-read-offline.png" alt="Offline copy — read saved posts without internet, with a link to the original." width="1280" height="800" loading="lazy"></button><figcaption><h3>Offline copy</h3><p>read saved posts without internet, with a link to the original.</p></figcaption></figure>
+        <figure><button type="button" class="shot"><img src="images/en/shot-1-open-from-wechat.png" data-file="shot-1-open-from-wechat.png" data-alt="s1" alt="Open in browser — in WeChat, choose Open in default browser to read the article in Chrome." width="1280" height="800" loading="lazy"></button><figcaption><h3 data-t="s1h">Open in browser</h3><p data-t="s1p">in WeChat, choose “Open in default browser” to read the article in Chrome.</p></figcaption></figure>
+        <figure><button type="button" class="shot"><img src="images/en/shot-2-save-all.png" data-file="shot-2-save-all.png" data-alt="s2" alt="One click — every image of the post is saved, and the article too if you want." width="1280" height="800" loading="lazy"></button><figcaption><h3 data-t="s2h">One click</h3><p data-t="s2p">every image of the post is saved, and the article too if you want.</p></figcaption></figure>
+        <figure><button type="button" class="shot"><img src="images/en/shot-3-pick-images.png" data-file="shot-3-pick-images.png" data-alt="s3" alt="Image picker — choose exactly the images you want from thumbnails." width="1280" height="800" loading="lazy"></button><figcaption><h3 data-t="s3h">Image picker</h3><p data-t="s3p">choose exactly the images you want from thumbnails.</p></figcaption></figure>
+        <figure><button type="button" class="shot"><img src="images/en/shot-4-xiaohongshu.png" data-file="shot-4-xiaohongshu.png" data-alt="s4" alt="Xiaohongshu (rednote) — works on notes too, once you turn it on in Settings." width="1280" height="800" loading="lazy"></button><figcaption><h3 data-t="s4h">Xiaohongshu (rednote)</h3><p data-t="s4p">works on notes too, once you turn it on in Settings.</p></figcaption></figure>
+        <figure><button type="button" class="shot"><img src="images/en/shot-5-read-offline.png" data-file="shot-5-read-offline.png" data-alt="s5" alt="Offline copy — read saved posts without internet, with a link to the original." width="1280" height="800" loading="lazy"></button><figcaption><h3 data-t="s5h">Offline copy</h3><p data-t="s5p">read saved posts without internet, with a link to the original.</p></figcaption></figure>
       </div>
       <div class="features">
-        <div class="card"><h3>Sortable filenames</h3><p>author and date in the name, numbered in reading order, for example <code>wx_author_20261218_1432_01.jpg</code>.</p></div>
-        <div class="card"><h3>One folder per post</h3><p>big posts do not fill your Downloads folder. You can turn this off.</p></div>
-        <div class="card"><h3>No duplicates</h3><p>images saved earlier are not saved twice when you click again.</p></div>
-        <div class="card"><h3>Small images skipped</h3><p>icons are left out by a size filter you can change.</p></div>
-        <div class="card"><h3>Retry</h3><p>failed images can be retried with one click.</p></div>
-        <div class="card"><h3>Keyboard shortcut</h3><p>Alt+Shift+D, or the optional button on the page.</p></div>
-        <div class="card"><h3>Light &amp; dark appearance</h3></div>
-        <div class="card"><h3>One post at a time</h3><p>no videos, no bulk download of profiles or feeds.</p></div>
+        <div class="card"><h3 data-t="c1h">Sortable filenames</h3><p data-t="c1p">author and date in the name, numbered in reading order, for example wx_author_20261218_1432_01.jpg.</p></div>
+        <div class="card"><h3 data-t="c2h">One folder per post</h3><p data-t="c2p">big posts do not fill your Downloads folder. You can turn this off.</p></div>
+        <div class="card"><h3 data-t="c3h">No duplicates</h3><p data-t="c3p">images saved earlier are not saved twice when you click again.</p></div>
+        <div class="card"><h3 data-t="c4h">Small images skipped</h3><p data-t="c4p">icons are left out by a size filter you can change.</p></div>
+        <div class="card"><h3 data-t="c5h">Retry</h3><p data-t="c5p">failed images can be retried with one click.</p></div>
+        <div class="card"><h3 data-t="c6h">Keyboard shortcut</h3><p data-t="c6p">Alt+Shift+D, or the optional button on the page.</p></div>
+        <div class="card"><h3 data-t="c7h">Light &amp; dark appearance</h3><p data-t="c7p">follows your system, in the popup and on the page.</p></div>
+        <div class="card"><h3 data-t="c8h">One post at a time</h3><p data-t="c8p">no videos, no bulk download of profiles or feeds.</p></div>
       </div>
     </div>
   </section>
@@ -160,17 +171,17 @@
     <div class="wrap"><div class="privacy">
       <svg class="shield" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l8 3v6c0 5-3.4 9.4-8 11-4.6-1.6-8-6-8-11V5z"/><path class="tick" d="M8.5 12l2.5 2.5 4.5-5"/></svg>
       <div>
-        <h2>PRIVATE BY DESIGN</h2>
-        <p>No server, no account, no analytics. Images go from the post's own image servers straight to your computer. Nothing about you or your browsing is sent anywhere.</p>
+        <h2 data-t="privacyTitle">PRIVATE BY DESIGN</h2>
+        <p data-t="privacy">No server, no account, no analytics. Images go from the post's own image servers straight to your computer. Nothing about you or your browsing is sent anywhere.</p>
       </div>
-      <a class="more" href="privacy.html">Privacy policy</a>
+      <a class="more" href="privacy.html" data-t="privacyLink">Privacy policy</a>
     </div></div>
   </section>
 
   <footer>
     <div class="wrap">
-      <a href="../support.html?app=wechat">Support</a>
-      <a href="privacy.html">Privacy policy</a>
+      <a href="../support.html?app=wechat" data-t="support">Support</a>
+      <a href="privacy.html" data-t="privacyLink">Privacy policy</a>
       <a href="https://github.com/eugland/apps">GitHub</a>
     </div>
   </footer>
@@ -181,6 +192,8 @@
     <figure><img id="viewerImg" alt=""><figcaption id="viewerCaption"></figcaption></figure>
     <button type="button" class="round side" id="viewerNext" aria-label="Next">›</button>
   </dialog>
+  <script src="strings.js"></script>
+  <script src="lang.js"></script>
   <script>
     // Click a screenshot to see it large; arrow keys or the side buttons move between them.
     const shots = [...document.querySelectorAll('#shots .shot img')];

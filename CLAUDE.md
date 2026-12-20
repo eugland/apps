@@ -19,7 +19,10 @@ Live: https://eugland.github.io/apps/
     `strings.json` holds the few words only the website needs.
   - CI (`.github/workflows/new-tab.yml`) fails when the page or a language file is out of date.
 - `wechat/` — WeChat rednote Image Post Downloader (landing + privacy)
-  - Screenshots in `wechat/images/shot-*.png` are the English store screenshots from the extension repo.
+  - One URL in three languages (English, Simplified Chinese, Traditional Chinese). `wechat/lang.js` picks the
+    visitor's browser language or the one chosen in the menu. Landing page words are in `wechat/strings.js`;
+    `privacy.html` holds one `<main data-lang>` block per language. Change all three languages together.
+  - Screenshots in `wechat/images/<language>/shot-*.png` are the store screenshots from the extension repo.
 
 ## Source repos (the actual extension code)
 - New Tab: https://github.com/eugland/most-used-newtab
