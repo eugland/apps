@@ -4,71 +4,84 @@
   "images": "images/i18n/cs/",
   "title": "Nejnavštěvovanější a nedávné: Nová karta",
   "description": "Nová záložka ukazující vaše nejpoužívanější stránky, seřazené lokálně podle frekvence. Nic neopouští vaše zařízení.",
-  "lead": "Nejnavštěvovanější a nedávné: Nová karta nahradí stránku nové karty přehlednou mřížkou webů, které opravdu používáte — automaticky seřazených podle toho, jak často A jak nedávno je navštěvujete (frecency). Žádné ruční nastavování, žádné kanály, žádný nepořádek. Vše se počítá lokálně ve vašem zařízení; historie nikdy neopustí prohlížeč.",
-  "cta": "Přidat do Chromu",
-  "demo": "Podívejte se, jak funguje",
-  "featuresTitle": "FUNKCE",
+  "headline": "Vaše nejnavštěvovanější weby na každé nové kartě",
+  "lead": "Seřazené podle toho, jak často a jak nedávno je navštěvujete.",
+  "points": [
+    "Počítá se ve vašem zařízení",
+    "Bez účtu",
+    "Bez nastavování"
+  ],
+  "addChrome": "Přidat do Chromu",
+  "addEdge": "Přidat do Edge",
+  "addFirefox": "Přidat do Firefoxu",
+  "soon": "Již brzy",
+  "shots": "Snímky obrazovky",
   "tour": [
     {
       "title": "Automatické řazení",
-      "body": "nejpoužívanější a nejnovější weby se dostanou nahoru."
+      "body": "Nejpoužívanější a nejnovější weby se dostanou nahoru."
     },
     {
       "title": "Režimy řazení",
-      "body": "přepínejte mezi Nejpoužívanější, Nejnavštěvovanější a Nedávné."
+      "body": "Přepínejte mezi Nejpoužívanější, Nejnavštěvovanější a Nedávné."
     },
     {
       "title": "Klávesnice na prvním místě",
-      "body": "šipkami se pohybujete, Enter otevírá, Alt+1–9 otevře prvních devět. Podržením Alt zobrazíte čísla."
+      "body": "Šipkami se pohybujete, Enter otevírá, Alt+1–9 otevře prvních devět. Podržením Alt zobrazíte čísla."
     },
     {
       "title": "Připnutí a skrytí",
-      "body": "připněte důležité weby, skryjte nepotřebné (s možností vrátit zpět)."
+      "body": "Připněte důležité weby, skryjte nepotřebné (s možností vrátit zpět)."
     },
     {
       "title": "Světlý a tmavý motiv",
-      "body": "automaticky, nebo vynuceně světlý/tmavý."
+      "body": "Automaticky, nebo vynuceně světlý/tmavý."
+    },
+    {
+      "title": "Podívejte se, jak funguje",
+      "body": ""
     }
   ],
+  "featuresTitle": "Funkce",
+  "about": "Nejnavštěvovanější a nedávné: Nová karta nahradí stránku nové karty přehlednou mřížkou webů, které opravdu používáte — automaticky seřazených podle toho, jak často A jak nedávno je navštěvujete (frecency). Žádné ruční nastavování, žádné kanály, žádný nepořádek. Vše se počítá lokálně ve vašem zařízení; historie nikdy neopustí prohlížeč.",
   "features": [
     {
       "title": "Filtrování psaním",
-      "body": "začněte psát a mřížka se okamžitě zúží; když nic neodpovídá, prohledá se celá historie."
+      "body": "Začněte psát a mřížka se okamžitě zúží; když nic neodpovídá, prohledá se celá historie."
     },
     {
       "title": "Vyhledávání z nové karty",
-      "body": "dotazy jdou do výchozího vyhledávače prohlížeče."
+      "body": "Dotazy jdou do výchozího vyhledávače prohlížeče."
     },
     {
       "title": "Seznam blokovaných",
-      "body": "blokujte jednotlivé domény nebo vzory se zástupnými znaky."
+      "body": "Blokujte jednotlivé domény nebo vzory se zástupnými znaky."
     },
     {
       "title": "Flexibilní ovládání",
-      "body": "zobrazte 12–100 dlaždic; řaďte podle posledního měsíce, roku nebo celé doby."
+      "body": "Zobrazte 12–100 dlaždic; řaďte podle posledního měsíce, roku nebo celé doby."
     },
     {
-      "title": "Hodiny a pozdrav, volitelné a vypínatelné.",
+      "title": "Hodiny a pozdrav, volitelné a vypínatelné",
       "body": ""
     },
     {
-      "title": "51 jazyků, plně přeloženo.",
+      "title": "51 jazyků, plně přeloženo",
       "body": ""
     },
     {
       "title": "Okamžité",
-      "body": "řazení se obnovuje na pozadí, takže každá nová karta se otevře hned."
+      "body": "Řazení se obnovuje na pozadí, takže každá nová karta se otevře hned."
     }
   ],
-  "captions": [
-    "Automatické řazení — nejpoužívanější a nejnovější weby se dostanou nahoru.",
-    "Režimy řazení — přepínejte mezi Nejpoužívanější, Nejnavštěvovanější a Nedávné.",
-    "Klávesnice na prvním místě — šipkami se pohybujete, Enter otevírá, Alt+1–9 otevře prvních devět. Podržením Alt zobrazíte čísla.",
-    "Připnutí a skrytí — připněte důležité weby, skryjte nepotřebné (s možností vrátit zpět).",
-    "Světlý a tmavý motiv — automaticky, nebo vynuceně světlý/tmavý."
+  "privacyTitle": "Soukromí od základu",
+  "privacy": "Historie prohlížení se čte lokálně jen kvůli řazení webů a nikdy se nenahrává, neprodává ani nesdílí.",
+  "promises": [
+    "Žádné účty",
+    "Žádné reklamy",
+    "Žádná analytika",
+    "Žádné sledování"
   ],
-  "privacyTitle": "SOUKROMÍ OD ZÁKLADU",
-  "privacy": "Historie prohlížení se čte lokálně jen kvůli řazení webů a nikdy se nenahrává, neprodává ani nesdílí. Žádné účty. Žádné reklamy. Žádná analytika. Žádné sledování.",
   "privacyLink": "Zásady ochrany soukromí",
   "support": "Podpora"
 }

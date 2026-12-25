@@ -4,71 +4,84 @@
   "images": "images/i18n/lt/",
   "title": "Dažniausiai lankomi: Naujas skirtukas",
   "description": "Privatus naujas skirtukas: dažniausiai lankomos svetainės pagal dažnumą ir naujumą. Viskas lieka jūsų įrenginyje.",
-  "lead": "Dažniausiai lankomi: Naujas skirtukas pakeičia naujo skirtuko puslapį tvarkingu tinkleliu iš svetainių, kuriomis iš tikrųjų naudojatės — automatiškai surikiuotų pagal tai, kaip dažnai IR kaip neseniai jas lankote (frecency). Jokio rankinio nustatymo, jokių sklaidos kanalų, jokios netvarkos. Viskas apskaičiuojama vietoje jūsų įrenginyje; jūsų istorija niekada nepalieka naršyklės.",
-  "cta": "Pridėti prie „Chrome“",
-  "demo": "Pažiūrėkite, kaip veikia",
-  "featuresTitle": "FUNKCIJOS",
+  "headline": "Jūsų dažniausiai lankomos svetainės kiekviename skirtuke",
+  "lead": "Surikiuotos pagal tai, kaip dažnai ir kaip neseniai jose lankotės.",
+  "points": [
+    "Apskaičiuojama jūsų įrenginyje",
+    "Be paskyros",
+    "Be sąrankos"
+  ],
+  "addChrome": "Pridėti prie „Chrome“",
+  "addEdge": "Pridėti prie „Edge“",
+  "addFirefox": "Pridėti prie „Firefox“",
+  "soon": "Jau greitai",
+  "shots": "Ekrano kopijos",
   "tour": [
     {
       "title": "Automatinis reitingavimas",
-      "body": "dažniausiai ir neseniai naudotos svetainės iškyla į viršų."
+      "body": "Dažniausiai ir neseniai naudotos svetainės iškyla į viršų."
     },
     {
       "title": "Reitingavimo režimai",
-      "body": "perjunkite tarp „Dažniausiai naudojamos“, „Dažniausiai lankomos“ ir „Naujausios“."
+      "body": "Perjunkite tarp „Dažniausiai naudojamos“, „Dažniausiai lankomos“ ir „Naujausios“."
     },
     {
       "title": "Pirmiausia klaviatūra",
-      "body": "rodyklėmis judama, Enter atidaro, Alt+1–9 atidaro pirmąsias devynias. Laikykite Alt, kad pamatytumėte numerius."
+      "body": "Rodyklėmis judama, Enter atidaro, Alt+1–9 atidaro pirmąsias devynias. Laikykite Alt, kad pamatytumėte numerius."
     },
     {
       "title": "Prisegimas ir slėpimas",
-      "body": "prisekite svarbias svetaines, paslėpkite nereikalingas (su anuliavimu)."
+      "body": "Prisekite svarbias svetaines, paslėpkite nereikalingas (su anuliavimu)."
     },
     {
       "title": "Šviesi ir tamsi tema",
-      "body": "automatiškai arba pasirinkite šviesią/tamsią."
+      "body": "Automatiškai arba pasirinkite šviesią/tamsią."
+    },
+    {
+      "title": "Pažiūrėkite, kaip veikia",
+      "body": ""
     }
   ],
+  "featuresTitle": "Funkcijos",
+  "about": "Dažniausiai lankomi: Naujas skirtukas pakeičia naujo skirtuko puslapį tvarkingu tinkleliu iš svetainių, kuriomis iš tikrųjų naudojatės — automatiškai surikiuotų pagal tai, kaip dažnai IR kaip neseniai jas lankote (frecency). Jokio rankinio nustatymo, jokių sklaidos kanalų, jokios netvarkos. Viskas apskaičiuojama vietoje jūsų įrenginyje; jūsų istorija niekada nepalieka naršyklės.",
   "features": [
     {
       "title": "Filtravimas rašant",
-      "body": "pradėkite rašyti ir tinklelis iškart susiaurėja; jei niekas neatitinka, ieškoma visoje istorijoje."
+      "body": "Pradėkite rašyti ir tinklelis iškart susiaurėja; jei niekas neatitinka, ieškoma visoje istorijoje."
     },
     {
       "title": "Paieška iš naujo skirtuko",
-      "body": "užklausos siunčiamos į numatytąjį naršyklės paieškos variklį."
+      "body": "Užklausos siunčiamos į numatytąjį naršyklės paieškos variklį."
     },
     {
       "title": "Blokuojamųjų sąrašas",
-      "body": "blokuokite atskirus domenus arba šablonus su pakaitos simboliais."
+      "body": "Blokuokite atskirus domenus arba šablonus su pakaitos simboliais."
     },
     {
       "title": "Lankstūs nustatymai",
-      "body": "rodykite 12–100 plytelių; reitinguokite pagal paskutinį mėnesį, metus ar visą laiką."
+      "body": "Rodykite 12–100 plytelių; reitinguokite pagal paskutinį mėnesį, metus ar visą laiką."
     },
     {
       "title": "Laikrodis ir pasisveikinimas",
-      "body": "pasirenkami ir išjungiami."
+      "body": "Pasirenkami ir išjungiami."
     },
     {
-      "title": "51 kalba, visiškai išversta.",
+      "title": "51 kalba, visiškai išversta",
       "body": ""
     },
     {
       "title": "Akimirksniu",
-      "body": "reitingas atnaujinamas fone, todėl kiekvienas naujas skirtukas atsidaro iškart."
+      "body": "Reitingas atnaujinamas fone, todėl kiekvienas naujas skirtukas atsidaro iškart."
     }
   ],
-  "captions": [
-    "Automatinis reitingavimas — dažniausiai ir neseniai naudotos svetainės iškyla į viršų.",
-    "Reitingavimo režimai — perjunkite tarp „Dažniausiai naudojamos“, „Dažniausiai lankomos“ ir „Naujausios“.",
-    "Pirmiausia klaviatūra — rodyklėmis judama, Enter atidaro, Alt+1–9 atidaro pirmąsias devynias. Laikykite Alt, kad pamatytumėte numerius.",
-    "Prisegimas ir slėpimas — prisekite svarbias svetaines, paslėpkite nereikalingas (su anuliavimu).",
-    "Šviesi ir tamsi tema — automatiškai arba pasirinkite šviesią/tamsią."
+  "privacyTitle": "Privatumas iš esmės",
+  "privacy": "Naršymo istorija skaitoma tik vietoje, kad būtų surikiuotos svetainės, ir niekada neįkeliama, neparduodama ir nebendrinama.",
+  "promises": [
+    "Jokių paskyrų",
+    "Jokių reklamų",
+    "Jokios analitikos",
+    "Jokio sekimo"
   ],
-  "privacyTitle": "PRIVATUMAS IŠ ESMĖS",
-  "privacy": "Naršymo istorija skaitoma tik vietoje, kad būtų surikiuotos svetainės, ir niekada neįkeliama, neparduodama ir nebendrinama. Jokių paskyrų. Jokių reklamų. Jokios analitikos. Jokio sekimo.",
   "privacyLink": "Privatumo politika",
   "support": "Pagalba"
 }

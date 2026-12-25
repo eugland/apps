@@ -4,71 +4,84 @@
   "images": "images/i18n/hr/",
   "title": "Najposjećeniji i nedavni: Nova kartica",
   "description": "Privatna nova kartica: vaše najposjećenije stranice, poredane po učestalosti i nedavnosti. Sve ostaje na vašem uređaju.",
-  "lead": "Najposjećeniji i nedavni: Nova kartica zamjenjuje stranicu nove kartice preglednom mrežom stranica koje stvarno koristite — automatski poredanih prema tome koliko često I koliko nedavno ih posjećujete (frecency). Bez ručnog postavljanja, bez feedova, bez nereda. Sve se izračunava lokalno na vašem uređaju; vaša povijest nikad ne napušta preglednik.",
-  "cta": "Dodaj u Chrome",
-  "demo": "Pogledajte kako radi",
-  "featuresTitle": "ZNAČAJKE",
+  "headline": "Vaše najposjećenije stranice u svakoj novoj kartici",
+  "lead": "Poredane prema tome koliko ih često i koliko nedavno posjećujete.",
+  "points": [
+    "Izračunato na vašem uređaju",
+    "Bez računa",
+    "Bez postavljanja"
+  ],
+  "addChrome": "Dodaj u Chrome",
+  "addEdge": "Dodaj u Edge",
+  "addFirefox": "Dodaj u Firefox",
+  "soon": "Uskoro",
+  "shots": "Snimke zaslona",
   "tour": [
     {
       "title": "Automatsko rangiranje",
-      "body": "najkorištenije i najnovije stranice penju se na vrh."
+      "body": "Najkorištenije i najnovije stranice penju se na vrh."
     },
     {
       "title": "Načini rangiranja",
-      "body": "prebacujte između Najkorištenije, Najposjećenije i Nedavno."
+      "body": "Prebacujte između Najkorištenije, Najposjećenije i Nedavno."
     },
     {
       "title": "Tipkovnica na prvom mjestu",
-      "body": "strelice za kretanje, Enter za otvaranje, Alt+1–9 za prvih devet. Držite Alt da vidite brojeve."
+      "body": "Strelice za kretanje, Enter za otvaranje, Alt+1–9 za prvih devet. Držite Alt da vidite brojeve."
     },
     {
       "title": "Prikvači i sakrij",
-      "body": "prikvačite važne stranice, sakrijte nepotrebne (s poništavanjem)."
+      "body": "Prikvačite važne stranice, sakrijte nepotrebne (s poništavanjem)."
     },
     {
       "title": "Svijetla i tamna tema",
-      "body": "automatski ili prisilno svijetla/tamna."
+      "body": "Automatski ili prisilno svijetla/tamna."
+    },
+    {
+      "title": "Pogledajte kako radi",
+      "body": ""
     }
   ],
+  "featuresTitle": "Značajke",
+  "about": "Najposjećeniji i nedavni: Nova kartica zamjenjuje stranicu nove kartice preglednom mrežom stranica koje stvarno koristite — automatski poredanih prema tome koliko često I koliko nedavno ih posjećujete (frecency). Bez ručnog postavljanja, bez feedova, bez nereda. Sve se izračunava lokalno na vašem uređaju; vaša povijest nikad ne napušta preglednik.",
   "features": [
     {
       "title": "Filtriranje tipkanjem",
-      "body": "počnite tipkati i mreža se odmah suzi; ako ništa ne odgovara, pretražuje se cijela povijest."
+      "body": "Počnite tipkati i mreža se odmah suzi; ako ništa ne odgovara, pretražuje se cijela povijest."
     },
     {
       "title": "Pretraživanje iz nove kartice",
-      "body": "upiti idu zadanoj tražilici vašeg preglednika."
+      "body": "Upiti idu zadanoj tražilici vašeg preglednika."
     },
     {
       "title": "Popis blokiranih",
-      "body": "blokirajte pojedine domene ili uzorke sa zamjenskim znakovima."
+      "body": "Blokirajte pojedine domene ili uzorke sa zamjenskim znakovima."
     },
     {
       "title": "Fleksibilne postavke",
-      "body": "prikažite 12–100 pločica; rangirajte po zadnjem mjesecu, godini ili cijelom razdoblju."
+      "body": "Prikažite 12–100 pločica; rangirajte po zadnjem mjesecu, godini ili cijelom razdoblju."
     },
     {
-      "title": "Sat i pozdrav, neobavezni i mogu se isključiti.",
+      "title": "Sat i pozdrav, neobavezni i mogu se isključiti",
       "body": ""
     },
     {
-      "title": "51 jezik, potpuno prevedeno.",
+      "title": "51 jezik, potpuno prevedeno",
       "body": ""
     },
     {
       "title": "Trenutačno",
-      "body": "rangiranje se osvježava u pozadini, pa se svaka nova kartica odmah otvara."
+      "body": "Rangiranje se osvježava u pozadini, pa se svaka nova kartica odmah otvara."
     }
   ],
-  "captions": [
-    "Automatsko rangiranje — najkorištenije i najnovije stranice penju se na vrh.",
-    "Načini rangiranja — prebacujte između Najkorištenije, Najposjećenije i Nedavno.",
-    "Tipkovnica na prvom mjestu — strelice za kretanje, Enter za otvaranje, Alt+1–9 za prvih devet. Držite Alt da vidite brojeve.",
-    "Prikvači i sakrij — prikvačite važne stranice, sakrijte nepotrebne (s poništavanjem).",
-    "Svijetla i tamna tema — automatski ili prisilno svijetla/tamna."
+  "privacyTitle": "Privatnost po dizajnu",
+  "privacy": "Vaša povijest pregledavanja čita se samo lokalno radi rangiranja stranica i nikad se ne prenosi, ne prodaje niti dijeli.",
+  "promises": [
+    "Bez računa",
+    "Bez oglasa",
+    "Bez analitike",
+    "Bez praćenja"
   ],
-  "privacyTitle": "PRIVATNOST PO DIZAJNU",
-  "privacy": "Vaša povijest pregledavanja čita se samo lokalno radi rangiranja stranica i nikad se ne prenosi, ne prodaje niti dijeli. Bez računa. Bez oglasa. Bez analitike. Bez praćenja.",
   "privacyLink": "Pravila o privatnosti",
   "support": "Podrška"
 }

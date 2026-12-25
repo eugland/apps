@@ -4,71 +4,84 @@
   "images": "images/i18n/hu/",
   "title": "Leglátogatottabb és legutóbbi: Új lap",
   "description": "Privát új lap: a leggyakrabban látogatott oldalaid gyakoriság és frissesség szerint. Minden az eszközödön marad.",
-  "lead": "A(z) Leglátogatottabb és legutóbbi: Új lap az új lap oldalát egy letisztult rácsra cseréli, amelyben azok az oldalak vannak, amelyeket valóban használsz — automatikusan rangsorolva aszerint, hogy milyen gyakran ÉS milyen nemrég látogattad őket (frecency). Nincs kézi beállítás, nincsenek hírfolyamok, nincs zsúfoltság. Minden helyben, az eszközödön számolódik; az előzményeid soha nem hagyják el a böngészőt.",
-  "cta": "Hozzáadás a Chrome-hoz",
-  "demo": "Nézze meg működés közben",
-  "featuresTitle": "FUNKCIÓK",
+  "headline": "A leglátogatottabb oldalaid minden új lapon",
+  "lead": "Aszerint rendezve, milyen gyakran és mikor jártál rajtuk utoljára.",
+  "points": [
+    "Az eszközödön számolva",
+    "Fiók nélkül",
+    "Beállítás nélkül"
+  ],
+  "addChrome": "Hozzáadás a Chrome-hoz",
+  "addEdge": "Hozzáadás az Edge-hez",
+  "addFirefox": "Hozzáadás a Firefoxhoz",
+  "soon": "Hamarosan",
+  "shots": "Képernyőképek",
   "tour": [
     {
       "title": "Automatikus rangsor",
-      "body": "a leggyakrabban és legutóbb használt oldalak kerülnek felülre."
+      "body": "A leggyakrabban és legutóbb használt oldalak kerülnek felülre."
     },
     {
       "title": "Rangsorolási módok",
-      "body": "válts a Leggyakrabban használt, Leglátogatottabb és Legutóbbi között."
+      "body": "Válts a Leggyakrabban használt, Leglátogatottabb és Legutóbbi között."
     },
     {
       "title": "Billentyűzet először",
-      "body": "nyilakkal mozoghatsz, Enterrel nyithatsz meg, Alt+1–9 az első kilenc oldalhoz. Tartsd lenyomva az Alt billentyűt a számok megjelenítéséhez."
+      "body": "Nyilakkal mozoghatsz, Enterrel nyithatsz meg, Alt+1–9 az első kilenc oldalhoz. Tartsd lenyomva az Alt billentyűt a számok megjelenítéséhez."
     },
     {
       "title": "Rögzítés és elrejtés",
-      "body": "rögzítsd a fontos oldalakat, rejtsd el a feleslegeseket (visszavonással)."
+      "body": "Rögzítsd a fontos oldalakat, rejtsd el a feleslegeseket (visszavonással)."
     },
     {
       "title": "Világos és sötét téma",
-      "body": "automatikus, vagy kényszerített világos/sötét."
+      "body": "Automatikus, vagy kényszerített világos/sötét."
+    },
+    {
+      "title": "Nézze meg működés közben",
+      "body": ""
     }
   ],
+  "featuresTitle": "Funkciók",
+  "about": "A(z) Leglátogatottabb és legutóbbi: Új lap az új lap oldalát egy letisztult rácsra cseréli, amelyben azok az oldalak vannak, amelyeket valóban használsz — automatikusan rangsorolva aszerint, hogy milyen gyakran ÉS milyen nemrég látogattad őket (frecency). Nincs kézi beállítás, nincsenek hírfolyamok, nincs zsúfoltság. Minden helyben, az eszközödön számolódik; az előzményeid soha nem hagyják el a böngészőt.",
   "features": [
     {
       "title": "Szűrés gépeléssel",
-      "body": "kezdj gépelni, és a rács azonnal szűkül; ha semmi sem egyezik, a teljes előzményben keres."
+      "body": "Kezdj gépelni, és a rács azonnal szűkül; ha semmi sem egyezik, a teljes előzményben keres."
     },
     {
       "title": "Keresés az új lapról",
-      "body": "a keresések a böngésző alapértelmezett keresőjéhez kerülnek."
+      "body": "A keresések a böngésző alapértelmezett keresőjéhez kerülnek."
     },
     {
       "title": "Tiltólista",
-      "body": "tilts le egyes domaineket vagy helyettesítő karakteres mintákat."
+      "body": "Tilts le egyes domaineket vagy helyettesítő karakteres mintákat."
     },
     {
       "title": "Rugalmas beállítások",
       "body": "12–100 csempe megjelenítése; rangsor az elmúlt hónap, év vagy a teljes idő alapján."
     },
     {
-      "title": "Óra és üdvözlés, opcionális és kikapcsolható.",
+      "title": "Óra és üdvözlés, opcionális és kikapcsolható",
       "body": ""
     },
     {
-      "title": "51 nyelv, teljes fordítással.",
+      "title": "51 nyelv, teljes fordítással",
       "body": ""
     },
     {
       "title": "Azonnali",
-      "body": "a rangsor a háttérben frissül, így minden új lap azonnal megnyílik."
+      "body": "A rangsor a háttérben frissül, így minden új lap azonnal megnyílik."
     }
   ],
-  "captions": [
-    "Automatikus rangsor — a leggyakrabban és legutóbb használt oldalak kerülnek felülre.",
-    "Rangsorolási módok — válts a Leggyakrabban használt, Leglátogatottabb és Legutóbbi között.",
-    "Billentyűzet először — nyilakkal mozoghatsz, Enterrel nyithatsz meg, Alt+1–9 az első kilenc oldalhoz. Tartsd lenyomva az Alt billentyűt a számok megjelenítéséhez.",
-    "Rögzítés és elrejtés — rögzítsd a fontos oldalakat, rejtsd el a feleslegeseket (visszavonással).",
-    "Világos és sötét téma — automatikus, vagy kényszerített világos/sötét."
+  "privacyTitle": "Alapból adatvédő",
+  "privacy": "A böngészési előzményeidet csak helyben olvassa az oldalak rangsorolásához, és soha nem tölti fel, nem adja el és nem osztja meg.",
+  "promises": [
+    "Nincs fiók",
+    "Nincs hirdetés",
+    "Nincs analitika",
+    "Nincs követés"
   ],
-  "privacyTitle": "ALAPBÓL ADATVÉDŐ",
-  "privacy": "A böngészési előzményeidet csak helyben olvassa az oldalak rangsorolásához, és soha nem tölti fel, nem adja el és nem osztja meg. Nincs fiók. Nincs hirdetés. Nincs analitika. Nincs követés.",
   "privacyLink": "Adatvédelmi irányelvek",
   "support": "Támogatás"
 }

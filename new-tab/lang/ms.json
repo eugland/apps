@@ -4,71 +4,84 @@
   "images": "images/i18n/ms/",
   "title": "Paling Dilawati & Terkini: Tab Baharu",
   "description": "Tab baharu peribadi: laman yang paling kerap anda lawati, mengikut kekerapan dan masa terkini. Semuanya kekal pada peranti anda.",
-  "lead": "Paling Dilawati & Terkini: Tab Baharu menggantikan halaman tab baharu anda dengan grid kemas laman yang benar-benar anda gunakan — disusun secara automatik mengikut kekerapan DAN kebaharuan lawatan anda (frecency). Tiada persediaan manual, tiada suapan, tiada kesesakan. Semuanya dikira secara setempat pada peranti anda; sejarah anda tidak pernah meninggalkan pelayar.",
-  "cta": "Tambah pada Chrome",
-  "demo": "Lihat cara ia berfungsi",
-  "featuresTitle": "CIRI-CIRI",
+  "headline": "Laman paling kerap dilawati anda di setiap tab baharu",
+  "lead": "Disusun mengikut berapa kerap dan bila kali terakhir anda melawatinya.",
+  "points": [
+    "Dikira pada peranti anda",
+    "Tanpa akaun",
+    "Tanpa persediaan"
+  ],
+  "addChrome": "Tambah pada Chrome",
+  "addEdge": "Tambah pada Edge",
+  "addFirefox": "Tambah pada Firefox",
+  "soon": "Akan datang",
+  "shots": "Tangkapan skrin",
   "tour": [
     {
       "title": "Kedudukan automatik",
-      "body": "laman yang paling kerap dan paling baharu anda gunakan naik ke atas."
+      "body": "Laman yang paling kerap dan paling baharu anda gunakan naik ke atas."
     },
     {
       "title": "Mod kedudukan",
-      "body": "tukar antara Paling kerap digunakan, Paling kerap dilawati dan Terkini."
+      "body": "Tukar antara Paling kerap digunakan, Paling kerap dilawati dan Terkini."
     },
     {
       "title": "Papan kekunci dahulu",
-      "body": "kekunci anak panah untuk bergerak, Enter untuk membuka, Alt+1–9 untuk sembilan yang pertama. Tahan Alt untuk melihat nombornya."
+      "body": "Kekunci anak panah untuk bergerak, Enter untuk membuka, Alt+1–9 untuk sembilan yang pertama. Tahan Alt untuk melihat nombornya."
     },
     {
       "title": "Sematkan & sembunyikan",
-      "body": "sematkan laman penting, sembunyikan yang tidak diperlukan (boleh dibuat asal)."
+      "body": "Sematkan laman penting, sembunyikan yang tidak diperlukan (boleh dibuat asal)."
     },
     {
       "title": "Tema cerah & gelap",
-      "body": "automatik, atau pilih cerah/gelap."
+      "body": "Automatik, atau pilih cerah/gelap."
+    },
+    {
+      "title": "Lihat cara ia berfungsi",
+      "body": ""
     }
   ],
+  "featuresTitle": "Ciri-ciri",
+  "about": "Paling Dilawati & Terkini: Tab Baharu menggantikan halaman tab baharu anda dengan grid kemas laman yang benar-benar anda gunakan — disusun secara automatik mengikut kekerapan DAN kebaharuan lawatan anda (frecency). Tiada persediaan manual, tiada suapan, tiada kesesakan. Semuanya dikira secara setempat pada peranti anda; sejarah anda tidak pernah meninggalkan pelayar.",
   "features": [
     {
       "title": "Tapis sambil menaip",
-      "body": "mula menaip dan grid terus mengecil; jika tiada padanan, seluruh sejarah anda akan dicari."
+      "body": "Mula menaip dan grid terus mengecil; jika tiada padanan, seluruh sejarah anda akan dicari."
     },
     {
       "title": "Cari dari tab baharu",
-      "body": "pertanyaan dihantar ke enjin carian lalai pelayar anda."
+      "body": "Pertanyaan dihantar ke enjin carian lalai pelayar anda."
     },
     {
       "title": "Senarai sekatan",
-      "body": "sekat domain tertentu atau corak kad bebas."
+      "body": "Sekat domain tertentu atau corak kad bebas."
     },
     {
       "title": "Kawalan fleksibel",
-      "body": "paparkan 12–100 jubin; susun mengikut bulan lepas, tahun lepas atau sepanjang masa."
+      "body": "Paparkan 12–100 jubin; susun mengikut bulan lepas, tahun lepas atau sepanjang masa."
     },
     {
-      "title": "Jam dan ucapan, pilihan dan boleh dimatikan.",
+      "title": "Jam dan ucapan, pilihan dan boleh dimatikan",
       "body": ""
     },
     {
-      "title": "51 bahasa, diterjemahkan sepenuhnya.",
+      "title": "51 bahasa, diterjemahkan sepenuhnya",
       "body": ""
     },
     {
       "title": "Segera",
-      "body": "kedudukan dikemas kini di latar belakang, jadi setiap tab baharu dibuka serta-merta."
+      "body": "Kedudukan dikemas kini di latar belakang, jadi setiap tab baharu dibuka serta-merta."
     }
   ],
-  "captions": [
-    "Kedudukan automatik — laman yang paling kerap dan paling baharu anda gunakan naik ke atas.",
-    "Mod kedudukan — tukar antara Paling kerap digunakan, Paling kerap dilawati dan Terkini.",
-    "Papan kekunci dahulu — kekunci anak panah untuk bergerak, Enter untuk membuka, Alt+1–9 untuk sembilan yang pertama. Tahan Alt untuk melihat nombornya.",
-    "Sematkan & sembunyikan — sematkan laman penting, sembunyikan yang tidak diperlukan (boleh dibuat asal).",
-    "Tema cerah & gelap — automatik, atau pilih cerah/gelap."
+  "privacyTitle": "Persendirian sejak reka bentuk",
+  "privacy": "Sejarah semakan anda hanya dibaca secara setempat untuk menyusun laman dan tidak pernah dimuat naik, dijual atau dikongsi.",
+  "promises": [
+    "Tiada akaun",
+    "Tiada iklan",
+    "Tiada analitik",
+    "Tiada penjejakan"
   ],
-  "privacyTitle": "PERSENDIRIAN SEJAK REKA BENTUK",
-  "privacy": "Sejarah semakan anda hanya dibaca secara setempat untuk menyusun laman dan tidak pernah dimuat naik, dijual atau dikongsi. Tiada akaun. Tiada iklan. Tiada analitik. Tiada penjejakan.",
   "privacyLink": "Dasar privasi",
   "support": "Sokongan"
 }

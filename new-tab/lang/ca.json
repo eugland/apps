@@ -4,71 +4,84 @@
   "images": "images/i18n/ca/",
   "title": "Més visitats i recents: Pestanya nova",
   "description": "Nova pestanya que mostra els teus llocs més utilitzats, classificats localment per freqüència. Res no surt del teu dispositiu.",
-  "lead": "Més visitats i recents: Pestanya nova substitueix la pàgina de pestanya nova per una graella neta dels llocs que realment fas servir — ordenats automàticament segons la freqüència I la recència de les teves visites (frecency). Sense configuració manual, sense feeds, sense desordre. Tot es calcula localment al teu dispositiu; el teu historial no surt mai del navegador.",
-  "cta": "Afegeix a Chrome",
-  "demo": "Mireu-lo en acció",
-  "featuresTitle": "FUNCIONS",
+  "headline": "Els teus llocs més visitats a cada pestanya nova",
+  "lead": "Ordenats segons com de sovint i com de recentment els visites.",
+  "points": [
+    "Calculat al teu dispositiu",
+    "Sense compte",
+    "Sense configuració"
+  ],
+  "addChrome": "Afegeix a Chrome",
+  "addEdge": "Afegeix a Edge",
+  "addFirefox": "Afegeix a Firefox",
+  "soon": "Properament",
+  "shots": "Captures de pantalla",
   "tour": [
     {
       "title": "Classificació automàtica",
-      "body": "els llocs que més fas servir i els més recents pugen a dalt de tot."
+      "body": "Els llocs que més fas servir i els més recents pugen a dalt de tot."
     },
     {
       "title": "Modes de classificació",
-      "body": "canvia entre Més utilitzats, Més visitats i Recents."
+      "body": "Canvia entre Més utilitzats, Més visitats i Recents."
     },
     {
       "title": "Primer el teclat",
-      "body": "fletxes per moure't, Retorn per obrir, Alt+1–9 per als nou primers. Mantén premuda Alt per veure els números."
+      "body": "Fletxes per moure't, Retorn per obrir, Alt+1–9 per als nou primers. Mantén premuda Alt per veure els números."
     },
     {
       "title": "Fixa i amaga",
-      "body": "fixa els llocs importants i amaga els que no vols (amb desfer)."
+      "body": "Fixa els llocs importants i amaga els que no vols (amb desfer)."
     },
     {
       "title": "Tema clar i fosc",
-      "body": "automàtic, o força clar/fosc."
+      "body": "Automàtic, o força clar/fosc."
+    },
+    {
+      "title": "Mireu-lo en acció",
+      "body": ""
     }
   ],
+  "featuresTitle": "Funcions",
+  "about": "Més visitats i recents: Pestanya nova substitueix la pàgina de pestanya nova per una graella neta dels llocs que realment fas servir — ordenats automàticament segons la freqüència I la recència de les teves visites (frecency). Sense configuració manual, sense feeds, sense desordre. Tot es calcula localment al teu dispositiu; el teu historial no surt mai del navegador.",
   "features": [
     {
       "title": "Filtre en escriure",
-      "body": "comença a escriure i la graella es redueix a l'instant; si no hi ha coincidències, cerca a tot l'historial."
+      "body": "Comença a escriure i la graella es redueix a l'instant; si no hi ha coincidències, cerca a tot l'historial."
     },
     {
       "title": "Cerca des de la pestanya nova",
-      "body": "les consultes van al cercador predeterminat del navegador."
+      "body": "Les consultes van al cercador predeterminat del navegador."
     },
     {
       "title": "Llista de bloqueig",
-      "body": "bloqueja dominis concrets o patrons amb comodins."
+      "body": "Bloqueja dominis concrets o patrons amb comodins."
     },
     {
       "title": "Controls flexibles",
-      "body": "mostra entre 12 i 100 mosaics; classifica per l'últim mes, l'últim any o tot el temps."
+      "body": "Mostra entre 12 i 100 mosaics; classifica per l'últim mes, l'últim any o tot el temps."
     },
     {
-      "title": "Rellotge i salutació, opcionals i desactivables.",
+      "title": "Rellotge i salutació, opcionals i desactivables",
       "body": ""
     },
     {
-      "title": "51 idiomes, totalment traduïts.",
+      "title": "51 idiomes, totalment traduïts",
       "body": ""
     },
     {
       "title": "Instantani",
-      "body": "la classificació s'actualitza en segon pla, així cada pestanya nova s'obre a l'instant."
+      "body": "La classificació s'actualitza en segon pla, així cada pestanya nova s'obre a l'instant."
     }
   ],
-  "captions": [
-    "Classificació automàtica — els llocs que més fas servir i els més recents pugen a dalt de tot.",
-    "Modes de classificació — canvia entre Més utilitzats, Més visitats i Recents.",
-    "Primer el teclat — fletxes per moure't, Retorn per obrir, Alt+1–9 per als nou primers. Mantén premuda Alt per veure els números.",
-    "Fixa i amaga — fixa els llocs importants i amaga els que no vols (amb desfer).",
-    "Tema clar i fosc — automàtic, o força clar/fosc."
+  "privacyTitle": "Privat per disseny",
+  "privacy": "L'historial de navegació es llegeix localment per classificar els llocs i mai no es puja, es ven ni es comparteix.",
+  "promises": [
+    "Sense comptes",
+    "Sense anuncis",
+    "Sense analítiques",
+    "Sense seguiment"
   ],
-  "privacyTitle": "PRIVAT PER DISSENY",
-  "privacy": "L'historial de navegació es llegeix localment per classificar els llocs i mai no es puja, es ven ni es comparteix. Sense comptes. Sense anuncis. Sense analítiques. Sense seguiment.",
   "privacyLink": "Política de privadesa",
   "support": "Assistència"
 }

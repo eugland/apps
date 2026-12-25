@@ -1,6 +1,5 @@
 (function () {
   var KEY = "newTabSiteLang";
-  var STORE = "https://chromewebstore.google.com/detail/jmejngpjngbinoebfecfbacjieffjjhm";
   var root = document.documentElement;
   var select = document.getElementById("lang");
   var have = Array.prototype.map.call(select.options, function (o) { return o.value; });
@@ -45,26 +44,25 @@
     document.querySelectorAll("[data-t]").forEach(function (e) {
       e.textContent = t[e.getAttribute("data-t")];
     });
-    document.getElementById("cta").href = STORE + "?hl=" + t.lang;
+    document.querySelectorAll("[data-list]").forEach(function (list) {
+      list.replaceChildren.apply(list, t[list.getAttribute("data-list")].map(function (text) { return element("li", text); }));
+    });
+    document.querySelector('[data-store="chrome"]').search = "?hl=" + t.lang;
 
-    document.getElementById("features").replaceChildren.apply(document.getElementById("features"), t.features.map(function (f) {
-      var card = document.createElement("div");
-      card.className = "card";
-      card.appendChild(element("h3", f.title));
-      if (f.body) card.appendChild(element("p", f.body));
-      return card;
-    }));
-
-    document.querySelectorAll("#shots figure").forEach(function (figure, i) {
-      var img = figure.querySelector("img");
+    document.querySelectorAll("#features .card").forEach(function (card, i) {
+      card.replaceChildren(element("h3", t.features[i].title), element("p", t.features[i].body));
+    });
+    document.getElementById("tour").setAttribute("aria-label", t.shots);
+    document.querySelectorAll("#tabs button").forEach(function (tab, i) {
+      tab.replaceChildren(element("b", t.tour[i].title), element("span", t.tour[i].body));
+    });
+    document.querySelectorAll("#slides img").forEach(function (img, i) {
       img.src = t.images + img.getAttribute("data-file");
-      img.alt = t.captions[i];
-      var caption = figure.querySelector("figcaption");
-      caption.replaceChildren(element("h3", t.tour[i].title));
-      if (t.tour[i].body) caption.appendChild(element("p", t.tour[i].body));
+      img.alt = t.tour[i].title;
     });
 
     var video = document.getElementById("demo");
+    video.setAttribute("aria-label", t.tour[5].title);
     video.poster = t.images + "demo-poster.jpg";
     var sources = video.querySelectorAll("source");
     sources[0].src = t.images + "demo.webm";

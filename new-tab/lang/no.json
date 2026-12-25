@@ -4,71 +4,84 @@
   "images": "images/i18n/no/",
   "title": "Mest besøkte og nylige: Ny fane",
   "description": "Ny fane som viser dine topp-N mest brukte nettsteder, rangert lokalt etter frekvens. Ingenting forlater enheten din.",
-  "lead": "Mest besøkte og nylige: Ny fane erstatter siden for ny fane med et ryddig rutenett av nettstedene du faktisk bruker — rangert automatisk etter hvor ofte OG hvor nylig du besøker dem (frecency). Ingen manuelt oppsett, ingen feeder, ikke noe rot. Alt beregnes lokalt på enheten din; historikken din forlater aldri nettleseren.",
-  "cta": "Legg til i Chrome",
-  "demo": "Se den i bruk",
-  "featuresTitle": "FUNKSJONER",
+  "headline": "Dine mest besøkte nettsteder i hver nye fane",
+  "lead": "Rangert etter hvor ofte og hvor nylig du besøker dem.",
+  "points": [
+    "Beregnet på enheten din",
+    "Ingen konto",
+    "Ingen oppsett"
+  ],
+  "addChrome": "Legg til i Chrome",
+  "addEdge": "Legg til i Edge",
+  "addFirefox": "Legg til i Firefox",
+  "soon": "Kommer snart",
+  "shots": "Skjermbilder",
   "tour": [
     {
       "title": "Automatisk rangering",
-      "body": "de mest brukte og nyeste nettstedene havner øverst."
+      "body": "De mest brukte og nyeste nettstedene havner øverst."
     },
     {
       "title": "Rangeringsmoduser",
-      "body": "bytt mellom Mest brukt, Mest besøkt og Nylig."
+      "body": "Bytt mellom Mest brukt, Mest besøkt og Nylig."
     },
     {
       "title": "Tastaturet først",
-      "body": "piltaster for å flytte, Enter for å åpne, Alt+1–9 for de ni første. Hold inne Alt for å se numrene."
+      "body": "Piltaster for å flytte, Enter for å åpne, Alt+1–9 for de ni første. Hold inne Alt for å se numrene."
     },
     {
       "title": "Fest og skjul",
-      "body": "fest de viktige nettstedene, skjul dem du ikke vil se (med angre)."
+      "body": "Fest de viktige nettstedene, skjul dem du ikke vil se (med angre)."
     },
     {
       "title": "Lyst og mørkt tema",
-      "body": "automatisk, eller velg lyst/mørkt."
+      "body": "Automatisk, eller velg lyst/mørkt."
+    },
+    {
+      "title": "Se den i bruk",
+      "body": ""
     }
   ],
+  "featuresTitle": "Funksjoner",
+  "about": "Mest besøkte og nylige: Ny fane erstatter siden for ny fane med et ryddig rutenett av nettstedene du faktisk bruker — rangert automatisk etter hvor ofte OG hvor nylig du besøker dem (frecency). Ingen manuelt oppsett, ingen feeder, ikke noe rot. Alt beregnes lokalt på enheten din; historikken din forlater aldri nettleseren.",
   "features": [
     {
       "title": "Filtrer mens du skriver",
-      "body": "begynn å skrive, så snevres rutenettet inn med en gang; finnes ingen treff, søkes det i hele historikken."
+      "body": "Begynn å skrive, så snevres rutenettet inn med en gang; finnes ingen treff, søkes det i hele historikken."
     },
     {
       "title": "Søk fra ny fane",
-      "body": "søk sendes til nettleserens standard søkemotor."
+      "body": "Søk sendes til nettleserens standard søkemotor."
     },
     {
       "title": "Blokkeringsliste",
-      "body": "blokker enkeltdomener eller mønstre med jokertegn."
+      "body": "Blokker enkeltdomener eller mønstre med jokertegn."
     },
     {
       "title": "Fleksible innstillinger",
-      "body": "vis 12–100 fliser; ranger etter siste måned, år eller hele tiden."
+      "body": "Vis 12–100 fliser; ranger etter siste måned, år eller hele tiden."
     },
     {
-      "title": "Klokke og hilsen, valgfrie og kan slås av.",
+      "title": "Klokke og hilsen, valgfrie og kan slås av",
       "body": ""
     },
     {
-      "title": "51 språk, fullt oversatt.",
+      "title": "51 språk, fullt oversatt",
       "body": ""
     },
     {
       "title": "Umiddelbart",
-      "body": "rangeringen oppdateres i bakgrunnen, så hver nye fane åpnes med en gang."
+      "body": "Rangeringen oppdateres i bakgrunnen, så hver nye fane åpnes med en gang."
     }
   ],
-  "captions": [
-    "Automatisk rangering — de mest brukte og nyeste nettstedene havner øverst.",
-    "Rangeringsmoduser — bytt mellom Mest brukt, Mest besøkt og Nylig.",
-    "Tastaturet først — piltaster for å flytte, Enter for å åpne, Alt+1–9 for de ni første. Hold inne Alt for å se numrene.",
-    "Fest og skjul — fest de viktige nettstedene, skjul dem du ikke vil se (med angre).",
-    "Lyst og mørkt tema — automatisk, eller velg lyst/mørkt."
+  "privacyTitle": "Privat fra grunnen av",
+  "privacy": "Nettleserloggen din leses bare lokalt for å rangere nettsteder og blir aldri lastet opp, solgt eller delt.",
+  "promises": [
+    "Ingen kontoer",
+    "Ingen annonser",
+    "Ingen analyse",
+    "Ingen sporing"
   ],
-  "privacyTitle": "PRIVAT FRA GRUNNEN AV",
-  "privacy": "Nettleserloggen din leses bare lokalt for å rangere nettsteder og blir aldri lastet opp, solgt eller delt. Ingen kontoer. Ingen annonser. Ingen analyse. Ingen sporing.",
   "privacyLink": "Personvernerklæring",
   "support": "Støtte"
 }

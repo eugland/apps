@@ -8,13 +8,14 @@ Live: https://eugland.github.io/apps/
 
 ## Layout
 - `index.html` — hub linking each app
+- `extension.css`, `extension.js`, `images/` — look, screenshot slider and browser logos shared by both landing pages
 - `new-tab/` — Most Visited & Recent: New Tab (landing + privacy)
   - The landing page has one URL in 51 languages. `new-tab/index.html` is the
     English page; `new-tab/i18n.js` swaps in the visitor's browser language (or
     the one they picked) from `new-tab/lang/<language>.json`. Never put a
     language in the URL path. The page and the JSON files are generated: edit
     `new-tab/src/`, then run `node new-tab/src/build.mjs`.
-  - `new-tab/src/listing/`, `messages.json` and `images/i18n/` come from the
+  - `new-tab/src/listing/`, `messages.json`, `captions.json` and `images/i18n/` come from the
     extension repo: run `node scripts/sync-site.mjs <this repo>` there.
     `strings.json` holds the few words only the website needs.
   - CI (`.github/workflows/new-tab.yml`) fails when the page or a language file is out of date.
@@ -23,6 +24,10 @@ Live: https://eugland.github.io/apps/
     visitor's browser language or the one chosen in the menu. Landing page words are in `wechat/strings.js`;
     `privacy.html` holds one `<main data-lang>` block per language. Change all three languages together.
   - Screenshots in `wechat/images/<language>/shot-*.png` are the store screenshots from the extension repo.
+
+## Store buttons
+Both extensions are on Chrome and Edge. Firefox shows "Coming soon" until Mozilla approves them. Then, for New Tab,
+put the address in `STORES` in `new-tab/src/build.mjs` and build; for WeChat, edit the Firefox tile in `wechat/index.html`.
 
 ## Source repos (the actual extension code)
 - New Tab: https://github.com/eugland/most-used-newtab

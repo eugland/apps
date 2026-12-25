@@ -4,71 +4,84 @@
   "images": "images/i18n/it/",
   "title": "Più visitati e recenti: Nuova scheda",
   "description": "Nuova scheda privata: i siti che visiti di più, ordinati per frequenza e recenza. Tutto resta sul tuo dispositivo.",
-  "lead": "Più visitati e recenti: Nuova scheda sostituisce la pagina Nuova scheda con una griglia pulita dei siti che usi davvero — ordinati automaticamente in base a quanto spesso E quanto di recente li visiti (frecency). Nessuna configurazione manuale, nessun feed, nessuna confusione. Tutto viene calcolato localmente sul tuo dispositivo; la cronologia non lascia mai il browser.",
-  "cta": "Aggiungi a Chrome",
-  "demo": "Guardalo in azione",
-  "featuresTitle": "FUNZIONI",
+  "headline": "I tuoi siti più visitati, a ogni nuova scheda",
+  "lead": "Ordinati in base a quanto spesso e quanto di recente li visiti.",
+  "points": [
+    "Calcolato sul tuo dispositivo",
+    "Nessun account",
+    "Nessuna configurazione"
+  ],
+  "addChrome": "Aggiungi a Chrome",
+  "addEdge": "Aggiungi a Edge",
+  "addFirefox": "Aggiungi a Firefox",
+  "soon": "Prossimamente",
+  "shots": "Screenshot",
   "tour": [
     {
       "title": "Classifica automatica",
-      "body": "i siti che usi di più e più di recente salgono in cima."
+      "body": "I siti che usi di più e più di recente salgono in cima."
     },
     {
       "title": "Modalità di classifica",
-      "body": "passa tra Più usati, Più visitati e Recenti."
+      "body": "Passa tra Più usati, Più visitati e Recenti."
     },
     {
       "title": "Prima la tastiera",
-      "body": "frecce per spostarti, Invio per aprire, Alt+1–9 per i primi nove. Tieni premuto Alt per vedere i numeri."
+      "body": "Frecce per spostarti, Invio per aprire, Alt+1–9 per i primi nove. Tieni premuto Alt per vedere i numeri."
     },
     {
       "title": "Fissa e nascondi",
-      "body": "fissa i siti importanti, nascondi quelli che non ti servono (con annulla)."
+      "body": "Fissa i siti importanti, nascondi quelli che non ti servono (con annulla)."
     },
     {
       "title": "Tema chiaro e scuro",
-      "body": "automatico, oppure forza chiaro/scuro."
+      "body": "Automatico, oppure forza chiaro/scuro."
+    },
+    {
+      "title": "Guardalo in azione",
+      "body": ""
     }
   ],
+  "featuresTitle": "Funzioni",
+  "about": "Più visitati e recenti: Nuova scheda sostituisce la pagina Nuova scheda con una griglia pulita dei siti che usi davvero — ordinati automaticamente in base a quanto spesso E quanto di recente li visiti (frecency). Nessuna configurazione manuale, nessun feed, nessuna confusione. Tutto viene calcolato localmente sul tuo dispositivo; la cronologia non lascia mai il browser.",
   "features": [
     {
       "title": "Filtro mentre scrivi",
-      "body": "inizia a digitare e la griglia si restringe all’istante; se non c’è corrispondenza, cerca in tutta la cronologia."
+      "body": "Inizia a digitare e la griglia si restringe all’istante; se non c’è corrispondenza, cerca in tutta la cronologia."
     },
     {
       "title": "Cerca dalla nuova scheda",
-      "body": "le ricerche vanno al motore di ricerca predefinito del browser."
+      "body": "Le ricerche vanno al motore di ricerca predefinito del browser."
     },
     {
       "title": "Lista di blocco",
-      "body": "blocca singoli domini o schemi con caratteri jolly."
+      "body": "Blocca singoli domini o schemi con caratteri jolly."
     },
     {
       "title": "Controlli flessibili",
-      "body": "mostra da 12 a 100 riquadri; ordina per ultimo mese, ultimo anno o sempre."
+      "body": "Mostra da 12 a 100 riquadri; ordina per ultimo mese, ultimo anno o sempre."
     },
     {
-      "title": "Orologio e saluto, facoltativi e disattivabili.",
+      "title": "Orologio e saluto, facoltativi e disattivabili",
       "body": ""
     },
     {
-      "title": "51 lingue, completamente tradotto.",
+      "title": "51 lingue, completamente tradotto",
       "body": ""
     },
     {
       "title": "Istantaneo",
-      "body": "la classifica si aggiorna in background, così ogni nuova scheda si apre subito."
+      "body": "La classifica si aggiorna in background, così ogni nuova scheda si apre subito."
     }
   ],
-  "captions": [
-    "Classifica automatica — i siti che usi di più e più di recente salgono in cima.",
-    "Modalità di classifica — passa tra Più usati, Più visitati e Recenti.",
-    "Prima la tastiera — frecce per spostarti, Invio per aprire, Alt+1–9 per i primi nove. Tieni premuto Alt per vedere i numeri.",
-    "Fissa e nascondi — fissa i siti importanti, nascondi quelli che non ti servono (con annulla).",
-    "Tema chiaro e scuro — automatico, oppure forza chiaro/scuro."
+  "privacyTitle": "Privato per progettazione",
+  "privacy": "La cronologia di navigazione viene letta localmente per ordinare i siti e non viene mai caricata, venduta o condivisa.",
+  "promises": [
+    "Nessun account",
+    "Nessuna pubblicità",
+    "Nessuna analisi",
+    "Nessun tracciamento"
   ],
-  "privacyTitle": "PRIVATO PER PROGETTAZIONE",
-  "privacy": "La cronologia di navigazione viene letta localmente per ordinare i siti e non viene mai caricata, venduta o condivisa. Nessun account. Nessuna pubblicità. Nessuna analisi. Nessun tracciamento.",
   "privacyLink": "Informativa sulla privacy",
   "support": "Assistenza"
 }

@@ -4,71 +4,84 @@
   "images": "images/i18n/fil/",
   "title": "Pinakabinibisita & Kamakailan: Bagong Tab",
   "description": "Pribadong bagong tab: ang mga site na madalas mong bisitahin, ayon sa dalas at kamakailan. Nananatili ang lahat sa iyong device.",
-  "lead": "Pinapalitan ng Pinakabinibisita & Kamakailan: Bagong Tab ang iyong new tab page ng malinis na grid ng mga site na talagang ginagamit mo — awtomatikong nirarango ayon sa kung gaano kadalas AT kung gaano kamakailan mo binibisita ang mga ito (frecency). Walang manual na setup, walang feed, walang kalat. Lahat ay kinukuwenta nang lokal sa iyong device; hindi kailanman umaalis sa browser ang iyong history.",
-  "cta": "Idagdag sa Chrome",
-  "demo": "Panoorin itong gumagana",
-  "featuresTitle": "MGA FEATURE",
+  "headline": "Mga site na pinakabinibisita mo, sa bawat bagong tab",
+  "lead": "Nakaayos ayon sa kung gaano kadalas at kamakailan mo binibisita ang mga ito.",
+  "points": [
+    "Kinakalkula sa device mo",
+    "Walang account",
+    "Walang setup"
+  ],
+  "addChrome": "Idagdag sa Chrome",
+  "addEdge": "Idagdag sa Edge",
+  "addFirefox": "Idagdag sa Firefox",
+  "soon": "Malapit na",
+  "shots": "Mga screenshot",
   "tour": [
     {
       "title": "Awtomatikong ranggo",
-      "body": "umaakyat sa itaas ang mga site na pinakamadalas at pinakabagong ginamit mo."
+      "body": "Umaakyat sa itaas ang mga site na pinakamadalas at pinakabagong ginamit mo."
     },
     {
       "title": "Mga mode ng ranggo",
-      "body": "lumipat sa Pinakaginagamit, Pinakabinibisita, at Kamakailan."
+      "body": "Lumipat sa Pinakaginagamit, Pinakabinibisita, at Kamakailan."
     },
     {
       "title": "Keyboard muna",
-      "body": "mga arrow key para gumalaw, Enter para buksan, Alt+1–9 para sa unang siyam. I-hold ang Alt para makita ang mga numero."
+      "body": "Mga arrow key para gumalaw, Enter para buksan, Alt+1–9 para sa unang siyam. I-hold ang Alt para makita ang mga numero."
     },
     {
       "title": "I-pin at itago",
-      "body": "i-pin ang mahahalagang site, itago ang hindi mo kailangan (may undo)."
+      "body": "I-pin ang mahahalagang site, itago ang hindi mo kailangan (may undo)."
     },
     {
       "title": "Light at dark na tema",
-      "body": "awtomatiko, o piliin ang light/dark."
+      "body": "Awtomatiko, o piliin ang light/dark."
+    },
+    {
+      "title": "Panoorin itong gumagana",
+      "body": ""
     }
   ],
+  "featuresTitle": "Mga feature",
+  "about": "Pinapalitan ng Pinakabinibisita & Kamakailan: Bagong Tab ang iyong new tab page ng malinis na grid ng mga site na talagang ginagamit mo — awtomatikong nirarango ayon sa kung gaano kadalas AT kung gaano kamakailan mo binibisita ang mga ito (frecency). Walang manual na setup, walang feed, walang kalat. Lahat ay kinukuwenta nang lokal sa iyong device; hindi kailanman umaalis sa browser ang iyong history.",
   "features": [
     {
       "title": "Mag-type para mag-filter",
-      "body": "magsimulang mag-type at agad na kikitid ang grid; kung walang tugma, hahanapin nito ang buong history mo."
+      "body": "Magsimulang mag-type at agad na kikitid ang grid; kung walang tugma, hahanapin nito ang buong history mo."
     },
     {
       "title": "Maghanap mula sa new tab",
-      "body": "napupunta ang mga query sa default na search engine ng browser mo."
+      "body": "Napupunta ang mga query sa default na search engine ng browser mo."
     },
     {
       "title": "Blocklist",
-      "body": "i-block ang mga partikular na domain o wildcard pattern."
+      "body": "I-block ang mga partikular na domain o wildcard pattern."
     },
     {
       "title": "Flexible na kontrol",
-      "body": "magpakita ng 12–100 tile; iranggo ayon sa nakaraang buwan, taon, o lahat ng panahon."
+      "body": "Magpakita ng 12–100 tile; iranggo ayon sa nakaraang buwan, taon, o lahat ng panahon."
     },
     {
-      "title": "Orasan at pagbati, opsyonal at puwedeng i-off.",
+      "title": "Orasan at pagbati, opsyonal at puwedeng i-off",
       "body": ""
     },
     {
-      "title": "51 wika, buong naisalin.",
+      "title": "51 wika, buong naisalin",
       "body": ""
     },
     {
       "title": "Mabilis",
-      "body": "nire-refresh ang ranggo sa background, kaya agad na bumubukas ang bawat bagong tab."
+      "body": "Nire-refresh ang ranggo sa background, kaya agad na bumubukas ang bawat bagong tab."
     }
   ],
-  "captions": [
-    "Awtomatikong ranggo — umaakyat sa itaas ang mga site na pinakamadalas at pinakabagong ginamit mo.",
-    "Mga mode ng ranggo — lumipat sa Pinakaginagamit, Pinakabinibisita, at Kamakailan.",
-    "Keyboard muna — mga arrow key para gumalaw, Enter para buksan, Alt+1–9 para sa unang siyam. I-hold ang Alt para makita ang mga numero.",
-    "I-pin at itago — i-pin ang mahahalagang site, itago ang hindi mo kailangan (may undo).",
-    "Light at dark na tema — awtomatiko, o piliin ang light/dark."
+  "privacyTitle": "Pribado sa disenyo",
+  "privacy": "Binabasa lamang nang lokal ang iyong browsing history para iranggo ang mga site at hindi kailanman ina-upload, ibinebenta, o ibinabahagi.",
+  "promises": [
+    "Walang account",
+    "Walang ad",
+    "Walang analytics",
+    "Walang tracking"
   ],
-  "privacyTitle": "PRIBADO SA DISENYO",
-  "privacy": "Binabasa lamang nang lokal ang iyong browsing history para iranggo ang mga site at hindi kailanman ina-upload, ibinebenta, o ibinabahagi. Walang account. Walang ad. Walang analytics. Walang tracking.",
   "privacyLink": "Patakaran sa privacy",
   "support": "Suporta"
 }

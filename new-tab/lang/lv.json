@@ -4,71 +4,84 @@
   "images": "images/i18n/lv/",
   "title": "Visbiežāk apmeklētās: Jauna cilne",
   "description": "Jauna cilne, kurā tiek rādītas jūsu visbiežāk izmantotās vietnes, sakārtotas lokāli pēc frecences. Nekas neatstāj jūsu ierīci.",
-  "lead": "Visbiežāk apmeklētās: Jauna cilne aizstāj jaunās cilnes lapu ar pārskatāmu režģi no vietnēm, kuras jūs patiešām izmantojat — automātiski sakārtotām pēc tā, cik bieži UN cik nesen jūs tās apmeklējat (frecency). Nekādas manuālas iestatīšanas, nekādu plūsmu, nekādas jūklības. Viss tiek aprēķināts lokāli jūsu ierīcē; jūsu vēsture nekad neatstāj pārlūku.",
-  "cta": "Pievienot pārlūkam Chrome",
-  "demo": "Skatiet to darbībā",
-  "featuresTitle": "FUNKCIJAS",
+  "headline": "Jūsu visbiežāk apmeklētās vietnes katrā jaunā cilnē",
+  "lead": "Sakārtotas pēc tā, cik bieži un cik nesen tās apmeklējat.",
+  "points": [
+    "Aprēķināts jūsu ierīcē",
+    "Bez konta",
+    "Bez iestatīšanas"
+  ],
+  "addChrome": "Pievienot pārlūkam Chrome",
+  "addEdge": "Pievienot pārlūkam Edge",
+  "addFirefox": "Pievienot pārlūkam Firefox",
+  "soon": "Drīzumā",
+  "shots": "Ekrānuzņēmumi",
   "tour": [
     {
       "title": "Automātiska kārtošana",
-      "body": "visvairāk izmantotās un nesen apmeklētās vietnes nonāk augšā."
+      "body": "Visvairāk izmantotās un nesen apmeklētās vietnes nonāk augšā."
     },
     {
       "title": "Kārtošanas režīmi",
-      "body": "pārslēdzieties starp “Visvairāk izmantotās”, “Visvairāk apmeklētās” un “Nesenās”."
+      "body": "Pārslēdzieties starp “Visvairāk izmantotās”, “Visvairāk apmeklētās” un “Nesenās”."
     },
     {
       "title": "Vispirms tastatūra",
-      "body": "ar bultiņām pārvietojieties, ar Enter atveriet, ar Alt+1–9 atveriet pirmās deviņas. Turiet Alt, lai redzētu numurus."
+      "body": "Ar bultiņām pārvietojieties, ar Enter atveriet, ar Alt+1–9 atveriet pirmās deviņas. Turiet Alt, lai redzētu numurus."
     },
     {
       "title": "Piespraust un paslēpt",
-      "body": "piespraudiet svarīgās vietnes, paslēpiet nevajadzīgās (ar atsaukšanu)."
+      "body": "Piespraudiet svarīgās vietnes, paslēpiet nevajadzīgās (ar atsaukšanu)."
     },
     {
       "title": "Gaišs un tumšs motīvs",
-      "body": "automātiski vai izvēlēts gaišs/tumšs."
+      "body": "Automātiski vai izvēlēts gaišs/tumšs."
+    },
+    {
+      "title": "Skatiet to darbībā",
+      "body": ""
     }
   ],
+  "featuresTitle": "Funkcijas",
+  "about": "Visbiežāk apmeklētās: Jauna cilne aizstāj jaunās cilnes lapu ar pārskatāmu režģi no vietnēm, kuras jūs patiešām izmantojat — automātiski sakārtotām pēc tā, cik bieži UN cik nesen jūs tās apmeklējat (frecency). Nekādas manuālas iestatīšanas, nekādu plūsmu, nekādas jūklības. Viss tiek aprēķināts lokāli jūsu ierīcē; jūsu vēsture nekad neatstāj pārlūku.",
   "features": [
     {
       "title": "Filtrēšana rakstot",
-      "body": "sāciet rakstīt, un režģis uzreiz sašaurinās; ja nekas neatbilst, tiek meklēts visā vēsturē."
+      "body": "Sāciet rakstīt, un režģis uzreiz sašaurinās; ja nekas neatbilst, tiek meklēts visā vēsturē."
     },
     {
       "title": "Meklēšana no jaunās cilnes",
-      "body": "vaicājumi tiek nosūtīti pārlūka noklusējuma meklētājprogrammai."
+      "body": "Vaicājumi tiek nosūtīti pārlūka noklusējuma meklētājprogrammai."
     },
     {
       "title": "Bloķēto saraksts",
-      "body": "bloķējiet atsevišķus domēnus vai aizstājējzīmju šablonus."
+      "body": "Bloķējiet atsevišķus domēnus vai aizstājējzīmju šablonus."
     },
     {
       "title": "Elastīgi iestatījumi",
-      "body": "rādiet 12–100 elementus; kārtojiet pēc pēdējā mēneša, gada vai visa laika."
+      "body": "Rādiet 12–100 elementus; kārtojiet pēc pēdējā mēneša, gada vai visa laika."
     },
     {
       "title": "Pulkstenis un sveiciens",
-      "body": "pēc izvēles un izslēdzami."
+      "body": "Pēc izvēles un izslēdzami."
     },
     {
-      "title": "51 valoda, pilnībā tulkots.",
+      "title": "51 valoda, pilnībā tulkots",
       "body": ""
     },
     {
       "title": "Acumirklī",
-      "body": "kārtojums tiek atjaunināts fonā, tāpēc katra jaunā cilne atveras uzreiz."
+      "body": "Kārtojums tiek atjaunināts fonā, tāpēc katra jaunā cilne atveras uzreiz."
     }
   ],
-  "captions": [
-    "Automātiska kārtošana — visvairāk izmantotās un nesen apmeklētās vietnes nonāk augšā.",
-    "Kārtošanas režīmi — pārslēdzieties starp “Visvairāk izmantotās”, “Visvairāk apmeklētās” un “Nesenās”.",
-    "Vispirms tastatūra — ar bultiņām pārvietojieties, ar Enter atveriet, ar Alt+1–9 atveriet pirmās deviņas. Turiet Alt, lai redzētu numurus.",
-    "Piespraust un paslēpt — piespraudiet svarīgās vietnes, paslēpiet nevajadzīgās (ar atsaukšanu).",
-    "Gaišs un tumšs motīvs — automātiski vai izvēlēts gaišs/tumšs."
+  "privacyTitle": "Privāts pēc būtības",
+  "privacy": "Jūsu pārlūkošanas vēsture tiek lasīta tikai lokāli, lai sakārtotu vietnes, un nekad netiek augšupielādēta, pārdota vai kopīgota.",
+  "promises": [
+    "Nav kontu",
+    "Nav reklāmu",
+    "Nav analītikas",
+    "Nav izsekošanas"
   ],
-  "privacyTitle": "PRIVĀTS PĒC BŪTĪBAS",
-  "privacy": "Jūsu pārlūkošanas vēsture tiek lasīta tikai lokāli, lai sakārtotu vietnes, un nekad netiek augšupielādēta, pārdota vai kopīgota. Nav kontu. Nav reklāmu. Nav analītikas. Nav izsekošanas.",
   "privacyLink": "Konfidencialitātes politika",
   "support": "Atbalsts"
 }

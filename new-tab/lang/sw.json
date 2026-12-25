@@ -4,71 +4,84 @@
   "images": "images/i18n/sw/",
   "title": "Zinazotembelewa zaidi: Kichupo kipya",
   "description": "Kichupo kipya cha faragha: tovuti unazotembelea zaidi, kwa marudio na upya. Kila kitu kinabaki kwenye kifaa chako.",
-  "lead": "Zinazotembelewa zaidi: Kichupo kipya inabadilisha ukurasa wako wa kichupo kipya kwa gridi nadhifu ya tovuti unazotumia kweli — zilizopangwa kiotomatiki kulingana na mara ngapi NA hivi karibuni kiasi gani unazitembelea (frecency). Hakuna usanidi wa mkono, hakuna milisho, hakuna msongamano. Kila kitu kinahesabiwa kwenye kifaa chako; historia yako haiondoki kamwe kwenye kivinjari.",
-  "cta": "Ongeza kwenye Chrome",
-  "demo": "Ione ikifanya kazi",
-  "featuresTitle": "VIPENGELE",
+  "headline": "Tovuti unazotembelea zaidi, kila unapofungua kichupo",
+  "lead": "Zimepangwa kwa jinsi unavyozitembelea mara kwa mara na hivi karibuni.",
+  "points": [
+    "Hukokotolewa kwenye kifaa chako",
+    "Bila akaunti",
+    "Bila kusanidi"
+  ],
+  "addChrome": "Ongeza kwenye Chrome",
+  "addEdge": "Ongeza kwenye Edge",
+  "addFirefox": "Ongeza kwenye Firefox",
+  "soon": "Inakuja hivi karibuni",
+  "shots": "Picha za skrini",
   "tour": [
     {
       "title": "Mpangilio wa kiotomatiki",
-      "body": "tovuti unazotumia zaidi na za hivi karibuni hupanda juu."
+      "body": "Tovuti unazotumia zaidi na za hivi karibuni hupanda juu."
     },
     {
       "title": "Hali za mpangilio",
-      "body": "badilisha kati ya Zinazotumika zaidi, Zinazotembelewa zaidi na Za hivi karibuni."
+      "body": "Badilisha kati ya Zinazotumika zaidi, Zinazotembelewa zaidi na Za hivi karibuni."
     },
     {
       "title": "Kibodi kwanza",
-      "body": "vitufe vya mishale kusogea, Enter kufungua, Alt+1–9 kwa tovuti tisa za kwanza. Shikilia Alt kuona namba."
+      "body": "Vitufe vya mishale kusogea, Enter kufungua, Alt+1–9 kwa tovuti tisa za kwanza. Shikilia Alt kuona namba."
     },
     {
       "title": "Bandika na ficha",
-      "body": "bandika tovuti muhimu, ficha usizozihitaji (pamoja na kutendua)."
+      "body": "Bandika tovuti muhimu, ficha usizozihitaji (pamoja na kutendua)."
     },
     {
       "title": "Mandhari angavu na meusi",
-      "body": "kiotomatiki, au chagua angavu/meusi."
+      "body": "Kiotomatiki, au chagua angavu/meusi."
+    },
+    {
+      "title": "Ione ikifanya kazi",
+      "body": ""
     }
   ],
+  "featuresTitle": "Vipengele",
+  "about": "Zinazotembelewa zaidi: Kichupo kipya inabadilisha ukurasa wako wa kichupo kipya kwa gridi nadhifu ya tovuti unazotumia kweli — zilizopangwa kiotomatiki kulingana na mara ngapi NA hivi karibuni kiasi gani unazitembelea (frecency). Hakuna usanidi wa mkono, hakuna milisho, hakuna msongamano. Kila kitu kinahesabiwa kwenye kifaa chako; historia yako haiondoki kamwe kwenye kivinjari.",
   "features": [
     {
       "title": "Chuja kwa kuandika",
-      "body": "anza kuandika na gridi inapunguka mara moja; kama hakuna kinacholingana, hutafuta historia yako yote."
+      "body": "Anza kuandika na gridi inapunguka mara moja; kama hakuna kinacholingana, hutafuta historia yako yote."
     },
     {
       "title": "Tafuta kutoka kichupo kipya",
-      "body": "utafutaji unaenda kwenye injini ya utafutaji chaguomsingi ya kivinjari chako."
+      "body": "Utafutaji unaenda kwenye injini ya utafutaji chaguomsingi ya kivinjari chako."
     },
     {
       "title": "Orodha ya kuzuia",
-      "body": "zuia vikoa mahususi au mifumo ya wildcard."
+      "body": "Zuia vikoa mahususi au mifumo ya wildcard."
     },
     {
       "title": "Vidhibiti vinavyonyumbulika",
-      "body": "onyesha vigae 12–100; panga kwa mwezi uliopita, mwaka au muda wote."
+      "body": "Onyesha vigae 12–100; panga kwa mwezi uliopita, mwaka au muda wote."
     },
     {
-      "title": "Saa na salamu, za hiari na zinaweza kuzimwa.",
+      "title": "Saa na salamu, za hiari na zinaweza kuzimwa",
       "body": ""
     },
     {
-      "title": "Lugha 51, zimetafsiriwa kikamilifu.",
+      "title": "Lugha 51, zimetafsiriwa kikamilifu",
       "body": ""
     },
     {
       "title": "Papo hapo",
-      "body": "mpangilio husasishwa chinichini, kwa hivyo kila kichupo kipya hufunguka mara moja."
+      "body": "Mpangilio husasishwa chinichini, kwa hivyo kila kichupo kipya hufunguka mara moja."
     }
   ],
-  "captions": [
-    "Mpangilio wa kiotomatiki — tovuti unazotumia zaidi na za hivi karibuni hupanda juu.",
-    "Hali za mpangilio — badilisha kati ya Zinazotumika zaidi, Zinazotembelewa zaidi na Za hivi karibuni.",
-    "Kibodi kwanza — vitufe vya mishale kusogea, Enter kufungua, Alt+1–9 kwa tovuti tisa za kwanza. Shikilia Alt kuona namba.",
-    "Bandika na ficha — bandika tovuti muhimu, ficha usizozihitaji (pamoja na kutendua).",
-    "Mandhari angavu na meusi — kiotomatiki, au chagua angavu/meusi."
+  "privacyTitle": "Faragha kwa muundo",
+  "privacy": "Historia yako ya kuvinjari inasomwa kwenye kifaa pekee ili kupanga tovuti, na haipakiwi, haiuzwi wala haishirikiwi kamwe.",
+  "promises": [
+    "Hakuna akaunti",
+    "Hakuna matangazo",
+    "Hakuna takwimu",
+    "Hakuna ufuatiliaji"
   ],
-  "privacyTitle": "FARAGHA KWA MUUNDO",
-  "privacy": "Historia yako ya kuvinjari inasomwa kwenye kifaa pekee ili kupanga tovuti, na haipakiwi, haiuzwi wala haishirikiwi kamwe. Hakuna akaunti. Hakuna matangazo. Hakuna takwimu. Hakuna ufuatiliaji.",
   "privacyLink": "Sera ya faragha",
   "support": "Usaidizi"
 }

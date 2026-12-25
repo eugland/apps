@@ -2,8 +2,8 @@
 // Builds the New Tab landing page: one URL, new-tab/index.html, written in
 // English, plus new-tab/lang/<language>.json for every language. new-tab/i18n.js
 // shows the visitor's language from those files. The listing texts and
-// messages.json come from the extension repo (its scripts/sync-site.mjs);
-// strings.json holds the few words only the website needs.
+// messages.json and captions.json come from the extension repo (its
+// scripts/sync-site.mjs); strings.json holds the few words only the website needs.
 //
 //   node new-tab/src/build.mjs           write the page and language files
 //   node new-tab/src/build.mjs --check   fail if any of them is out of date
@@ -16,7 +16,13 @@ import { fileURLToPath } from "node:url";
 const SRC = path.dirname(fileURLToPath(import.meta.url));
 const APP = path.dirname(SRC);
 const SITE = "https://eugland.github.io/apps/new-tab/";
-const STORE = "https://chromewebstore.google.com/detail/jmejngpjngbinoebfecfbacjieffjjhm";
+// A store without an address shows "Coming soon". Put the address here once the
+// extension is public there, then run this build.
+const STORES = [
+  { id: "chrome", name: "Chrome", url: "https://chromewebstore.google.com/detail/jmejngpjngbinoebfecfbacjieffjjhm" },
+  { id: "edge", name: "Edge", url: "https://microsoftedge.microsoft.com/addons/detail/maakemfplgjogcpailklciikplenefem" },
+  { id: "firefox", name: "Firefox", url: "" },
+];
 const RTL = new Set(["ar", "fa", "he"]);
 // Each screenshot's caption is the listing bullet that describes it.
 const SHOTS = [
@@ -29,6 +35,7 @@ const SHOTS = [
 
 const strings = JSON.parse(await readFile(path.join(SRC, "strings.json"), "utf8"));
 const messages = JSON.parse(await readFile(path.join(SRC, "messages.json"), "utf8"));
+const captions = JSON.parse(await readFile(path.join(SRC, "captions.json"), "utf8"));
 const locales = Object.keys(messages).sort();
 const tag = (locale) => locale.replace("_", "-");
 const nativeName = (locale) => {
@@ -57,26 +64,53 @@ function parseListing(text, locale) {
   };
 }
 
+// The listing's headings are in capitals. Lower case loses accents in Greek and
+// capital nouns in German, so those are written out.
+const HEADINGS = {
+  "ΔΥΝΑΤΟΤΗΤΕΣ": "Δυνατότητες",
+  "ΙΔΙΩΤΙΚΟΤΗΤΑ ΑΠΟ ΤΟΝ ΣΧΕΔΙΑΣΜΟ": "Ιδιωτικότητα από τον σχεδιασμό",
+  "PRIVAT VON GRUND AUF": "Privat von Grund auf",
+};
+const capital = (text, locale) => text.charAt(0).toLocaleUpperCase(tag(locale)) + text.slice(1);
+const heading = (text, locale) => HEADINGS[text] ?? capital(text.toLocaleLowerCase(tag(locale)), locale);
+
+// The privacy text is one sentence and four short promises, which the page shows as a list.
+function promises(text, locale) {
+  const parts = locale === "th"
+    ? text.match(/^(.*) (\S+) (\S+) (\S+) (\S+)$/).slice(1)
+    : text.split(/(?<=[.。।።])\s*/).filter(Boolean);
+  if (parts.length !== 5) throw new Error(`${locale}: privacy text is not one sentence and four promises`);
+  return { privacy: parts[0], promises: parts.slice(1).map((part) => part.replace(/[.。।።]$/, "")) };
+}
+
 function translation(locale, listing) {
   const s = strings[locale];
   const m = messages[locale];
+  const c = captions[locale];
   if (!s) throw new Error(`${locale}: missing from strings.json`);
+  if (!c) throw new Error(`${locale}: missing from captions.json`);
+  const item = ({ title, body }) => ({ title: title.replace(/[.。।።]$/, ""), body: capital(body, locale) });
   return {
     lang: tag(locale),
     dir: RTL.has(locale) ? "rtl" : "ltr",
     images: `images/i18n/${locale}/`,
     title: m.extName,
     description: m.extDescription,
-    lead: listing.intro,
-    cta: s.cta,
-    demo: s.demo,
-    featuresTitle: listing.featuresTitle,
-    // The five features with a screenshot are shown as picture cards, the rest as text cards.
-    tour: SHOTS.map(([, bullet]) => ({ title: listing.features[bullet].title, body: listing.features[bullet].body })),
-    features: listing.features.filter((_, i) => !SHOTS.some(([, bullet]) => bullet === i)).map(({ title, body }) => ({ title, body })),
-    captions: SHOTS.map(([, bullet]) => listing.features[bullet].full),
-    privacyTitle: listing.privacyTitle,
-    privacy: listing.privacy,
+    headline: c.h1.replaceAll("*", ""),
+    lead: c.p1,
+    points: c.c1,
+    addChrome: s.addChrome,
+    addEdge: s.addEdge,
+    addFirefox: s.addFirefox,
+    soon: s.soon,
+    shots: s.shots,
+    // The slider: the five features with a screenshot, then the demo video.
+    tour: [...SHOTS.map(([, bullet]) => item(listing.features[bullet])), { title: s.demo, body: "" }],
+    featuresTitle: heading(listing.featuresTitle, locale),
+    about: listing.intro,
+    features: listing.features.filter((_, i) => !SHOTS.some(([, bullet]) => bullet === i)).map(item),
+    privacyTitle: heading(listing.privacyTitle, locale),
+    ...promises(listing.privacy, locale),
     privacyLink: m.privacyLink,
     support: s.support,
   };
@@ -85,11 +119,18 @@ function translation(locale, listing) {
 function page(t) {
   const options = locales.map((locale) =>
     `<option value="${tag(locale)}" lang="${tag(locale)}"${locale === "en" ? " selected" : ""}>${esc(nativeName(locale))}</option>`).join("");
-  const cards = t.features.map((f) =>
-    `<div class="card"><h3>${esc(f.title)}</h3>${f.body ? `<p>${esc(f.body)}</p>` : ""}</div>`).join("\n        ");
-  const figures = SHOTS.map(([file], i) =>
-    `<figure><button type="button" class="shot"><img src="${t.images}${file}" data-file="${file}" alt="${esc(t.captions[i])}" width="1280" height="800" loading="lazy"></button>` +
-    `<figcaption><h3>${esc(t.tour[i].title)}</h3>${t.tour[i].body ? `<p>${esc(t.tour[i].body)}</p>` : ""}</figcaption></figure>`).join("\n        ");
+  const cards = t.features.map((f, i) =>
+    `<article class="card${[" wide strong", "", "", " tint", " tint"][i] ?? ""}"><h3>${esc(f.title)}</h3><p>${esc(f.body)}</p></article>`).join("\n        ");
+  const slides = SHOTS.map(([file], i) =>
+    `<button type="button"><img src="${t.images}${file}" data-file="${file}" alt="${esc(t.tour[i].title)}" width="1280" height="800"${i ? ' loading="lazy"' : ""}></button>`).join("\n          ");
+  const tabs = t.tour.map((x, i) =>
+    `<button type="button" aria-current="${i === 0}"><b>${esc(x.title)}</b><span>${esc(x.body)}</span></button>`).join("\n            ");
+  const stores = STORES.map(({ id, name, url }) => {
+    const logo = `<img src="../images/${id}.png" alt="" width="36" height="36">`;
+    return url
+      ? `<a class="store" data-store="${id}" href="${url}" target="_blank" rel="noopener">${logo}<span data-t="add${name}">${esc(t["add" + name])}</span></a>`
+      : `<div class="store soon" data-store="${id}">${logo}<span>${name}<small data-t="soon">${esc(t.soon)}</small></span></div>`;
+  }).join("\n        ");
 
   return `<!doctype html>
 <html lang="${t.lang}" dir="${t.dir}">
@@ -107,7 +148,8 @@ function page(t) {
       if (!/^en\\b/i.test(wanted)) document.documentElement.classList.add("i18n-wait");
     } catch (e) {}
   </script>
-${STYLE}
+  <link rel="stylesheet" href="../extension.css">
+  <style>:root{--green:#087f5b;--green-night:#0a5a42;--mint:#38d9a9}</style>
 </head>
 <body>
   <nav class="top">
@@ -119,51 +161,58 @@ ${STYLE}
 
   <header class="hero">
     <div class="wrap">
-      <div class="copy">
-        <img class="icon" src="images/icon.svg" alt="" width="72" height="72">
-        <h1 data-t="title">${esc(t.title)}</h1>
+      <div class="pitch">
+        <h1 data-t="headline">${esc(t.headline)}</h1>
         <p class="lead" data-t="lead">${esc(t.lead)}</p>
-        <a class="btn" id="cta" data-t="cta" href="${STORE}?hl=${t.lang}" target="_blank" rel="noopener">${esc(t.cta)}</a>
+        <ul class="points" data-list="points">${t.points.map((x) => `<li>${esc(x)}</li>`).join("")}</ul>
       </div>
-      <div class="media">
-        <video id="demo" autoplay muted loop playsinline preload="auto" poster="${t.images}demo-poster.jpg" aria-label="${esc(t.demo)}">
-          <source src="${t.images}demo.webm" type="video/webm">
-          <source src="${t.images}demo.mp4" type="video/mp4">
-        </video>
-        <div class="controls" id="controls">
-        <button type="button" id="pause" class="round" aria-label="Pause" aria-pressed="false">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path class="off" d="M8 5v14M16 5v14"/><path class="on" d="M7 5l12 7-12 7z"/></svg>
-        </button>
-        <button type="button" id="sound" class="round" aria-label="Sound" aria-pressed="false">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9h4l5-4v14l-5-4H4z"/><path class="on" d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12"/><path class="off" d="M16 9l6 6M22 9l-6 6"/></svg>
-        </button>
-        </div>
+      <div class="stores">
+        ${stores}
       </div>
     </div>
   </header>
 
-  <section class="features-band">
-    <div class="wrap">
-      <h2 data-t="featuresTitle">${esc(t.featuresTitle)}</h2>
-      <div class="tour" id="shots">
-        ${figures}
+  <main>
+    <section class="tour wrap" id="tour" aria-label="${esc(t.shots)}">
+      <div class="stage">
+        <div class="slides" id="slides" tabindex="0">
+          ${slides}
+          <video id="demo" muted loop playsinline controls preload="none" poster="${t.images}demo-poster.jpg" aria-label="${esc(t.tour[5].title)}">
+            <source src="${t.images}demo.webm" type="video/webm">
+            <source src="${t.images}demo.mp4" type="video/mp4">
+          </video>
+        </div>
+        <div class="side">
+          <div class="tabs" id="tabs">
+            ${tabs}
+          </div>
+          <div class="arrows">
+            <button type="button" class="round flip" id="prev" aria-label="Previous" disabled><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M10.5 2.5L5 8l5.5 5.5"/></svg></button>
+            <button type="button" class="round flip" id="next" aria-label="Next"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5.5 2.5L11 8l-5.5 5.5"/></svg></button>
+          </div>
+        </div>
       </div>
-      <div class="features" id="features">
+    </section>
+
+    <section class="more wrap">
+      <h2 data-t="featuresTitle">${esc(t.featuresTitle)}</h2>
+      <p class="about" data-t="about">${esc(t.about)}</p>
+      <div class="cards" id="features">
         ${cards}
       </div>
-    </div>
-  </section>
+    </section>
 
-  <section class="privacy-band">
-    <div class="wrap"><div class="privacy">
-      <svg class="shield" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l8 3v6c0 5-3.4 9.4-8 11-4.6-1.6-8-6-8-11V5z"/><path class="tick" d="M8.5 12l2.5 2.5 4.5-5"/></svg>
-      <div>
-        <h2 data-t="privacyTitle">${esc(t.privacyTitle)}</h2>
-        <p data-t="privacy">${esc(t.privacy)}</p>
+    <section class="privacy">
+      <div class="wrap">
+        <div class="say">
+          <h2 data-t="privacyTitle">${esc(t.privacyTitle)}</h2>
+          <p data-t="privacy">${esc(t.privacy)}</p>
+          <a href="privacy.html" data-t="privacyLink">${esc(t.privacyLink)}</a>
+        </div>
+        <ul data-list="promises">${t.promises.map((x) => `<li>${esc(x)}</li>`).join("")}</ul>
       </div>
-      <a class="more" href="privacy.html" data-t="privacyLink">${esc(t.privacyLink)}</a>
-    </div></div>
-  </section>
+    </section>
+  </main>
 
   <footer>
     <div class="wrap">
@@ -173,127 +222,13 @@ ${STYLE}
     </div>
   </footer>
 
-  <dialog id="viewer">
-    <button type="button" class="round close" id="viewerClose" aria-label="Close">✕</button>
-    <button type="button" class="round side" id="viewerPrev" aria-label="Previous">‹</button>
-    <figure><img id="viewerImg" alt=""><figcaption id="viewerCaption"></figcaption></figure>
-    <button type="button" class="round side" id="viewerNext" aria-label="Next">›</button>
-  </dialog>
+  <dialog id="viewer"><button type="button" class="round" aria-label="Close">✕</button><img alt=""></dialog>
   <script src="i18n.js"></script>
-  <script src="page.js"></script>
+  <script src="../extension.js"></script>
 </body>
 </html>
 `;
 }
-
-const STYLE = `  <style>
-    :root{
-      color-scheme:light dark;
-      --bg:#f6f8f7; --surface:#fff; --border:#e1e7e4; --ink:#17221e; --muted:#56645e;
-      --accent:#087f5b; --accent-ink:#fff; --tint:#e6f6ef;
-      --shadow:0 10px 30px rgba(10,50,35,.10);
-      font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans",sans-serif;
-    }
-    @media(prefers-color-scheme:dark){
-      :root{--bg:#141917; --surface:#1d2421; --border:#2f3a35; --ink:#e7eeea; --muted:#a7b5ae;
-        --accent:#38d9a9; --accent-ink:#06241a; --tint:#18302a; --shadow:0 10px 30px rgba(0,0,0,.4)}
-    }
-    *{box-sizing:border-box}
-    [hidden]{display:none!important}
-    .i18n-wait body{visibility:hidden}
-    body{margin:0;background:var(--bg);color:var(--ink)}
-    a{color:var(--accent);text-decoration:none}
-    a:hover{text-decoration:underline}
-    .wrap{max-width:1160px;margin:0 auto;padding:0 24px}
-    img,video{max-width:100%;display:block}
-    h2{font-size:1.35rem;letter-spacing:-.02em;margin:0}
-    .round{width:40px;height:40px;border-radius:50%;border:1px solid var(--border);background:var(--surface);color:var(--ink);
-      font-size:22px;line-height:1;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;box-shadow:var(--shadow)}
-    .round:hover:not(:disabled){border-color:var(--accent);color:var(--accent)}
-    .round:disabled{opacity:.35;cursor:default}
-
-    .top{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--bg) 86%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--border)}
-    .top .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;height:56px}
-    .brand{display:flex;align-items:center;gap:10px;color:var(--ink);font-weight:650;min-width:0}
-    .brand span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-    .brand:hover{text-decoration:none}
-    .brand img{width:28px;height:28px;border-radius:7px}
-    #lang{font:inherit;font-size:.9rem;padding:6px 10px;border-radius:8px;border:1px solid var(--border);background:var(--surface);color:var(--ink);max-width:45vw}
-
-    .hero{background:radial-gradient(circle at 85% 0%,var(--tint),transparent 60%)}
-    .hero .wrap{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:48px;align-items:center;padding-top:48px;padding-bottom:48px}
-    .icon{width:72px;height:72px;border-radius:18px;margin-bottom:20px;box-shadow:var(--shadow)}
-    h1{font-size:clamp(1.9rem,3.6vw,2.8rem);line-height:1.08;letter-spacing:-.03em;margin:0 0 14px}
-    .lead{color:var(--muted);font-size:1.08rem;margin:0}
-    .btn{display:inline-flex;align-items:center;margin-top:26px;padding:14px 30px;border-radius:999px;font-weight:700;font-size:1.05rem;
-      background:var(--accent);color:var(--accent-ink);box-shadow:0 8px 24px rgba(8,127,91,.3);transition:transform .15s}
-    .btn:hover{text-decoration:none;transform:translateY(-1px)}
-    .media{position:relative;border-radius:18px;overflow:hidden;box-shadow:0 24px 60px rgba(10,50,35,.22);border:1px solid var(--border);background:#0b2a20}
-    .media video{width:100%;height:auto}
-    .controls{position:absolute;right:14px;bottom:14px;display:flex;gap:8px}
-    .controls .round{width:40px;height:40px;background:rgba(0,0,0,.55);color:#fff;border-color:rgba(255,255,255,.3)}
-    .controls svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
-    #sound svg path:first-child,#pause .on{fill:currentColor}
-    .controls .on{display:none} .controls [aria-pressed="true"] .on{display:inline} .controls [aria-pressed="true"] .off{display:none}
-
-    .features-band{padding:32px 0 40px}
-    .features-band h2{margin-bottom:16px}
-    .tour{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:16px;margin-bottom:16px}
-    .tour figure{grid-column:span 2;margin:0;background:var(--surface);border:1px solid var(--border);border-radius:14px;overflow:hidden;box-shadow:var(--shadow)}
-    .tour figure:nth-child(-n+2){grid-column:span 3}
-    .shot{display:block;width:100%;padding:0;border:0;border-bottom:1px solid var(--border);background:var(--surface);cursor:zoom-in;overflow:hidden}
-    .shot img{width:100%;height:auto;aspect-ratio:16/10;object-fit:cover;transition:transform .25s}
-    .shot:hover img{transform:scale(1.03)}
-    .shot:focus-visible{outline:3px solid var(--accent);outline-offset:-3px}
-    .tour figcaption{padding:12px 16px 14px}
-    .tour h3{margin:0 0 2px;font-size:1rem;line-height:1.3}
-    .tour p{margin:0;color:var(--muted);font-size:.88rem;line-height:1.45}
-    .features{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
-    .card{background:var(--surface);border:1px solid var(--border);border-radius:14px;padding:14px 16px}
-    .card h3{margin:0 0 4px;font-size:.95rem;line-height:1.3}
-    .card p{margin:0;color:var(--muted);font-size:.86rem;line-height:1.45}
-
-    .privacy-band{padding:0 0 40px}
-    .privacy{display:flex;align-items:center;gap:20px;background:var(--tint);border-radius:18px;padding:22px 26px}
-    .privacy h2{font-size:1.05rem;margin-bottom:2px}
-    .privacy p{margin:0;color:var(--muted);font-size:.93rem}
-    .privacy .more{flex:0 0 auto;font-weight:600}
-    .shield{flex:0 0 auto;width:44px;height:44px;fill:var(--accent);stroke:none}
-    .shield .tick{fill:none;stroke:var(--accent-ink);stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
-
-    footer{border-top:1px solid var(--border);padding:20px 0 28px;text-align:center;color:var(--muted);font-size:.9rem}
-    footer a{margin:0 10px}
-
-    #viewer{border:0;padding:0;background:transparent;max-width:none;max-height:none;width:100vw;height:100vh;color:#fff}
-    #viewer::backdrop{background:rgba(5,15,11,.88)}
-    #viewer[open]{display:flex;align-items:center;justify-content:center;gap:16px}
-    #viewer figure{margin:0;max-width:min(1280px,86vw)}
-    #viewer img{max-height:80vh;width:auto;margin:0 auto;border-radius:12px}
-    #viewer figcaption{margin-top:12px;text-align:center;color:#d8e4de}
-    #viewer .close{position:absolute;top:18px;right:18px}
-    @media(max-width:900px){
-      .hero .wrap{grid-template-columns:1fr;gap:28px;padding-top:28px;padding-bottom:28px}
-      .copy{text-align:center}
-      .icon{margin:0 auto 16px}
-      .features{grid-template-columns:repeat(2,minmax(0,1fr))}
-      .tour{grid-template-columns:repeat(2,minmax(0,1fr))}
-      .tour figure,.tour figure:nth-child(-n+2){grid-column:auto}
-      .tour figure:first-child{grid-column:1/-1}
-      .privacy{flex-wrap:wrap}
-    }
-    @media(max-width:560px){
-      .tour{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;margin:0 -24px 16px;padding:4px 24px 12px;scroll-padding:0 24px}
-      .tour::-webkit-scrollbar{display:none}
-      .tour figure{flex:0 0 78vw;scroll-snap-align:start}
-      .features{gap:8px}
-      .card{padding:10px 12px}
-      .card h3{font-size:.86rem}
-      .card p{font-size:.78rem}
-      .brand span{display:none}
-      #viewer .side{display:none}
-    }
-    @media(prefers-reduced-motion:reduce){.shot img,.btn{transition:none}}
-  </style>`;
 
 const check = process.argv.includes("--check");
 const outputs = new Map();

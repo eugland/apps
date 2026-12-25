@@ -1,0 +1,461 @@
+{
+  "am": {
+    "h1": "*በብዛት የሚጎበኟቸው* ጣቢያዎች፣ ትር በከፈቱ ቁጥር",
+    "p1": "ምን ያህል ጊዜ እና ምን ያህል በቅርቡ እንደጎበኟቸው ይደረደራሉ።",
+    "c1": [
+      "በመሣሪያዎ ላይ ይሰላል",
+      "መለያ አያስፈልግም",
+      "ማዋቀር አያስፈልግም"
+    ]
+  },
+  "ar": {
+    "h1": "مواقعك *الأكثر زيارة* كلما فتحت علامة تبويب",
+    "p1": "مرتبة حسب عدد مرات زيارتك لها ومدى حداثة الزيارة.",
+    "c1": [
+      "يُحسب على جهازك",
+      "بلا حساب",
+      "بلا إعداد"
+    ]
+  },
+  "bg": {
+    "h1": "*Най-посещаваните* ви сайтове във всеки нов раздел",
+    "p1": "Подредени по това колко често и колко наскоро ги посещавате.",
+    "c1": [
+      "Изчислява се на устройството ви",
+      "Без акаунт",
+      "Без настройка"
+    ]
+  },
+  "bn": {
+    "h1": "আপনার *সবচেয়ে বেশি দেখা* সাইট, প্রতিটি নতুন ট্যাবে",
+    "p1": "আপনি কত ঘন ঘন এবং কত সম্প্রতি সেগুলোতে যান, সেই অনুযায়ী সাজানো।",
+    "c1": [
+      "আপনার ডিভাইসেই হিসাব হয়",
+      "অ্যাকাউন্ট লাগে না",
+      "সেটআপ লাগে না"
+    ]
+  },
+  "ca": {
+    "h1": "Els teus llocs *més visitats* a cada pestanya nova",
+    "p1": "Ordenats segons com de sovint i com de recentment els visites.",
+    "c1": [
+      "Calculat al teu dispositiu",
+      "Sense compte",
+      "Sense configuració"
+    ]
+  },
+  "cs": {
+    "h1": "Vaše *nejnavštěvovanější* weby na každé nové kartě",
+    "p1": "Seřazené podle toho, jak často a jak nedávno je navštěvujete.",
+    "c1": [
+      "Počítá se ve vašem zařízení",
+      "Bez účtu",
+      "Bez nastavování"
+    ]
+  },
+  "da": {
+    "h1": "Dine *mest besøgte* websteder i hver ny fane",
+    "p1": "Sorteret efter, hvor ofte og hvor nylig du besøger dem.",
+    "c1": [
+      "Beregnes på din enhed",
+      "Ingen konto",
+      "Ingen opsætning"
+    ]
+  },
+  "de": {
+    "h1": "Ihre *meistbesuchten* Websites in jedem neuen Tab",
+    "p1": "Sortiert nach Häufigkeit und Aktualität Ihrer Besuche.",
+    "c1": [
+      "Auf Ihrem Gerät berechnet",
+      "Kein Konto",
+      "Keine Einrichtung"
+    ]
+  },
+  "el": {
+    "h1": "Οι *πιο επισκεπτόμενοι* ιστότοποι σε κάθε νέα καρτέλα",
+    "p1": "Ταξινομημένοι με βάση το πόσο συχνά και πόσο πρόσφατα τους επισκέπτεστε.",
+    "c1": [
+      "Υπολογίζεται στη συσκευή σας",
+      "Χωρίς λογαριασμό",
+      "Χωρίς ρύθμιση"
+    ]
+  },
+  "en": {
+    "h1": "Your *most visited* sites, every time you open a tab",
+    "p1": "Ranked by how often and how recently you visit them.",
+    "c1": [
+      "Worked out on your device",
+      "No account",
+      "No setup"
+    ]
+  },
+  "es": {
+    "h1": "Tus sitios *más visitados* en cada pestaña nueva",
+    "p1": "Ordenados según la frecuencia y lo reciente de tus visitas.",
+    "c1": [
+      "Se calcula en tu dispositivo",
+      "Sin cuenta",
+      "Sin configuración"
+    ]
+  },
+  "et": {
+    "h1": "Teie *enimkülastatud* saidid igal uuel kaardil",
+    "p1": "Järjestatud selle järgi, kui sageli ja hiljuti te neid külastate.",
+    "c1": [
+      "Arvutatakse teie seadmes",
+      "Kontot pole vaja",
+      "Seadistamist pole vaja"
+    ]
+  },
+  "fa": {
+    "h1": "*پربازدیدترین* سایت‌های شما، در هر تب جدید",
+    "p1": "بر اساس دفعات و تازگی بازدیدهایتان مرتب می‌شوند.",
+    "c1": [
+      "محاسبه روی دستگاه شما",
+      "بدون حساب",
+      "بدون راه‌اندازی"
+    ]
+  },
+  "fi": {
+    "h1": "*Eniten käymäsi* sivustot joka uudella välilehdellä",
+    "p1": "Järjestetty sen mukaan, kuinka usein ja kuinka äskettäin käyt niillä.",
+    "c1": [
+      "Lasketaan laitteellasi",
+      "Ei tiliä",
+      "Ei määrityksiä"
+    ]
+  },
+  "fil": {
+    "h1": "Mga site na *pinakabinibisita* mo, sa bawat bagong tab",
+    "p1": "Nakaayos ayon sa kung gaano kadalas at kamakailan mo binibisita ang mga ito.",
+    "c1": [
+      "Kinakalkula sa device mo",
+      "Walang account",
+      "Walang setup"
+    ]
+  },
+  "fr": {
+    "h1": "Vos sites *les plus visités* à chaque nouvel onglet",
+    "p1": "Classés selon la fréquence et la date de vos dernières visites.",
+    "c1": [
+      "Calculé sur votre appareil",
+      "Sans compte",
+      "Sans configuration"
+    ]
+  },
+  "gu": {
+    "h1": "તમારી *સૌથી વધુ મુલાકાત લીધેલી* સાઇટ્સ, દરેક નવી ટૅબમાં",
+    "p1": "તમે કેટલી વાર અને કેટલા સમય પહેલાં મુલાકાત લીધી તે મુજબ ગોઠવેલી.",
+    "c1": [
+      "તમારા ઉપકરણ પર જ ગણતરી",
+      "એકાઉન્ટની જરૂર નથી",
+      "સેટઅપની જરૂર નથી"
+    ]
+  },
+  "he": {
+    "h1": "האתרים *הנצפים ביותר* שלכם, בכל לשונית חדשה",
+    "p1": "מסודרים לפי כמה פעמים ומתי לאחרונה ביקרתם בהם.",
+    "c1": [
+      "מחושב במכשיר שלכם",
+      "ללא חשבון",
+      "ללא צורך בהגדרה"
+    ]
+  },
+  "hi": {
+    "h1": "हर नए टैब में आपकी *सबसे ज़्यादा देखी गई* साइटें",
+    "p1": "आप इन्हें कितनी बार और कितने हाल में देखते हैं, उसी के आधार पर क्रम।",
+    "c1": [
+      "आपके डिवाइस पर ही गणना",
+      "कोई खाता नहीं",
+      "कोई सेटअप नहीं"
+    ]
+  },
+  "hr": {
+    "h1": "Vaše *najposjećenije* stranice u svakoj novoj kartici",
+    "p1": "Poredane prema tome koliko ih često i koliko nedavno posjećujete.",
+    "c1": [
+      "Izračunato na vašem uređaju",
+      "Bez računa",
+      "Bez postavljanja"
+    ]
+  },
+  "hu": {
+    "h1": "A *leglátogatottabb* oldalaid minden új lapon",
+    "p1": "Aszerint rendezve, milyen gyakran és mikor jártál rajtuk utoljára.",
+    "c1": [
+      "Az eszközödön számolva",
+      "Fiók nélkül",
+      "Beállítás nélkül"
+    ]
+  },
+  "id": {
+    "h1": "Situs yang *paling sering Anda kunjungi* di setiap tab baru",
+    "p1": "Diurutkan menurut seberapa sering dan seberapa baru Anda mengunjunginya.",
+    "c1": [
+      "Dihitung di perangkat Anda",
+      "Tanpa akun",
+      "Tanpa penyiapan"
+    ]
+  },
+  "it": {
+    "h1": "I tuoi siti *più visitati*, a ogni nuova scheda",
+    "p1": "Ordinati in base a quanto spesso e quanto di recente li visiti.",
+    "c1": [
+      "Calcolato sul tuo dispositivo",
+      "Nessun account",
+      "Nessuna configurazione"
+    ]
+  },
+  "ja": {
+    "h1": "タブを開くたびに、*よく訪れるサイト*が並ぶ",
+    "p1": "アクセスの頻度と新しさで順位付けします。",
+    "c1": [
+      "端末内で計算",
+      "アカウント不要",
+      "設定不要"
+    ]
+  },
+  "kn": {
+    "h1": "ಪ್ರತಿ ಹೊಸ ಟ್ಯಾಬ್‌ನಲ್ಲಿ ನೀವು *ಹೆಚ್ಚು ಭೇಟಿ ನೀಡುವ* ಸೈಟ್‌ಗಳು",
+    "p1": "ನೀವು ಎಷ್ಟು ಬಾರಿ ಮತ್ತು ಎಷ್ಟು ಇತ್ತೀಚೆಗೆ ಭೇಟಿ ನೀಡುತ್ತೀರಿ ಎಂಬುದರ ಆಧಾರದ ಮೇಲೆ ಕ್ರಮಗೊಳಿಸಲಾಗಿದೆ.",
+    "c1": [
+      "ನಿಮ್ಮ ಸಾಧನದಲ್ಲೇ ಲೆಕ್ಕಾಚಾರ",
+      "ಖಾತೆ ಬೇಕಿಲ್ಲ",
+      "ಸೆಟಪ್ ಬೇಕಿಲ್ಲ"
+    ]
+  },
+  "ko": {
+    "h1": "새 탭을 열 때마다 *자주 방문하는* 사이트",
+    "p1": "얼마나 자주, 얼마나 최근에 방문했는지에 따라 순위를 매깁니다.",
+    "c1": [
+      "기기 안에서 계산",
+      "계정 필요 없음",
+      "설정 필요 없음"
+    ]
+  },
+  "lt": {
+    "h1": "Jūsų *dažniausiai lankomos* svetainės kiekviename skirtuke",
+    "p1": "Surikiuotos pagal tai, kaip dažnai ir kaip neseniai jose lankotės.",
+    "c1": [
+      "Apskaičiuojama jūsų įrenginyje",
+      "Be paskyros",
+      "Be sąrankos"
+    ]
+  },
+  "lv": {
+    "h1": "Jūsu *visbiežāk apmeklētās* vietnes katrā jaunā cilnē",
+    "p1": "Sakārtotas pēc tā, cik bieži un cik nesen tās apmeklējat.",
+    "c1": [
+      "Aprēķināts jūsu ierīcē",
+      "Bez konta",
+      "Bez iestatīšanas"
+    ]
+  },
+  "ml": {
+    "h1": "ഓരോ പുതിയ ടാബിലും *കൂടുതൽ സന്ദർശിക്കുന്ന* സൈറ്റുകൾ",
+    "p1": "എത്ര തവണ, എത്ര അടുത്തിടെ സന്ദർശിച്ചു എന്നതനുസരിച്ച് ക്രമീകരിച്ചത്.",
+    "c1": [
+      "ഉപകരണത്തിൽത്തന്നെ കണക്കാക്കുന്നു",
+      "അക്കൗണ്ട് വേണ്ട",
+      "സജ്ജീകരണം വേണ്ട"
+    ]
+  },
+  "mr": {
+    "h1": "प्रत्येक नव्या टॅबमध्ये तुमच्या *सर्वाधिक भेट दिलेल्या* साइट्स",
+    "p1": "तुम्ही किती वेळा आणि किती अलीकडे भेट देता त्यानुसार क्रम.",
+    "c1": [
+      "तुमच्या डिव्हाइसवरच गणना",
+      "खाते लागत नाही",
+      "सेटअप लागत नाही"
+    ]
+  },
+  "ms": {
+    "h1": "Laman *paling kerap dilawati* anda di setiap tab baharu",
+    "p1": "Disusun mengikut berapa kerap dan bila kali terakhir anda melawatinya.",
+    "c1": [
+      "Dikira pada peranti anda",
+      "Tanpa akaun",
+      "Tanpa persediaan"
+    ]
+  },
+  "nl": {
+    "h1": "Je *meest bezochte* sites in elk nieuw tabblad",
+    "p1": "Gerangschikt op hoe vaak en hoe recent je ze bezoekt.",
+    "c1": [
+      "Berekend op je apparaat",
+      "Geen account",
+      "Niets in te stellen"
+    ]
+  },
+  "no": {
+    "h1": "Dine *mest besøkte* nettsteder i hver nye fane",
+    "p1": "Rangert etter hvor ofte og hvor nylig du besøker dem.",
+    "c1": [
+      "Beregnet på enheten din",
+      "Ingen konto",
+      "Ingen oppsett"
+    ]
+  },
+  "pl": {
+    "h1": "Twoje *najczęściej odwiedzane* strony w każdej nowej karcie",
+    "p1": "Uporządkowane według tego, jak często i jak niedawno je odwiedzasz.",
+    "c1": [
+      "Liczone na Twoim urządzeniu",
+      "Bez konta",
+      "Bez konfiguracji"
+    ]
+  },
+  "pt_BR": {
+    "h1": "Seus sites *mais visitados* em cada nova guia",
+    "p1": "Ordenados por quantas vezes e quão recentemente você os visita.",
+    "c1": [
+      "Calculado no seu dispositivo",
+      "Sem conta",
+      "Sem configuração"
+    ]
+  },
+  "pt_PT": {
+    "h1": "Os seus sites *mais visitados* em cada novo separador",
+    "p1": "Ordenados por quantas vezes e há quanto tempo os visita.",
+    "c1": [
+      "Calculado no seu dispositivo",
+      "Sem conta",
+      "Sem configuração"
+    ]
+  },
+  "ro": {
+    "h1": "Site-urile tale *cele mai vizitate*, la fiecare filă nouă",
+    "p1": "Ordonate după cât de des și cât de recent le vizitezi.",
+    "c1": [
+      "Calculat pe dispozitivul tău",
+      "Fără cont",
+      "Fără configurare"
+    ]
+  },
+  "ru": {
+    "h1": "Ваши *самые посещаемые* сайты в каждой новой вкладке",
+    "p1": "Упорядочены по частоте и давности посещений.",
+    "c1": [
+      "Расчёт на вашем устройстве",
+      "Без аккаунта",
+      "Без настройки"
+    ]
+  },
+  "sk": {
+    "h1": "Vaše *najnavštevovanejšie* weby v každej novej karte",
+    "p1": "Zoradené podľa toho, ako často a ako nedávno ich navštevujete.",
+    "c1": [
+      "Vypočítané vo vašom zariadení",
+      "Bez účtu",
+      "Bez nastavovania"
+    ]
+  },
+  "sl": {
+    "h1": "Vaše *najpogosteje obiskane* strani v vsakem novem zavihku",
+    "p1": "Razvrščene po tem, kako pogosto in kako nedavno jih obiščete.",
+    "c1": [
+      "Izračunano v vaši napravi",
+      "Brez računa",
+      "Brez nastavljanja"
+    ]
+  },
+  "sr": {
+    "h1": "Ваши *најпосећенији* сајтови у свакој новој картици",
+    "p1": "Поређани према томе колико често и колико недавно их посећујете.",
+    "c1": [
+      "Израчунато на вашем уређају",
+      "Без налога",
+      "Без подешавања"
+    ]
+  },
+  "sv": {
+    "h1": "Dina *mest besökta* webbplatser i varje ny flik",
+    "p1": "Rangordnade efter hur ofta och hur nyligen du besöker dem.",
+    "c1": [
+      "Beräknas på din enhet",
+      "Inget konto",
+      "Ingen konfiguration"
+    ]
+  },
+  "sw": {
+    "h1": "Tovuti *unazotembelea zaidi*, kila unapofungua kichupo",
+    "p1": "Zimepangwa kwa jinsi unavyozitembelea mara kwa mara na hivi karibuni.",
+    "c1": [
+      "Hukokotolewa kwenye kifaa chako",
+      "Bila akaunti",
+      "Bila kusanidi"
+    ]
+  },
+  "ta": {
+    "h1": "ஒவ்வொரு புதிய தாவலிலும் நீங்கள் *அதிகம் பார்வையிடும்* தளங்கள்",
+    "p1": "நீங்கள் எவ்வளவு அடிக்கடி, எவ்வளவு சமீபத்தில் பார்வையிடுகிறீர்கள் என்பதைப் பொறுத்து வரிசைப்படுத்தப்படும்.",
+    "c1": [
+      "உங்கள் சாதனத்திலேயே கணக்கிடப்படுகிறது",
+      "கணக்கு தேவையில்லை",
+      "அமைவு தேவையில்லை"
+    ]
+  },
+  "te": {
+    "h1": "ప్రతి కొత్త ట్యాబ్‌లో మీరు *ఎక్కువగా సందర్శించే* సైట్‌లు",
+    "p1": "మీరు ఎంత తరచుగా, ఎంత ఇటీవల సందర్శిస్తారో దాని ఆధారంగా క్రమంలో ఉంటాయి.",
+    "c1": [
+      "మీ పరికరంలోనే లెక్కించబడుతుంది",
+      "ఖాతా అవసరం లేదు",
+      "సెటప్ అవసరం లేదు"
+    ]
+  },
+  "th": {
+    "h1": "เว็บไซต์ที่คุณ*เข้าชมบ่อยที่สุด* ทุกครั้งที่เปิดแท็บ",
+    "p1": "จัดลำดับตามความถี่และความใหม่ของการเข้าชม",
+    "c1": [
+      "คำนวณบนอุปกรณ์ของคุณ",
+      "ไม่ต้องมีบัญชี",
+      "ไม่ต้องตั้งค่า"
+    ]
+  },
+  "tr": {
+    "h1": "*En çok ziyaret ettiğiniz* siteler, her yeni sekmede",
+    "p1": "Ne sıklıkla ve ne kadar yakın zamanda ziyaret ettiğinize göre sıralanır.",
+    "c1": [
+      "Cihazınızda hesaplanır",
+      "Hesap gerekmez",
+      "Ayar gerekmez"
+    ]
+  },
+  "uk": {
+    "h1": "Ваші *найвідвідуваніші* сайти в кожній новій вкладці",
+    "p1": "Упорядковані за частотою та давністю відвідувань.",
+    "c1": [
+      "Обчислюється на вашому пристрої",
+      "Без облікового запису",
+      "Без налаштування"
+    ]
+  },
+  "vi": {
+    "h1": "Các trang bạn *truy cập nhiều nhất* trên mỗi tab mới",
+    "p1": "Xếp hạng theo mức độ thường xuyên và gần đây bạn truy cập.",
+    "c1": [
+      "Tính trên thiết bị của bạn",
+      "Không cần tài khoản",
+      "Không cần thiết lập"
+    ]
+  },
+  "zh_CN": {
+    "h1": "每次打开标签页，都是你*最常访问*的网站",
+    "p1": "按访问频率和最近访问时间排序。",
+    "c1": [
+      "在你的设备上计算",
+      "无需账号",
+      "无需设置"
+    ]
+  },
+  "zh_TW": {
+    "h1": "每次開啟分頁，都是你*最常造訪*的網站",
+    "p1": "依造訪頻率和最近造訪時間排序。",
+    "c1": [
+      "在你的裝置上計算",
+      "不需帳戶",
+      "不需設定"
+    ]
+  }
+}

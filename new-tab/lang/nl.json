@@ -4,71 +4,84 @@
   "images": "images/i18n/nl/",
   "title": "Meest bezocht & Recent: Nieuw tabblad",
   "description": "Nieuw tabblad dat uw top-N meest gebruikte sites toont, lokaal gerangschikt op frecency. Niets verlaat uw apparaat.",
-  "lead": "Meest bezocht & Recent: Nieuw tabblad vervangt je nieuwe-tabbladpagina door een overzichtelijk raster van de sites die je echt gebruikt — automatisch gerangschikt op hoe vaak EN hoe recent je ze bezoekt (frecency). Geen handmatige instellingen, geen feeds, geen rommel. Alles wordt lokaal op je apparaat berekend; je geschiedenis verlaat de browser nooit.",
-  "cta": "Toevoegen aan Chrome",
-  "demo": "Bekijk het in actie",
-  "featuresTitle": "FUNCTIES",
+  "headline": "Je meest bezochte sites in elk nieuw tabblad",
+  "lead": "Gerangschikt op hoe vaak en hoe recent je ze bezoekt.",
+  "points": [
+    "Berekend op je apparaat",
+    "Geen account",
+    "Niets in te stellen"
+  ],
+  "addChrome": "Toevoegen aan Chrome",
+  "addEdge": "Toevoegen aan Edge",
+  "addFirefox": "Toevoegen aan Firefox",
+  "soon": "Binnenkort",
+  "shots": "Screenshots",
   "tour": [
     {
       "title": "Automatische rangschikking",
-      "body": "je meest gebruikte en meest recente sites komen bovenaan."
+      "body": "Je meest gebruikte en meest recente sites komen bovenaan."
     },
     {
       "title": "Rangschikmodi",
-      "body": "wissel tussen Meest gebruikt, Meest bezocht en Recent."
+      "body": "Wissel tussen Meest gebruikt, Meest bezocht en Recent."
     },
     {
       "title": "Toetsenbord eerst",
-      "body": "pijltjestoetsen om te bewegen, Enter om te openen, Alt+1–9 voor de eerste negen. Houd Alt ingedrukt om de nummers te zien."
+      "body": "Pijltjestoetsen om te bewegen, Enter om te openen, Alt+1–9 voor de eerste negen. Houd Alt ingedrukt om de nummers te zien."
     },
     {
       "title": "Vastzetten en verbergen",
-      "body": "zet belangrijke sites vast, verberg wat je niet wilt zien (met ongedaan maken)."
+      "body": "Zet belangrijke sites vast, verberg wat je niet wilt zien (met ongedaan maken)."
     },
     {
       "title": "Licht en donker thema",
-      "body": "automatisch, of kies licht/donker."
+      "body": "Automatisch, of kies licht/donker."
+    },
+    {
+      "title": "Bekijk het in actie",
+      "body": ""
     }
   ],
+  "featuresTitle": "Functies",
+  "about": "Meest bezocht & Recent: Nieuw tabblad vervangt je nieuwe-tabbladpagina door een overzichtelijk raster van de sites die je echt gebruikt — automatisch gerangschikt op hoe vaak EN hoe recent je ze bezoekt (frecency). Geen handmatige instellingen, geen feeds, geen rommel. Alles wordt lokaal op je apparaat berekend; je geschiedenis verlaat de browser nooit.",
   "features": [
     {
       "title": "Filteren tijdens typen",
-      "body": "begin te typen en het raster wordt meteen kleiner; als niets overeenkomt, wordt je hele geschiedenis doorzocht."
+      "body": "Begin te typen en het raster wordt meteen kleiner; als niets overeenkomt, wordt je hele geschiedenis doorzocht."
     },
     {
       "title": "Zoeken vanaf het nieuwe tabblad",
-      "body": "zoekopdrachten gaan naar de standaardzoekmachine van je browser."
+      "body": "Zoekopdrachten gaan naar de standaardzoekmachine van je browser."
     },
     {
       "title": "Blokkeerlijst",
-      "body": "blokkeer losse domeinen of patronen met jokertekens."
+      "body": "Blokkeer losse domeinen of patronen met jokertekens."
     },
     {
       "title": "Flexibele instellingen",
-      "body": "toon 12–100 tegels; rangschik op de afgelopen maand, het afgelopen jaar of alle tijd."
+      "body": "Toon 12–100 tegels; rangschik op de afgelopen maand, het afgelopen jaar of alle tijd."
     },
     {
-      "title": "Klok en begroeting, optioneel en uit te zetten.",
+      "title": "Klok en begroeting, optioneel en uit te zetten",
       "body": ""
     },
     {
-      "title": "51 talen, volledig vertaald.",
+      "title": "51 talen, volledig vertaald",
       "body": ""
     },
     {
       "title": "Direct",
-      "body": "de rangschikking wordt op de achtergrond ververst, dus elk nieuw tabblad opent meteen."
+      "body": "De rangschikking wordt op de achtergrond ververst, dus elk nieuw tabblad opent meteen."
     }
   ],
-  "captions": [
-    "Automatische rangschikking — je meest gebruikte en meest recente sites komen bovenaan.",
-    "Rangschikmodi — wissel tussen Meest gebruikt, Meest bezocht en Recent.",
-    "Toetsenbord eerst — pijltjestoetsen om te bewegen, Enter om te openen, Alt+1–9 voor de eerste negen. Houd Alt ingedrukt om de nummers te zien.",
-    "Vastzetten en verbergen — zet belangrijke sites vast, verberg wat je niet wilt zien (met ongedaan maken).",
-    "Licht en donker thema — automatisch, of kies licht/donker."
+  "privacyTitle": "Privé vanaf het ontwerp",
+  "privacy": "Je browsegeschiedenis wordt alleen lokaal gelezen om sites te rangschikken en wordt nooit geüpload, verkocht of gedeeld.",
+  "promises": [
+    "Geen accounts",
+    "Geen advertenties",
+    "Geen analyses",
+    "Geen tracking"
   ],
-  "privacyTitle": "PRIVÉ VANAF HET ONTWERP",
-  "privacy": "Je browsegeschiedenis wordt alleen lokaal gelezen om sites te rangschikken en wordt nooit geüpload, verkocht of gedeeld. Geen accounts. Geen advertenties. Geen analyses. Geen tracking.",
   "privacyLink": "Privacybeleid",
   "support": "Ondersteuning"
 }

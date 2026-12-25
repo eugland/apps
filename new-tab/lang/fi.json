@@ -4,71 +4,84 @@
   "images": "images/i18n/fi/",
   "title": "Eniten vieraillut: Uusi välilehti",
   "description": "Uusi välilehti näyttää eniten käyttämäsi sivustot, järjestettynä paikallisesti frecencyn mukaan. Mikään ei lähde laitteeltasi.",
-  "lead": "Eniten vieraillut: Uusi välilehti korvaa uuden välilehden selkeällä ruudukolla sivustoista, joita oikeasti käytät — automaattisesti järjestettynä sen mukaan, kuinka usein JA kuinka äskettäin käyt niillä (frecency). Ei manuaalista asetusta, ei syötteitä, ei sotkua. Kaikki lasketaan paikallisesti laitteellasi; historiasi ei koskaan poistu selaimesta.",
-  "cta": "Lisää Chromeen",
-  "demo": "Katso, miten se toimii",
-  "featuresTitle": "OMINAISUUDET",
+  "headline": "Eniten käymäsi sivustot joka uudella välilehdellä",
+  "lead": "Järjestetty sen mukaan, kuinka usein ja kuinka äskettäin käyt niillä.",
+  "points": [
+    "Lasketaan laitteellasi",
+    "Ei tiliä",
+    "Ei määrityksiä"
+  ],
+  "addChrome": "Lisää Chromeen",
+  "addEdge": "Lisää Edgeen",
+  "addFirefox": "Lisää Firefoxiin",
+  "soon": "Tulossa pian",
+  "shots": "Kuvakaappaukset",
   "tour": [
     {
       "title": "Automaattinen järjestys",
-      "body": "eniten käytetyt ja viimeksi käydyt sivustot nousevat ylös."
+      "body": "Eniten käytetyt ja viimeksi käydyt sivustot nousevat ylös."
     },
     {
       "title": "Järjestystilat",
-      "body": "vaihda tilojen Eniten käytetyt, Eniten käydyt ja Viimeisimmät välillä."
+      "body": "Vaihda tilojen Eniten käytetyt, Eniten käydyt ja Viimeisimmät välillä."
     },
     {
       "title": "Näppäimistö edellä",
-      "body": "nuolinäppäimillä liikutaan, Enter avaa, Alt+1–9 avaa ensimmäiset yhdeksän. Pidä Alt pohjassa nähdäksesi numerot."
+      "body": "Nuolinäppäimillä liikutaan, Enter avaa, Alt+1–9 avaa ensimmäiset yhdeksän. Pidä Alt pohjassa nähdäksesi numerot."
     },
     {
       "title": "Kiinnitä ja piilota",
-      "body": "kiinnitä tärkeät sivustot, piilota tarpeettomat (kumoamismahdollisuudella)."
+      "body": "Kiinnitä tärkeät sivustot, piilota tarpeettomat (kumoamismahdollisuudella)."
     },
     {
       "title": "Vaalea ja tumma teema",
-      "body": "automaattinen tai pakotettu vaalea/tumma."
+      "body": "Automaattinen tai pakotettu vaalea/tumma."
+    },
+    {
+      "title": "Katso, miten se toimii",
+      "body": ""
     }
   ],
+  "featuresTitle": "Ominaisuudet",
+  "about": "Eniten vieraillut: Uusi välilehti korvaa uuden välilehden selkeällä ruudukolla sivustoista, joita oikeasti käytät — automaattisesti järjestettynä sen mukaan, kuinka usein JA kuinka äskettäin käyt niillä (frecency). Ei manuaalista asetusta, ei syötteitä, ei sotkua. Kaikki lasketaan paikallisesti laitteellasi; historiasi ei koskaan poistu selaimesta.",
   "features": [
     {
       "title": "Suodatus kirjoittamalla",
-      "body": "aloita kirjoittaminen, niin ruudukko rajautuu heti; jos mikään ei täsmää, haetaan koko historiasta."
+      "body": "Aloita kirjoittaminen, niin ruudukko rajautuu heti; jos mikään ei täsmää, haetaan koko historiasta."
     },
     {
       "title": "Haku uudesta välilehdestä",
-      "body": "haut menevät selaimesi oletushakukoneeseen."
+      "body": "Haut menevät selaimesi oletushakukoneeseen."
     },
     {
       "title": "Estolista",
-      "body": "estä yksittäisiä verkkotunnuksia tai jokerimerkkikuvioita."
+      "body": "Estä yksittäisiä verkkotunnuksia tai jokerimerkkikuvioita."
     },
     {
       "title": "Joustavat asetukset",
-      "body": "näytä 12–100 ruutua; järjestä viime kuukauden, vuoden tai koko ajan mukaan."
+      "body": "Näytä 12–100 ruutua; järjestä viime kuukauden, vuoden tai koko ajan mukaan."
     },
     {
-      "title": "Kello ja tervehdys, valinnaisia ja poistettavissa.",
+      "title": "Kello ja tervehdys, valinnaisia ja poistettavissa",
       "body": ""
     },
     {
-      "title": "51 kieltä, täysin käännetty.",
+      "title": "51 kieltä, täysin käännetty",
       "body": ""
     },
     {
       "title": "Välitön",
-      "body": "järjestys päivittyy taustalla, joten jokainen uusi välilehti avautuu heti."
+      "body": "Järjestys päivittyy taustalla, joten jokainen uusi välilehti avautuu heti."
     }
   ],
-  "captions": [
-    "Automaattinen järjestys — eniten käytetyt ja viimeksi käydyt sivustot nousevat ylös.",
-    "Järjestystilat — vaihda tilojen Eniten käytetyt, Eniten käydyt ja Viimeisimmät välillä.",
-    "Näppäimistö edellä — nuolinäppäimillä liikutaan, Enter avaa, Alt+1–9 avaa ensimmäiset yhdeksän. Pidä Alt pohjassa nähdäksesi numerot.",
-    "Kiinnitä ja piilota — kiinnitä tärkeät sivustot, piilota tarpeettomat (kumoamismahdollisuudella).",
-    "Vaalea ja tumma teema — automaattinen tai pakotettu vaalea/tumma."
+  "privacyTitle": "Yksityinen lähtökohtaisesti",
+  "privacy": "Selaushistoriasi luetaan vain paikallisesti sivustojen järjestämiseen, eikä sitä koskaan ladata palvelimelle, myydä tai jaeta.",
+  "promises": [
+    "Ei tilejä",
+    "Ei mainoksia",
+    "Ei analytiikkaa",
+    "Ei seurantaa"
   ],
-  "privacyTitle": "YKSITYINEN LÄHTÖKOHTAISESTI",
-  "privacy": "Selaushistoriasi luetaan vain paikallisesti sivustojen järjestämiseen, eikä sitä koskaan ladata palvelimelle, myydä tai jaeta. Ei tilejä. Ei mainoksia. Ei analytiikkaa. Ei seurantaa.",
   "privacyLink": "Tietosuojakäytäntö",
   "support": "Tuki"
 }

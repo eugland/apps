@@ -4,71 +4,84 @@
   "images": "images/i18n/id/",
   "title": "Paling Dikunjungi & Terbaru: Tab Baru",
   "description": "Tab baru pribadi: situs yang paling sering Anda kunjungi, menurut frekuensi dan kebaruan. Semua tetap di perangkat Anda.",
-  "lead": "Paling Dikunjungi & Terbaru: Tab Baru mengganti halaman tab baru Anda dengan kisi rapi berisi situs yang benar-benar Anda gunakan — diurutkan otomatis berdasarkan seberapa sering DAN seberapa baru Anda mengunjunginya (frecency). Tanpa penyiapan manual, tanpa feed, tanpa kekacauan. Semuanya dihitung secara lokal di perangkat Anda; riwayat Anda tidak pernah meninggalkan browser.",
-  "cta": "Tambahkan ke Chrome",
-  "demo": "Lihat cara kerjanya",
-  "featuresTitle": "FITUR",
+  "headline": "Situs yang paling sering Anda kunjungi di setiap tab baru",
+  "lead": "Diurutkan menurut seberapa sering dan seberapa baru Anda mengunjunginya.",
+  "points": [
+    "Dihitung di perangkat Anda",
+    "Tanpa akun",
+    "Tanpa penyiapan"
+  ],
+  "addChrome": "Tambahkan ke Chrome",
+  "addEdge": "Tambahkan ke Edge",
+  "addFirefox": "Tambahkan ke Firefox",
+  "soon": "Segera hadir",
+  "shots": "Tangkapan layar",
   "tour": [
     {
       "title": "Peringkat otomatis",
-      "body": "situs yang paling sering dan paling baru Anda gunakan naik ke atas."
+      "body": "Situs yang paling sering dan paling baru Anda gunakan naik ke atas."
     },
     {
       "title": "Mode peringkat",
-      "body": "beralih antara Paling sering dipakai, Paling sering dikunjungi, dan Terbaru."
+      "body": "Beralih antara Paling sering dipakai, Paling sering dikunjungi, dan Terbaru."
     },
     {
       "title": "Utamakan keyboard",
-      "body": "tombol panah untuk berpindah, Enter untuk membuka, Alt+1–9 untuk sembilan situs teratas. Tahan Alt untuk melihat nomornya."
+      "body": "Tombol panah untuk berpindah, Enter untuk membuka, Alt+1–9 untuk sembilan situs teratas. Tahan Alt untuk melihat nomornya."
     },
     {
       "title": "Sematkan & sembunyikan",
-      "body": "sematkan situs penting, sembunyikan yang tidak Anda perlukan (bisa dibatalkan)."
+      "body": "Sematkan situs penting, sembunyikan yang tidak Anda perlukan (bisa dibatalkan)."
     },
     {
       "title": "Tema terang & gelap",
-      "body": "otomatis, atau pilih terang/gelap."
+      "body": "Otomatis, atau pilih terang/gelap."
+    },
+    {
+      "title": "Lihat cara kerjanya",
+      "body": ""
     }
   ],
+  "featuresTitle": "Fitur",
+  "about": "Paling Dikunjungi & Terbaru: Tab Baru mengganti halaman tab baru Anda dengan kisi rapi berisi situs yang benar-benar Anda gunakan — diurutkan otomatis berdasarkan seberapa sering DAN seberapa baru Anda mengunjunginya (frecency). Tanpa penyiapan manual, tanpa feed, tanpa kekacauan. Semuanya dihitung secara lokal di perangkat Anda; riwayat Anda tidak pernah meninggalkan browser.",
   "features": [
     {
       "title": "Filter sambil mengetik",
-      "body": "mulai mengetik dan kisi langsung menyempit; jika tidak ada yang cocok, seluruh riwayat Anda akan dicari."
+      "body": "Mulai mengetik dan kisi langsung menyempit; jika tidak ada yang cocok, seluruh riwayat Anda akan dicari."
     },
     {
       "title": "Cari dari tab baru",
-      "body": "kueri dikirim ke mesin telusur default browser Anda."
+      "body": "Kueri dikirim ke mesin telusur default browser Anda."
     },
     {
       "title": "Daftar blokir",
-      "body": "blokir domain tertentu atau pola wildcard."
+      "body": "Blokir domain tertentu atau pola wildcard."
     },
     {
       "title": "Kontrol fleksibel",
-      "body": "tampilkan 12–100 ubin; urutkan berdasarkan bulan lalu, tahun lalu, atau sepanjang waktu."
+      "body": "Tampilkan 12–100 ubin; urutkan berdasarkan bulan lalu, tahun lalu, atau sepanjang waktu."
     },
     {
-      "title": "Jam dan sapaan, opsional dan bisa dimatikan.",
+      "title": "Jam dan sapaan, opsional dan bisa dimatikan",
       "body": ""
     },
     {
-      "title": "51 bahasa, diterjemahkan sepenuhnya.",
+      "title": "51 bahasa, diterjemahkan sepenuhnya",
       "body": ""
     },
     {
       "title": "Instan",
-      "body": "peringkat diperbarui di latar belakang, jadi setiap tab baru langsung terbuka."
+      "body": "Peringkat diperbarui di latar belakang, jadi setiap tab baru langsung terbuka."
     }
   ],
-  "captions": [
-    "Peringkat otomatis — situs yang paling sering dan paling baru Anda gunakan naik ke atas.",
-    "Mode peringkat — beralih antara Paling sering dipakai, Paling sering dikunjungi, dan Terbaru.",
-    "Utamakan keyboard — tombol panah untuk berpindah, Enter untuk membuka, Alt+1–9 untuk sembilan situs teratas. Tahan Alt untuk melihat nomornya.",
-    "Sematkan & sembunyikan — sematkan situs penting, sembunyikan yang tidak Anda perlukan (bisa dibatalkan).",
-    "Tema terang & gelap — otomatis, atau pilih terang/gelap."
+  "privacyTitle": "Privat sejak awal",
+  "privacy": "Riwayat penjelajahan Anda hanya dibaca secara lokal untuk mengurutkan situs dan tidak pernah diunggah, dijual, atau dibagikan.",
+  "promises": [
+    "Tanpa akun",
+    "Tanpa iklan",
+    "Tanpa analitik",
+    "Tanpa pelacakan"
   ],
-  "privacyTitle": "PRIVAT SEJAK AWAL",
-  "privacy": "Riwayat penjelajahan Anda hanya dibaca secara lokal untuk mengurutkan situs dan tidak pernah diunggah, dijual, atau dibagikan. Tanpa akun. Tanpa iklan. Tanpa analitik. Tanpa pelacakan.",
   "privacyLink": "Kebijakan privasi",
   "support": "Dukungan"
 }
