@@ -1,0 +1,38 @@
+Uoffisielt verktøy. Ikke tilknyttet, godkjent av eller sponset av Tencent, WeChat eller Xiaohongshu.
+
+Postbilder er en Chrome-utvidelse som lagrer innlegget som er åpent i fanen din, på din egen datamaskin. Den fungerer på artikler fra offentlige WeChat-kontoer (mp.weixin.qq.com) og på notater fra Xiaohongshu (rednote). Med ett klikk lagres innlegget i ett av tre formater: bildene som nummererte filer, én HTML-fil eller ett langt bilde.
+
+HVEM DEN ER FOR
+Lesere som samler bildene fra et innlegg, skribenter som tar sikkerhetskopi av egne artikler, og alle som vil sende et helt innlegg til en venn som ett bilde.
+
+TRE FORMATER
+- Bilder: alle bildene i innlegget, i leserekkefølge, én mappe per innlegg. Eksempel på navn: wx_author_20261218_1432_01.jpg.
+- HTML: hele innlegget, tekst og bilder, i én .html-fil. Den åpnes i alle nettlesere uten internettilkobling.
+- Langt bilde: hele innlegget som ett høyt JPEG-bilde (flere for et svært langt innlegg). Send det i hvilken som helst chatteapp; det åpnes på alle telefoner.
+
+SLIK BRUKER DU DEN
+1. Åpne en artikkel eller et notat.
+2. Klikk på utvidelsesikonet eller den runde knappen på siden, eller trykk Alt+Shift+D.
+3. Velg «Last ned», «Lagre som HTML» eller «Lagre som langt bilde».
+Filene havner i mappen Nedlastinger, i en mappe oppkalt etter innleggets forfatter og dato.
+
+DETALJER
+- Velg hvilke bilder som skal lagres, ut fra miniatyrbilder.
+- Den runde knappen har en liten meny: velg hva knappen og hurtigtasten lagrer.
+- Små bilder som ikoner hoppes over. Du bestemmer størrelsesgrensen.
+- Et nytt klikk lagrer over de samme filene, uten «(1)»-kopier.
+- Mislykkede nedlastinger kan prøves på nytt med ett klikk.
+- Innstillinger: prefiks for filnavn, mappe per innlegg, innleggstittel i filnavn, knappens hjørne, hvert nettsted på eller av.
+- Lyst og mørkt utseende. Grensesnitt på 51 språk.
+
+SPØRSMÅL OG SVAR
+Laster den opp noe? Nei. Den har ingen server, ingen konto og ingen analyseverktøy. Filene lagres bare på datamaskinen din.
+Lagrer den videoer? Nei. Fra et videoinnlegg lagres bare omslagsbildet. Live-bilder lagres som stillbilder.
+Kan den lagre en hel profil eller mange innlegg på én gang? Nei. Den lagrer det ene innlegget som er åpent i fanen din.
+Fungerer den på andre nettsteder? Nei. Bare på de to nettstedene som er nevnt ovenfor.
+Viser den reklame? Nei.
+Hvor havner filene? I Downloads/wx eller Downloads/xhs, i en mappe oppkalt etter forfatteren og datoen. Innstillingen «Mappe per innlegg» kan slås av.
+Hvordan endrer jeg hurtigtasten? Åpne chrome://extensions/shortcuts.
+
+PERSONVERN
+Utvidelsen sender ingenting om deg eller nettlesingen din noe sted. Innstillingene dine lagres i utvidelseslagringen i nettleseren. Bildene hentes fra innleggets egne bildeservere og lagres på datamaskinen din.

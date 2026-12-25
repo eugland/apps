@@ -1,0 +1,105 @@
+{
+  "lang": "fil",
+  "dir": "ltr",
+  "images": "images/i18n/fil/",
+  "title": "Post Image Download para sa WeChat at Xiaohongshu",
+  "description": "Hindi opisyal: i-save ang lahat ng larawan ng WeChat post o Xiaohongshu note sa isang click, may nauuring pangalan ng file.",
+  "headline": "I-save ang lahat ng larawan ng post sa isang click",
+  "lead": "Magbukas ng artikulo sa WeChat o tala sa Xiaohongshu at i-save ito bilang mga larawan, isang HTML file, o mahabang larawan.",
+  "addChrome": "Idagdag sa Chrome",
+  "addEdge": "Idagdag sa Edge",
+  "addFirefox": "Idagdag sa Firefox",
+  "soon": "Malapit na",
+  "shots": "Mga screenshot",
+  "tour": [
+    {
+      "title": "Buong post sa isang click",
+      "body": ""
+    },
+    {
+      "title": "Isang button sa page",
+      "body": "I-click ito o pindutin ang Alt+Shift+D. Sa menu nito pinipili kung ano ang ise-save: mga larawan, HTML, o mahabang larawan."
+    },
+    {
+      "title": "I-share bilang mahabang larawan",
+      "body": "Ang buong post, teksto at mga larawan, sa iisang mahabang larawan. Ipadala sa kahit anong chat; bumubukas ito sa bawat telepono."
+    },
+    {
+      "title": "Piliin ang eksaktong mga larawang gusto mo",
+      "body": "I-preview ang bawat larawan at alisin ang tsek sa mga hindi mo kailangan. May numero ang mga file ayon sa pagkakasunod-sunod ng pagbasa at nakapangalan ayon sa may-akda at petsa."
+    },
+    {
+      "title": "WeChat at Xiaohongshu, pribado",
+      "body": "Sa sarili mong computer naka-save ang lahat."
+    }
+  ],
+  "note": "Hindi opisyal na tool. Hindi ito kaugnay ng Tencent, WeChat o Xiaohongshu, at hindi rin ito inendorso o ini-sponsor ng mga ito.",
+  "formatsTitle": "Tatlong format",
+  "formats": [
+    {
+      "title": "Mga larawan",
+      "body": "Bawat larawan sa post, sunod-sunod ayon sa pagbasa, isang folder bawat post. Halimbawang pangalan: wx_author_20261218_1432_01.jpg."
+    },
+    {
+      "title": "HTML",
+      "body": "Ang buong post, teksto at mga larawan, sa iisang .html file. Nabubuksan ito sa kahit anong browser kahit walang internet."
+    },
+    {
+      "title": "Mahabang larawan",
+      "body": "Ang buong post bilang iisang mataas na JPEG (ilan kung napakahaba ng post). Ipadala ito sa kahit anong chat app; nabubuksan ito sa bawat phone."
+    }
+  ],
+  "stepsTitle": "Paano gamitin",
+  "steps": [
+    "Magbukas ng article o note.",
+    "I-click ang icon ng extension o ang bilog na button sa pahina, o pindutin ang Alt+Shift+D.",
+    "Piliin ang I-download, I-save bilang HTML o I-save bilang mahabang larawan."
+  ],
+  "stepsEnd": "Mapupunta ang mga file sa iyong folder na Mga Download, sa isang folder na may pangalan ng may-akda at petsa ng post.",
+  "detailsTitle": "Mga detalye",
+  "details": [
+    "Piliin mula sa mga thumbnail kung aling mga larawan ang ise-save.",
+    "May maliit na menu ang bilog na button: piliin kung ano ang sine-save ng button at ng shortcut.",
+    "Nilalaktawan ang maliliit na larawan gaya ng mga icon. Ikaw ang nagtatakda ng limitasyon sa laki.",
+    "Sa pangalawang click, papatungan ang parehong mga file, kaya walang kopyang \"(1)\".",
+    "Puwedeng subukan muli ang mga nabigong download sa isang click.",
+    "Mga Setting: prefix ng pangalan ng file, folder bawat post, pamagat ng post sa pangalan ng file, sulok ng button, pag-on o pag-off ng bawat site.",
+    "Maliwanag at madilim na hitsura. Interface sa 51 wika."
+  ],
+  "faqTitle": "Mga tanong at sagot",
+  "faq": [
+    {
+      "title": "May ina-upload ba ito?",
+      "body": "Wala. Wala itong server, account o analytics. Sa computer mo lang sine-save ang mga file."
+    },
+    {
+      "title": "Nagse-save ba ito ng video?",
+      "body": "Hindi. Sa video post, ang cover image lang ang sine-save. Sine-save ang mga live photo bilang still image."
+    },
+    {
+      "title": "Kaya ba nitong i-save ang buong profile o maraming post nang sabay-sabay?",
+      "body": "Hindi. Ang iisang post lang na nakabukas sa iyong tab ang sine-save nito."
+    },
+    {
+      "title": "Gumagana ba ito sa ibang website?",
+      "body": "Hindi. Sa dalawang site lang na nabanggit sa itaas."
+    },
+    {
+      "title": "Nagpapakita ba ito ng ads?",
+      "body": "Hindi."
+    },
+    {
+      "title": "Saan napupunta ang mga file?",
+      "body": "Sa Downloads/wx o Downloads/xhs, sa folder na may pangalan ng may-akda at petsa. Puwedeng i-off ang folder bawat post."
+    }
+  ],
+  "privacyTitle": "Privacy",
+  "privacy": "Walang ipinapadala ang extension kahit saan tungkol sa iyo o sa iyong pag-browse. Nakatago ang iyong mga setting sa extension storage ng iyong browser. Kinukuha ang mga larawan mula sa sariling image server ng post at sine-save sa iyong computer.",
+  "promises": [
+    "Walang ina-upload",
+    "Hindi kailangan ng account",
+    "Nabubuksan kahit offline"
+  ],
+  "privacyLink": "Patakaran sa privacy",
+  "support": "Suporta"
+}

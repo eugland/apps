@@ -4,91 +4,122 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <title>WeChat rednote Image Post Downloader</title>
-  <meta name="description" content="Unofficial: save every image of a WeChat post or Xiaohongshu note in one click, with sortable, author-tagged filenames. Runs entirely in your browser.">
+  <meta name="description" content="Unofficial: save every image of a WeChat post or Xiaohongshu note in one click, with sortable, author-tagged filenames.">
   <link rel="canonical" href="https://eugland.github.io/apps/wechat/">
   <link rel="icon" href="images/icon.svg" type="image/svg+xml">
   <script>
-    // Hidden until lang.js swaps in the visitor's language, so English doesn't flash first.
+    // Hidden until i18n.js swaps in the visitor's language, so English doesn't flash first.
     try {
       var wanted = localStorage.getItem("wechatSiteLang") || (navigator.languages || [navigator.language])[0] || "en";
       if (!/^en\b/i.test(wanted)) document.documentElement.classList.add("i18n-wait");
     } catch (e) {}
   </script>
   <link rel="stylesheet" href="../extension.css">
-  <style>:root{--green:#06803f;--green-night:#075a2e;--mint:#4bd287}</style>
+  <style>
+    :root{--green:#06803f;--green-night:#075a2e;--mint:#4bd287}
+    :lang(zh) h1{word-break:normal}
+    :lang(ja) h1{word-break:auto-phrase}
+    .use{display:flex;flex-wrap:wrap;gap:48px 56px;padding-bottom:72px}
+    .use>div{flex:1 1 380px}
+    .use :is(ol,ul){margin:20px 0 0;padding-inline-start:1.4em;font-size:1.05rem}
+    .use li{margin-top:10px;padding-inline-start:4px}
+    .use li::marker{color:var(--accent);font-weight:700}
+    .use p{margin-top:18px;color:var(--muted)}
+    #faq{grid-template-columns:repeat(3,minmax(0,1fr))}
+    #faq .card{justify-content:flex-start;gap:10px}
+    @media(max-width:1000px){#faq{grid-template-columns:repeat(2,minmax(0,1fr))}#formats .card:first-child{grid-column:span 2}}
+    @media(max-width:600px){#faq{grid-template-columns:minmax(0,1fr)}#formats .card:first-child{grid-column:auto}}
+  </style>
 </head>
 <body>
   <nav class="top">
     <div class="wrap">
       <a class="brand" href="./"><img src="images/icon.svg" alt="" width="30" height="30"><span data-t="title">WeChat rednote Image Post Downloader</span></a>
-      <select id="lang" aria-label="Language"></select>
+      <select id="lang" aria-label="Language"><option value="am" lang="am">አማርኛ</option><option value="ar" lang="ar">العربية</option><option value="bg" lang="bg">Български</option><option value="bn" lang="bn">বাংলা</option><option value="ca" lang="ca">Català</option><option value="cs" lang="cs">Čeština</option><option value="da" lang="da">Dansk</option><option value="de" lang="de">Deutsch</option><option value="el" lang="el">Ελληνικά</option><option value="en" lang="en" selected>English</option><option value="es" lang="es">Español</option><option value="et" lang="et">Eesti</option><option value="fa" lang="fa">فارسی</option><option value="fi" lang="fi">Suomi</option><option value="fil" lang="fil">Filipino</option><option value="fr" lang="fr">Français</option><option value="gu" lang="gu">ગુજરાતી</option><option value="he" lang="he">עברית</option><option value="hi" lang="hi">हिन्दी</option><option value="hr" lang="hr">Hrvatski</option><option value="hu" lang="hu">Magyar</option><option value="id" lang="id">Indonesia</option><option value="it" lang="it">Italiano</option><option value="ja" lang="ja">日本語</option><option value="kn" lang="kn">ಕನ್ನಡ</option><option value="ko" lang="ko">한국어</option><option value="lt" lang="lt">Lietuvių</option><option value="lv" lang="lv">Latviešu</option><option value="ml" lang="ml">മലയാളം</option><option value="mr" lang="mr">मराठी</option><option value="ms" lang="ms">Melayu</option><option value="nl" lang="nl">Nederlands</option><option value="no" lang="no">Norsk</option><option value="pl" lang="pl">Polski</option><option value="pt-BR" lang="pt-BR">Português (Brasil)</option><option value="pt-PT" lang="pt-PT">Português europeu</option><option value="ro" lang="ro">Română</option><option value="ru" lang="ru">Русский</option><option value="sk" lang="sk">Slovenčina</option><option value="sl" lang="sl">Slovenščina</option><option value="sr" lang="sr">Српски</option><option value="sv" lang="sv">Svenska</option><option value="sw" lang="sw">Kiswahili</option><option value="ta" lang="ta">தமிழ்</option><option value="te" lang="te">తెలుగు</option><option value="th" lang="th">ไทย</option><option value="tr" lang="tr">Türkçe</option><option value="uk" lang="uk">Українська</option><option value="vi" lang="vi">Tiếng Việt</option><option value="zh-CN" lang="zh-CN">中文（中国）</option><option value="zh-TW" lang="zh-TW">中文（台灣）</option></select>
     </div>
   </nav>
 
   <header class="hero">
     <div class="wrap">
       <div class="pitch">
-        <h1 data-t="headline">One click saves every image, and the article too</h1>
-        <p class="lead" data-t="lead">Save every image of a WeChat article, a WeChat photo post or a Xiaohongshu note in one click, in the order they appear, with filenames that sort by author and date. You can save an offline copy of the text too.</p>
+        <h1 data-t="headline">Save all images of a post in one click</h1>
+        <p class="lead" data-t="lead">Open a WeChat article or a Xiaohongshu note and save it as images, one HTML file, or a long image.</p>
       </div>
       <div class="stores">
-        <a class="store" data-store="chrome" data-href="store" href="https://chromewebstore.google.com/detail/fcihfhigmoopdejncohhajieeblpmcpd" target="_blank" rel="noopener"><img src="../images/chrome.png" alt="" width="36" height="36"><span data-t="addChrome">Add to Chrome</span></a>
+        <a class="store" data-store="chrome" href="https://chromewebstore.google.com/detail/fcihfhigmoopdejncohhajieeblpmcpd" target="_blank" rel="noopener"><img src="../images/chrome.png" alt="" width="36" height="36"><span data-t="addChrome">Add to Chrome</span></a>
         <a class="store" data-store="edge" href="https://microsoftedge.microsoft.com/addons/detail/bnfpmhappmpecgbhlmoniocfpcbnionb" target="_blank" rel="noopener"><img src="../images/edge.png" alt="" width="36" height="36"><span data-t="addEdge">Add to Edge</span></a>
-        <!-- Once public on Firefox Add-ons, make this a link like the two above, with data-t="addFirefox". -->
         <div class="store soon" data-store="firefox"><img src="../images/firefox.png" alt="" width="36" height="36"><span>Firefox<small data-t="soon">Coming soon</small></span></div>
       </div>
     </div>
   </header>
 
   <main>
-    <section class="tour wrap" aria-labelledby="shotsTitle">
-      <h2 id="shotsTitle" hidden data-t="shots">Screenshots</h2>
+    <section class="tour wrap" id="tour" aria-label="Screenshots">
       <div class="stage">
         <div class="slides" id="slides" tabindex="0">
-          <button type="button"><img src="images/en/shot-2-save-all.png" data-file="shot-2-save-all.png" data-alt="s2" alt="One click — Every image of the post is saved, and the article too if you want." width="1280" height="800"></button>
-          <button type="button"><img src="images/en/shot-1-open-from-wechat.png" data-file="shot-1-open-from-wechat.png" data-alt="s1" alt="Open in browser — In WeChat, choose “Open in default browser” to read the article there." width="1280" height="800" loading="lazy"></button>
-          <button type="button"><img src="images/en/shot-3-pick-images.png" data-file="shot-3-pick-images.png" data-alt="s3" alt="Image picker — Choose exactly the images you want from thumbnails." width="1280" height="800" loading="lazy"></button>
-          <button type="button"><img src="images/en/shot-4-xiaohongshu.png" data-file="shot-4-xiaohongshu.png" data-alt="s4" alt="Xiaohongshu (rednote) — Works on notes too, once you turn it on in Settings." width="1280" height="800" loading="lazy"></button>
-          <button type="button"><img src="images/en/shot-5-read-offline.png" data-file="shot-5-read-offline.png" data-alt="s5" alt="Offline copy — Read saved posts without internet, with a link to the original." width="1280" height="800" loading="lazy"></button>
+          <button type="button"><img src="images/i18n/en/screenshot-1.webp" data-file="screenshot-1.webp" alt="Save a whole post in one click" width="1280" height="800"></button>
+          <button type="button"><img src="images/i18n/en/screenshot-2.webp" data-file="screenshot-2.webp" alt="One button on the page" width="1280" height="800" loading="lazy"></button>
+          <button type="button"><img src="images/i18n/en/screenshot-3.webp" data-file="screenshot-3.webp" alt="Share it as a long image" width="1280" height="800" loading="lazy"></button>
+          <button type="button"><img src="images/i18n/en/screenshot-4.webp" data-file="screenshot-4.webp" alt="Pick exactly the images you want" width="1280" height="800" loading="lazy"></button>
+          <button type="button"><img src="images/i18n/en/screenshot-5.webp" data-file="screenshot-5.webp" alt="WeChat and Xiaohongshu, kept private" width="1280" height="800" loading="lazy"></button>
         </div>
         <div class="side">
           <div class="tabs" id="tabs">
-            <button type="button" aria-current="true"><b data-t="s2h">One click</b><span data-t="s2p">Every image of the post is saved, and the article too if you want.</span></button>
-            <button type="button" aria-current="false"><b data-t="s1h">Open in browser</b><span data-t="s1p">In WeChat, choose “Open in default browser” to read the article there.</span></button>
-            <button type="button" aria-current="false"><b data-t="s3h">Image picker</b><span data-t="s3p">Choose exactly the images you want from thumbnails.</span></button>
-            <button type="button" aria-current="false"><b data-t="s4h">Xiaohongshu (rednote)</b><span data-t="s4p">Works on notes too, once you turn it on in Settings.</span></button>
-            <button type="button" aria-current="false"><b data-t="s5h">Offline copy</b><span data-t="s5p">Read saved posts without internet, with a link to the original.</span></button>
+            <button type="button" aria-current="true"><b>Save a whole post in one click</b><span></span></button>
+            <button type="button" aria-current="false"><b>One button on the page</b><span>Click it or press Alt+Shift+D. Its menu sets what it saves: images, HTML or a long image.</span></button>
+            <button type="button" aria-current="false"><b>Share it as a long image</b><span>The whole post, text and pictures, as one tall picture. Send it in any chat; it opens on every phone.</span></button>
+            <button type="button" aria-current="false"><b>Pick exactly the images you want</b><span>Preview every image and untick the rest. Files are numbered in reading order and named by author and date.</span></button>
+            <button type="button" aria-current="false"><b>WeChat and Xiaohongshu, kept private</b><span>Everything is saved on your own computer.</span></button>
           </div>
           <div class="arrows">
-            <button type="button" class="round" id="prev" aria-label="Previous" disabled><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M10.5 2.5L5 8l5.5 5.5"/></svg></button>
-            <button type="button" class="round" id="next" aria-label="Next"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5.5 2.5L11 8l-5.5 5.5"/></svg></button>
+            <button type="button" class="round flip" id="prev" aria-label="Previous" disabled><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M10.5 2.5L5 8l5.5 5.5"/></svg></button>
+            <button type="button" class="round flip" id="next" aria-label="Next"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5.5 2.5L11 8l-5.5 5.5"/></svg></button>
           </div>
         </div>
       </div>
     </section>
 
     <section class="more wrap">
-      <h2 data-t="featuresTitle">Features</h2>
-      <div class="cards">
-        <article class="card wide strong"><h3 data-t="c1h">Sortable filenames</h3><p data-t="c1p">Author and date in the name, numbered in reading order, for example wx_author_20261218_1432_01.jpg.</p></article>
-        <article class="card"><h3 data-t="c2h">One folder per post</h3><p data-t="c2p">Big posts do not fill your Downloads folder. You can turn this off.</p></article>
-        <article class="card"><h3 data-t="c3h">No duplicates</h3><p data-t="c3p">Images saved earlier are not saved twice when you click again.</p></article>
-        <article class="card tint"><h3 data-t="c4h">Small images skipped</h3><p data-t="c4p">Icons are left out by a size filter you can change.</p></article>
-        <article class="card wide tint"><h3 data-t="c6h">Keyboard shortcut</h3><p data-t="c6p">Alt+Shift+D, or the optional button on the page.</p></article>
-        <article class="card"><h3 data-t="c5h">Retry</h3><p data-t="c5p">Failed images can be retried with one click.</p></article>
-        <article class="card wide"><h3 data-t="c7h">Light &amp; dark appearance</h3><p data-t="c7p">Follows your system, in the popup and on the page.</p></article>
-        <article class="card wide"><h3 data-t="c8h">One post at a time</h3><p data-t="c8p">No videos, no bulk download of profiles or feeds.</p></article>
+      <h2 data-t="formatsTitle">Three formats</h2>
+      <div class="cards" id="formats" data-cards="formats">
+        <article class="card wide strong"><h3>Images</h3><p>Every picture in the post, in reading order, one folder per post. Example name: wx_author_20261218_1432_01.jpg.</p></article>
+        <article class="card tint"><h3>HTML</h3><p>The whole post, text and pictures, in a single .html file. It opens in any browser with no internet connection.</p></article>
+        <article class="card tint"><h3>Long image</h3><p>The whole post as one tall JPEG (several for a very long post). Send it in any chat app; it opens on every phone.</p></article>
+      </div>
+    </section>
+
+    <section class="use wrap">
+      <div>
+        <h2 data-t="stepsTitle">How to use</h2>
+        <ol data-list="steps"><li>Open an article or a note.</li><li>Click the extension icon or the round button on the page, or press Alt+Shift+D.</li><li>Choose Download, Save as HTML or Save as long image.</li></ol>
+        <p data-t="stepsEnd">The files go to your Downloads folder, in a folder named after the post's author and date.</p>
+      </div>
+      <div>
+        <h2 data-t="detailsTitle">Details</h2>
+        <ul data-list="details"><li>Pick which pictures to save, from thumbnails.</li><li>The round button has a small menu: choose what the button and the shortcut save.</li><li>Small pictures such as icons are skipped. You set the size limit.</li><li>A second click saves over the same files, with no &quot;(1)&quot; copies.</li><li>Failed downloads can be retried with one click.</li><li>Settings: filename prefix, folder per post, post title in filenames, the button's corner, each site on or off.</li><li>Light and dark appearance. Interface in 51 languages.</li></ul>
       </div>
     </section>
 
     <section class="privacy">
       <div class="wrap">
         <div class="say">
-          <h2 data-t="privacyTitle">Private by design</h2>
-          <p data-t="privacy">Images go from the post&#x27;s own image servers straight to your computer. Nothing about you or your browsing is sent anywhere.</p>
+          <h2 data-t="privacyTitle">Privacy</h2>
+          <p data-t="privacy">The extension sends nothing about you or your browsing anywhere. Your settings are kept in your browser's extension storage. Pictures are fetched from the post's own image servers and saved to your computer.</p>
           <a href="privacy.html" data-t="privacyLink">Privacy policy</a>
         </div>
-        <ul><li data-t="no1">No server</li><li data-t="no2">No account</li><li data-t="no3">No analytics</li></ul>
+        <ul data-list="promises"><li>Nothing is uploaded</li><li>No account needed</li><li>Saved files open offline</li></ul>
+      </div>
+    </section>
+
+    <section class="more wrap">
+      <h2 data-t="faqTitle">Questions and answers</h2>
+      <div class="cards" id="faq" data-cards="faq">
+        <article class="card"><h3>Does it upload anything?</h3><p>No. It has no server, no account and no analytics. Files are saved on your computer only.</p></article>
+        <article class="card"><h3>Does it save videos?</h3><p>No. A video post saves its cover picture only. Live photos are saved as still pictures.</p></article>
+        <article class="card"><h3>Can it save a whole profile or many posts at once?</h3><p>No. It saves the one post open in your tab.</p></article>
+        <article class="card"><h3>Does it work on other websites?</h3><p>No. Only on the two sites named above.</p></article>
+        <article class="card"><h3>Does it show ads?</h3><p>No.</p></article>
+        <article class="card"><h3>Where do the files go?</h3><p>Downloads/wx or Downloads/xhs, in a folder named after the author and date. The folder per post can be turned off.</p></article>
       </div>
     </section>
   </main>
@@ -97,15 +128,13 @@
     <div class="wrap">
       <a href="../support.html?app=wechat" data-t="support">Support</a>
       <a href="privacy.html" data-t="privacyLink">Privacy policy</a>
-      <a href="../" data-t="allApps">All apps</a>
       <a href="https://github.com/eugland/apps">GitHub</a>
       <p data-t="note">Unofficial tool. Not affiliated with, endorsed by or sponsored by Tencent, WeChat or Xiaohongshu.</p>
     </div>
   </footer>
 
   <dialog id="viewer"><button type="button" class="round" aria-label="Close">✕</button><img alt=""></dialog>
-  <script src="strings.js"></script>
-  <script src="lang.js"></script>
+  <script src="i18n.js"></script>
   <script src="../extension.js"></script>
 </body>
 </html>

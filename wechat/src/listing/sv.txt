@@ -1,0 +1,38 @@
+Inofficiellt verktyg. Inte anslutet till, godkänt av eller sponsrat av Tencent, WeChat eller Xiaohongshu.
+
+"Bildnedladd." är ett Chrome-tillägg som sparar inlägget som är öppet i din flik på din egen dator. Det fungerar med artiklar från offentliga WeChat-konton (mp.weixin.qq.com) och med anteckningar på Xiaohongshu (rednote). Med ett klick sparas inlägget i ett av tre format: bilderna som numrerade filer, en enda HTML-fil eller en enda lång bild.
+
+FÖR VEM
+Läsare som samlar bilderna från ett inlägg, skribenter som säkerhetskopierar sina egna artiklar och alla som vill skicka ett helt inlägg till en vän som en enda bild.
+
+TRE FORMAT
+- Bilder: varje bild i inlägget, i läsordning, en mapp per inlägg. Exempel på namn: wx_author_20261218_1432_01.jpg.
+- HTML: hela inlägget, text och bilder, i en enda .html-fil. Den öppnas i alla webbläsare utan internetanslutning.
+- Lång bild: hela inlägget som en enda lång JPEG-bild (flera om inlägget är mycket långt). Skicka den i vilken chattapp som helst; den öppnas på alla telefoner.
+
+SÅ ANVÄNDER DU DET
+1. Öppna en artikel eller en anteckning.
+2. Klicka på tilläggets ikon eller på den runda knappen på sidan, eller tryck på Alt+Shift+D.
+3. Välj "Ladda ner", "Spara som HTML" eller "Spara som lång bild".
+Filerna hamnar i mappen Nedladdningar, i en mapp med inläggets författare och datum i namnet.
+
+DETALJER
+- Välj vilka bilder som ska sparas med hjälp av miniatyrer.
+- Den runda knappen har en liten meny: välj vad knappen och genvägen sparar.
+- Små bilder som ikoner hoppas över. Du ställer själv in storleksgränsen.
+- Klickar du igen skrivs samma filer över, utan kopior med "(1)".
+- Misslyckade nedladdningar kan göras om med ett klick.
+- Inställningar: filnamnsprefix, mapp per inlägg, inläggets titel i filnamnen, knappens hörn, varje webbplats på eller av.
+- Ljust och mörkt utseende. Gränssnittet finns på 51 språk.
+
+FRÅGOR OCH SVAR
+Laddar det upp något? Nej. Det finns ingen server, inget konto och inga analysverktyg. Filerna sparas bara på din dator.
+Sparar det videor? Nej. Från ett videoinlägg sparas bara omslagsbilden. Live-foton sparas som stillbilder.
+Kan det spara en hel profil eller många inlägg på en gång? Nej. Det sparar det inlägg som är öppet i din flik.
+Fungerar det på andra webbplatser? Nej. Bara på de två webbplatser som nämns ovan.
+Visar det annonser? Nej.
+Var hamnar filerna? I Downloads/wx eller Downloads/xhs, i en mapp med författare och datum i namnet. Mapp per inlägg går att stänga av.
+Hur ändrar jag kortkommandot? Öppna chrome://extensions/shortcuts.
+
+INTEGRITET
+Tillägget skickar ingenting om dig eller din surfning någonstans. Dina inställningar sparas i webbläsarens lagring för tillägg. Bilderna hämtas från inläggets egna bildservrar och sparas på din dator.

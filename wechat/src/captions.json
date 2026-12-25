@@ -1,0 +1,1430 @@
+{
+  "am": {
+    "s1": [
+      "ሙሉ ልጥፍ በአንድ ጠቅታ ያስቀምጡ",
+      "የWeChat ጽሑፍ ወይም የXiaohongshu ማስታወሻ ይክፈቱ፣ ከዚያ እንደ ምስሎች፣ አንድ HTML ፋይል ወይም ረጅም ምስል ያስቀምጡት።"
+    ],
+    "s2": [
+      "በገጹ ላይ አንድ አዝራር",
+      "ጠቅ ያድርጉት ወይም Alt+Shift+D ይጫኑ። ምናሌው ምን እንደሚያስቀምጥ ይወስናል፦ ምስሎች፣ HTML ወይም ረጅም ምስል።"
+    ],
+    "s3": [
+      "እንደ ረጅም ምስል ያጋሩ",
+      "ሙሉው ልጥፍ፣ ጽሑፍና ሥዕሎች፣ በአንድ ረጅም ምስል። በማንኛውም ውይይት ይላኩት፤ በሁሉም ስልክ ይከፈታል።"
+    ],
+    "s4": [
+      "የሚፈልጓቸውን ምስሎች ብቻ ይምረጡ",
+      "ሁሉንም ምስሎች አስቀድመው ይመልከቱ፣ የማይፈልጓቸውን ምልክት ያንሱ። ፋይሎቹ በንባብ ቅደም ተከተል ቁጥር ይሰጣቸዋል፣ በደራሲና በቀን ይሰየማሉ።"
+    ],
+    "s5": [
+      "WeChat እና Xiaohongshu፣ በግል",
+      "ሁሉም ነገር በራስዎ ኮምፒውተር ላይ ይቀመጣል።"
+    ],
+    "trust": [
+      "ምንም ነገር አይሰቀልም",
+      "መለያ አያስፈልግም",
+      "ፋይሎቹ ያለ በይነመረብ ይከፈታሉ"
+    ],
+    "promo": "ሁሉንም የልጥፍ ምስሎች በአንድ ጠቅታ ያስቀምጡ"
+  },
+  "ar": {
+    "s1": [
+      "احفظ المنشور كاملًا بنقرة واحدة",
+      "افتح مقالة WeChat أو ملاحظة Xiaohongshu واحفظها كصور، أو كملف HTML واحد، أو كصورة طويلة."
+    ],
+    "s2": [
+      "زر واحد في الصفحة",
+      "انقره أو اضغط Alt+Shift+D. تحدد قائمته ما يحفظه: الصور أو HTML أو صورة طويلة."
+    ],
+    "s3": [
+      "شاركه كصورة طويلة",
+      "المنشور كاملًا، نصًا وصورًا، في صورة واحدة طويلة. أرسلها في أي محادثة، فهي تُفتح على كل هاتف."
+    ],
+    "s4": [
+      "اختر الصور التي تريدها فقط",
+      "عاين كل صورة وألغِ تحديد ما لا تريده. تُرقَّم الملفات بترتيب القراءة وتُسمّى باسم الكاتب والتاريخ."
+    ],
+    "s5": [
+      "WeChat وXiaohongshu بخصوصية تامة",
+      "يُحفظ كل شيء على حاسوبك أنت."
+    ],
+    "trust": [
+      "لا يُرفع أي شيء",
+      "لا حاجة إلى حساب",
+      "الملفات تُفتح دون اتصال"
+    ],
+    "promo": "احفظ كل صور المنشور بنقرة واحدة"
+  },
+  "bg": {
+    "s1": [
+      "Цяла публикация с едно щракване",
+      "Отворете статия във WeChat или бележка в Xiaohongshu и я запазете като изображения, един HTML файл или дълга снимка."
+    ],
+    "s2": [
+      "Един бутон на страницата",
+      "Щракнете върху него или натиснете Alt+Shift+D. Менюто му задава какво да запазва: изображения, HTML или дълга снимка."
+    ],
+    "s3": [
+      "Споделете като дълга снимка",
+      "Цялата публикация, текст и снимки, в една дълга снимка. Изпратете я във всеки чат; отваря се на всеки телефон."
+    ],
+    "s4": [
+      "Изберете точно нужните изображения",
+      "Прегледайте всяко изображение и махнете отметката от ненужните. Файловете са номерирани по реда на четене и именувани по автор и дата."
+    ],
+    "s5": [
+      "WeChat и Xiaohongshu, поверително",
+      "Всичко се запазва на собствения ви компютър."
+    ],
+    "trust": [
+      "Нищо не се качва",
+      "Не е нужен акаунт",
+      "Файловете се отварят офлайн"
+    ],
+    "promo": "Запазете всички изображения с едно щракване"
+  },
+  "bn": {
+    "s1": [
+      "এক ক্লিকে পুরো পোস্ট সেভ করুন",
+      "WeChat নিবন্ধ বা Xiaohongshu নোট খুলুন, তারপর ছবি, একটি HTML ফাইল বা লম্বা ছবি হিসেবে সেভ করুন।"
+    ],
+    "s2": [
+      "পেজে একটি বোতাম",
+      "এতে ক্লিক করুন বা Alt+Shift+D চাপুন। এর মেনুতে ঠিক করুন কী সেভ হবে: ছবি, HTML বা লম্বা ছবি।"
+    ],
+    "s3": [
+      "লম্বা ছবি হিসেবে শেয়ার করুন",
+      "পুরো পোস্ট, লেখা ও ছবি, একটি লম্বা ছবিতে। যেকোনো চ্যাটে পাঠান; সব ফোনেই খোলে।"
+    ],
+    "s4": [
+      "যে ছবিগুলো চান শুধু সেগুলো বেছে নিন",
+      "প্রতিটি ছবি প্রিভিউ করুন, অপ্রয়োজনীয়গুলোর টিক তুলে দিন। ফাইলগুলো পড়ার ক্রমে নম্বর পায় আর লেখক ও তারিখ দিয়ে নাম পায়।"
+    ],
+    "s5": [
+      "WeChat ও Xiaohongshu, ব্যক্তিগত থাকে",
+      "সবকিছু আপনার নিজের কম্পিউটারে সেভ হয়।"
+    ],
+    "trust": [
+      "কিছুই আপলোড হয় না",
+      "অ্যাকাউন্ট লাগে না",
+      "ফাইল অফলাইনে খোলে"
+    ],
+    "promo": "এক ক্লিকে পোস্টের সব ছবি সংরক্ষণ করুন"
+  },
+  "ca": {
+    "s1": [
+      "Tota la publicació d'un clic",
+      "Obre un article de WeChat o una nota de Xiaohongshu i desa-ho com a imatges, un sol fitxer HTML o una imatge llarga."
+    ],
+    "s2": [
+      "Un botó a la pàgina",
+      "Fes-hi clic o prem Alt+Shift+D. Al seu menú tries què desa: imatges, HTML o una imatge llarga."
+    ],
+    "s3": [
+      "Comparteix una imatge llarga",
+      "Tota la publicació, text i imatges, en una sola imatge llarga. Envia-la a qualsevol xat; s'obre a tots els mòbils."
+    ],
+    "s4": [
+      "Tria exactament les imatges que vulguis",
+      "Previsualitza cada imatge i desmarca les que no vulguis. Els fitxers es numeren en ordre de lectura i es nomenen per autor i data."
+    ],
+    "s5": [
+      "WeChat i Xiaohongshu, en privat",
+      "Tot es desa al teu propi ordinador."
+    ],
+    "trust": [
+      "No es puja res",
+      "No cal cap compte",
+      "Fitxers usables sense xarxa"
+    ],
+    "promo": "Desa totes les imatges d'una publicació d'un clic"
+  },
+  "cs": {
+    "s1": [
+      "Celý příspěvek jedním kliknutím",
+      "Otevřete článek na WeChat nebo poznámku na Xiaohongshu a uložte obsah jako obrázky, jeden soubor HTML nebo dlouhý obrázek."
+    ],
+    "s2": [
+      "Jedno tlačítko na stránce",
+      "Klikněte na něj nebo stiskněte Alt+Shift+D. V jeho nabídce zvolíte, co uloží: obrázky, HTML nebo dlouhý obrázek."
+    ],
+    "s3": [
+      "Sdílejte jako dlouhý obrázek",
+      "Celý příspěvek, text i obrázky, jako jeden dlouhý obrázek. Pošlete ho do jakéhokoli chatu; otevře se na každém telefonu."
+    ],
+    "s4": [
+      "Vyberte přesně ty obrázky, které chcete",
+      "Prohlédněte si každý obrázek a zrušte zaškrtnutí nepotřebných. Soubory jsou očíslované v pořadí čtení a pojmenované podle autora a data."
+    ],
+    "s5": [
+      "WeChat a Xiaohongshu v soukromí",
+      "Vše se ukládá do vašeho vlastního počítače."
+    ],
+    "trust": [
+      "Nic se nenahrává",
+      "Není potřeba žádný účet",
+      "Soubory se otevřou offline"
+    ],
+    "promo": "Uložte všechny obrázky příspěvku jedním kliknutím"
+  },
+  "da": {
+    "s1": [
+      "Gem et helt opslag med ét klik",
+      "Åbn en WeChat-artikel eller en Xiaohongshu-note, og gem den som billeder, én HTML-fil eller et langt billede."
+    ],
+    "s2": [
+      "Én knap på siden",
+      "Klik på den, eller tryk på Alt+Shift+D. Menuen bestemmer, hvad den gemmer: billeder, HTML eller et langt billede."
+    ],
+    "s3": [
+      "Del som langt billede",
+      "Hele opslaget, tekst og billeder, som ét langt billede. Send det i enhver chat; det åbner på alle telefoner."
+    ],
+    "s4": [
+      "Vælg præcis de billeder, du vil have",
+      "Se alle billeder i forhåndsvisning, og fjern markeringen ved resten. Filerne nummereres i læserækkefølge og navngives efter forfatter og dato."
+    ],
+    "s5": [
+      "WeChat og Xiaohongshu, helt privat",
+      "Alt gemmes på din egen computer."
+    ],
+    "trust": [
+      "Intet bliver uploadet",
+      "Ingen konto nødvendig",
+      "Filerne åbner offline"
+    ],
+    "promo": "Gem alle billeder fra et opslag med ét klik"
+  },
+  "de": {
+    "s1": [
+      "Ganzer Beitrag mit einem Klick",
+      "Öffne einen WeChat-Artikel oder eine Xiaohongshu-Notiz und speichere den Beitrag als Bilder, eine HTML-Datei oder ein langes Bild."
+    ],
+    "s2": [
+      "Ein Button auf der Seite",
+      "Klicke darauf oder drücke Alt+Shift+D. Im Menü legst du fest, was gespeichert wird: Bilder, HTML oder ein langes Bild."
+    ],
+    "s3": [
+      "Als langes Bild teilen",
+      "Der ganze Beitrag, Text und Bilder, als ein einziges langes Bild. Schick es in jeden Chat; es öffnet sich auf jedem Handy."
+    ],
+    "s4": [
+      "Wähle genau die Bilder, die du willst",
+      "Sieh dir jedes Bild in der Vorschau an und entferne bei den übrigen das Häkchen. Die Dateien sind in Lesereihenfolge nummeriert und nach Autor und Datum benannt."
+    ],
+    "s5": [
+      "WeChat und Xiaohongshu, privat",
+      "Alles wird auf deinem eigenen Computer gespeichert."
+    ],
+    "trust": [
+      "Nichts wird hochgeladen",
+      "Kein Konto nötig",
+      "Dateien auch offline nutzbar"
+    ],
+    "promo": "Alle Bilder eines Beitrags mit einem Klick speichern"
+  },
+  "el": {
+    "s1": [
+      "Όλη η δημοσίευση με ένα κλικ",
+      "Ανοίξτε ένα άρθρο WeChat ή μια σημείωση Xiaohongshu και αποθηκεύστε ως εικόνες, ένα αρχείο HTML ή μια μακριά εικόνα."
+    ],
+    "s2": [
+      "Ένα κουμπί στη σελίδα",
+      "Κάντε κλικ σε αυτό ή πατήστε Alt+Shift+D. Το μενού του ορίζει τι αποθηκεύει: εικόνες, HTML ή μακριά εικόνα."
+    ],
+    "s3": [
+      "Μοιραστείτε ως μακριά εικόνα",
+      "Όλη η δημοσίευση, κείμενο και φωτογραφίες, σε μία μακριά εικόνα. Στείλτε τη σε οποιαδήποτε συνομιλία. Ανοίγει σε κάθε κινητό."
+    ],
+    "s4": [
+      "Επιλέξτε ακριβώς τις εικόνες που θέλετε",
+      "Δείτε προεπισκόπηση κάθε εικόνας και αποεπιλέξτε όσες δεν θέλετε. Τα αρχεία αριθμούνται με τη σειρά ανάγνωσης και ονομάζονται κατά συντάκτη και ημερομηνία."
+    ],
+    "s5": [
+      "WeChat και Xiaohongshu, ιδιωτικά",
+      "Όλα αποθηκεύονται στον δικό σας υπολογιστή."
+    ],
+    "trust": [
+      "Τίποτα δεν ανεβαίνει",
+      "Χωρίς λογαριασμό",
+      "Τα αρχεία ανοίγουν offline"
+    ],
+    "promo": "Αποθηκεύστε όλες τις εικόνες μιας δημοσίευσης με ένα κλικ"
+  },
+  "en": {
+    "s1": [
+      "Save a whole post in one click",
+      "Open a WeChat article or a Xiaohongshu note and save it as images, one HTML file, or a long image."
+    ],
+    "s2": [
+      "One button on the page",
+      "Click it or press Alt+Shift+D. Its menu sets what it saves: images, HTML or a long image."
+    ],
+    "s3": [
+      "Share it as a long image",
+      "The whole post, text and pictures, as one tall picture. Send it in any chat; it opens on every phone."
+    ],
+    "s4": [
+      "Pick exactly the images you want",
+      "Preview every image and untick the rest. Files are numbered in reading order and named by author and date."
+    ],
+    "s5": [
+      "WeChat and Xiaohongshu, kept private",
+      "Everything is saved on your own computer."
+    ],
+    "trust": [
+      "Nothing is uploaded",
+      "No account needed",
+      "Saved files open offline"
+    ],
+    "promo": "Save all images of a post in one click"
+  },
+  "es": {
+    "s1": [
+      "Toda la publicación en un clic",
+      "Abre un artículo de WeChat o una nota de Xiaohongshu y guárdalo como imágenes, un solo archivo HTML o una imagen larga."
+    ],
+    "s2": [
+      "Un botón en la página",
+      "Haz clic en él o pulsa Alt+Shift+D. En su menú eliges qué guarda: imágenes, HTML o una imagen larga."
+    ],
+    "s3": [
+      "Compártela como imagen larga",
+      "Toda la publicación, texto e imágenes, en una sola imagen larga. Envíala a cualquier chat; se abre en todos los móviles."
+    ],
+    "s4": [
+      "Elige justo las imágenes que quieres",
+      "Previsualiza cada imagen y desmarca las que sobren. Los archivos se numeran en orden de lectura y se nombran por autor y fecha."
+    ],
+    "s5": [
+      "WeChat y Xiaohongshu, en privado",
+      "Todo se guarda en tu propio ordenador."
+    ],
+    "trust": [
+      "No se sube nada",
+      "No hace falta cuenta",
+      "Archivos usables sin conexión"
+    ],
+    "promo": "Guarda todas las imágenes de una publicación con un clic"
+  },
+  "et": {
+    "s1": [
+      "Terve postitus ühe klõpsuga",
+      "Ava WeChati artikkel või Xiaohongshu märge ja salvesta see piltidena, ühe HTML-failina või pika pildina."
+    ],
+    "s2": [
+      "Üks nupp lehel",
+      "Klõpsa sellel või vajuta Alt+Shift+D. Selle menüüs valid, mida salvestatakse: pildid, HTML või pikk pilt."
+    ],
+    "s3": [
+      "Jaga pika pildina",
+      "Terve postitus, tekst ja pildid, ühe pika pildina. Saada see mis tahes vestlusesse; see avaneb igas telefonis."
+    ],
+    "s4": [
+      "Vali täpselt need pildid, mida soovid",
+      "Vaata kõiki pilte eelvaates ja eemalda mittevajalikelt linnuke. Failid nummerdatakse lugemisjärjekorras ja nimetatakse autori ja kuupäeva järgi."
+    ],
+    "s5": [
+      "WeChat ja Xiaohongshu, privaatselt",
+      "Kõik salvestatakse sinu enda arvutisse."
+    ],
+    "trust": [
+      "Midagi ei laadita üles",
+      "Kontot pole vaja",
+      "Failid avanevad ka võrguta"
+    ],
+    "promo": "Salvesta postituse kõik pildid ühe klõpsuga"
+  },
+  "fa": {
+    "s1": [
+      "کل پست را با یک کلیک ذخیره کنید",
+      "مقاله‌ای در WeChat یا یادداشتی در Xiaohongshu را باز کنید و آن را به‌صورت تصاویر، یک فایل HTML یا یک تصویر بلند ذخیره کنید."
+    ],
+    "s2": [
+      "یک دکمه روی صفحه",
+      "روی آن کلیک کنید یا Alt+Shift+D را بزنید. منوی آن تعیین می‌کند چه چیزی ذخیره شود: تصاویر، HTML یا تصویر بلند."
+    ],
+    "s3": [
+      "اشتراک‌گذاری با تصویر بلند",
+      "کل پست، متن و تصاویر، در یک تصویر بلند. آن را در هر گفتگویی بفرستید؛ روی هر گوشی باز می‌شود."
+    ],
+    "s4": [
+      "دقیقاً تصاویر موردنظرتان را انتخاب کنید",
+      "همه تصاویر را پیش‌نمایش کنید و تصاویر غیرضروری را از حالت انتخاب درآورید. فایل‌ها به ترتیب خواندن شماره‌گذاری و با نام نویسنده و تاریخ نام‌گذاری می‌شوند."
+    ],
+    "s5": [
+      "WeChat و Xiaohongshu، کاملاً خصوصی",
+      "همه‌چیز روی رایانه خودتان ذخیره می‌شود."
+    ],
+    "trust": [
+      "هیچ چیزی آپلود نمی‌شود",
+      "بدون نیاز به حساب کاربری",
+      "فایل‌ها آفلاین باز می‌شوند"
+    ],
+    "promo": "همه تصاویر پست را با یک کلیک ذخیره کنید"
+  },
+  "fi": {
+    "s1": [
+      "Tallenna koko julkaisu kerralla",
+      "Avaa WeChat-artikkeli tai Xiaohongshu-muistiinpano ja tallenna se kuvina, yhtenä HTML-tiedostona tai pitkänä kuvana."
+    ],
+    "s2": [
+      "Yksi painike sivulla",
+      "Napsauta sitä tai paina Alt+Shift+D. Sen valikosta valitset, mitä se tallentaa: kuvat, HTML tai pitkä kuva."
+    ],
+    "s3": [
+      "Jaa pitkänä kuvana",
+      "Koko julkaisu, teksti ja kuvat, yhtenä pitkänä kuvana. Lähetä se mihin tahansa chattiin; se aukeaa jokaisella puhelimella."
+    ],
+    "s4": [
+      "Valitse juuri haluamasi kuvat",
+      "Esikatsele jokainen kuva ja poista valinta muista. Tiedostot numeroidaan lukujärjestyksessä ja nimetään tekijän ja päivämäärän mukaan."
+    ],
+    "s5": [
+      "WeChat ja Xiaohongshu yksityisesti",
+      "Kaikki tallentuu omalle tietokoneellesi."
+    ],
+    "trust": [
+      "Mitään ei lähetetä minnekään",
+      "Tiliä ei tarvita",
+      "Tiedostot toimivat offline"
+    ],
+    "promo": "Tallenna julkaisun kaikki kuvat yhdellä napsautuksella"
+  },
+  "fil": {
+    "s1": [
+      "Buong post sa isang click",
+      "Magbukas ng artikulo sa WeChat o tala sa Xiaohongshu at i-save ito bilang mga larawan, isang HTML file, o mahabang larawan."
+    ],
+    "s2": [
+      "Isang button sa page",
+      "I-click ito o pindutin ang Alt+Shift+D. Sa menu nito pinipili kung ano ang ise-save: mga larawan, HTML, o mahabang larawan."
+    ],
+    "s3": [
+      "I-share bilang mahabang larawan",
+      "Ang buong post, teksto at mga larawan, sa iisang mahabang larawan. Ipadala sa kahit anong chat; bumubukas ito sa bawat telepono."
+    ],
+    "s4": [
+      "Piliin ang eksaktong mga larawang gusto mo",
+      "I-preview ang bawat larawan at alisin ang tsek sa mga hindi mo kailangan. May numero ang mga file ayon sa pagkakasunod-sunod ng pagbasa at nakapangalan ayon sa may-akda at petsa."
+    ],
+    "s5": [
+      "WeChat at Xiaohongshu, pribado",
+      "Sa sarili mong computer naka-save ang lahat."
+    ],
+    "trust": [
+      "Walang ina-upload",
+      "Hindi kailangan ng account",
+      "Nabubuksan kahit offline"
+    ],
+    "promo": "I-save ang lahat ng larawan ng post sa isang click"
+  },
+  "fr": {
+    "s1": [
+      "Tout un post en un seul clic",
+      "Ouvrez un article WeChat ou une note Xiaohongshu et enregistrez tout en images, en un seul fichier HTML ou en image longue."
+    ],
+    "s2": [
+      "Un bouton sur la page",
+      "Cliquez dessus ou appuyez sur Alt+Shift+D. Son menu définit ce qu'il enregistre : images, HTML ou image longue."
+    ],
+    "s3": [
+      "Partagez-le en image longue",
+      "Tout le post, texte et images, en une seule image tout en hauteur. Envoyez-la dans n'importe quelle discussion ; elle s'ouvre sur tous les téléphones."
+    ],
+    "s4": [
+      "Choisissez exactement les images voulues",
+      "Prévisualisez chaque image et décochez celles dont vous ne voulez pas. Les fichiers sont numérotés dans l'ordre de lecture et nommés par auteur et date."
+    ],
+    "s5": [
+      "WeChat et Xiaohongshu, en privé",
+      "Tout est enregistré sur votre propre ordinateur."
+    ],
+    "trust": [
+      "Rien n'est envoyé en ligne",
+      "Aucun compte requis",
+      "Fichiers lisibles hors ligne"
+    ],
+    "promo": "Enregistrez toutes les images d'une publication en un clic"
+  },
+  "gu": {
+    "s1": [
+      "એક ક્લિકમાં આખી પોસ્ટ સાચવો",
+      "WeChat લેખ કે Xiaohongshu નોંધ ખોલો અને તેને છબીઓ, એક HTML ફાઇલ અથવા લાંબી છબી તરીકે સાચવો."
+    ],
+    "s2": [
+      "પેજ પર એક બટન",
+      "તેના પર ક્લિક કરો અથવા Alt+Shift+D દબાવો. તેના મેનૂમાં નક્કી કરો કે શું સાચવવું: છબીઓ, HTML અથવા લાંબી છબી."
+    ],
+    "s3": [
+      "લાંબી છબી તરીકે શેર કરો",
+      "આખી પોસ્ટ, લખાણ અને ચિત્રો, એક જ લાંબી છબીમાં. કોઈપણ ચેટમાં મોકલો; દરેક ફોન પર ખુલે છે."
+    ],
+    "s4": [
+      "તમને જોઈતી છબીઓ જ પસંદ કરો",
+      "દરેક છબીનું પૂર્વાવલોકન કરો અને જરૂર ન હોય તેની ટિક કાઢી નાખો. ફાઇલોને વાંચવાના ક્રમમાં નંબર અને લેખક તથા તારીખ મુજબ નામ મળે છે."
+    ],
+    "s5": [
+      "WeChat અને Xiaohongshu, ખાનગી રીતે",
+      "બધું તમારા પોતાના કમ્પ્યુટર પર જ સચવાય છે."
+    ],
+    "trust": [
+      "કંઈ અપલોડ થતું નથી",
+      "એકાઉન્ટની જરૂર નથી",
+      "ફાઇલો ઑફલાઇન ખુલે છે"
+    ],
+    "promo": "એક ક્લિકમાં પોસ્ટની બધી છબીઓ સાચવો"
+  },
+  "he": {
+    "s1": [
+      "שמרו פוסט שלם בלחיצה אחת",
+      "פתחו מאמר ב-WeChat או פתק ב-Xiaohongshu ושמרו אותו כתמונות, כקובץ HTML אחד או כתמונה ארוכה."
+    ],
+    "s2": [
+      "לחצן אחד בעמוד",
+      "לחצו עליו או הקישו Alt+Shift+D. בתפריט שלו בוחרים מה לשמור: תמונות, HTML או תמונה ארוכה."
+    ],
+    "s3": [
+      "שתפו כתמונה ארוכה",
+      "הפוסט כולו, טקסט ותמונות, בתמונה ארוכה אחת. שלחו אותה בכל צ'אט; היא נפתחת בכל טלפון."
+    ],
+    "s4": [
+      "בחרו בדיוק את התמונות שאתם רוצים",
+      "הציגו תצוגה מקדימה של כל תמונה ובטלו את הסימון של מה שלא צריך. הקבצים ממוספרים לפי סדר הקריאה ונקראים לפי המחבר והתאריך."
+    ],
+    "s5": [
+      "WeChat ו-Xiaohongshu, בפרטיות",
+      "הכול נשמר במחשב שלכם."
+    ],
+    "trust": [
+      "שום דבר לא מועלה",
+      "אין צורך בחשבון",
+      "הקבצים נפתחים גם בלי אינטרנט"
+    ],
+    "promo": "שמרו את כל תמונות הפוסט בלחיצה אחת"
+  },
+  "hi": {
+    "s1": [
+      "एक क्लिक में पूरी पोस्ट सहेजें",
+      "WeChat लेख या Xiaohongshu नोट खोलें और उसे छवियों, एक HTML फ़ाइल या लंबी छवि के रूप में सहेजें।"
+    ],
+    "s2": [
+      "पेज पर एक बटन",
+      "उस पर क्लिक करें या Alt+Shift+D दबाएं। उसके मेन्यू में तय करें कि क्या सहेजा जाए: छवियां, HTML या लंबी छवि।"
+    ],
+    "s3": [
+      "लंबी छवि के रूप में साझा करें",
+      "पूरी पोस्ट, टेक्स्ट और तस्वीरें, एक लंबी छवि में। इसे किसी भी चैट में भेजें; यह हर फ़ोन पर खुलती है।"
+    ],
+    "s4": [
+      "बस अपनी पसंद की छवियां चुनें",
+      "हर छवि का पूर्वावलोकन करें और जो न चाहिए उनका निशान हटाएं। फ़ाइलों पर पढ़ने के क्रम में नंबर होते हैं और नाम में लेखक व तारीख़ होती है।"
+    ],
+    "s5": [
+      "WeChat और Xiaohongshu, पूरी तरह निजी",
+      "सब कुछ आपके अपने कंप्यूटर पर सहेजा जाता है।"
+    ],
+    "trust": [
+      "कुछ भी अपलोड नहीं होता",
+      "किसी खाते की ज़रूरत नहीं",
+      "फ़ाइलें ऑफ़लाइन खुलती हैं"
+    ],
+    "promo": "एक क्लिक में पोस्ट की सभी छवियां सहेजें"
+  },
+  "hr": {
+    "s1": [
+      "Cijela objava jednim klikom",
+      "Otvorite WeChat članak ili Xiaohongshu bilješku i spremite sadržaj kao slike, jednu HTML datoteku ili dugu sliku."
+    ],
+    "s2": [
+      "Jedan gumb na stranici",
+      "Kliknite ga ili pritisnite Alt+Shift+D. U njegovu izborniku birate što sprema: slike, HTML ili dugu sliku."
+    ],
+    "s3": [
+      "Podijelite kao dugu sliku",
+      "Cijela objava, tekst i slike, u jednoj dugoj slici. Pošaljite je u bilo koji chat; otvara se na svakom telefonu."
+    ],
+    "s4": [
+      "Odaberite točno one slike koje želite",
+      "Pregledajte svaku sliku i poništite odabir onih koje ne trebate. Datoteke su numerirane redoslijedom čitanja i nazvane po autoru i datumu."
+    ],
+    "s5": [
+      "WeChat i Xiaohongshu, privatno",
+      "Sve se sprema na vaše vlastito računalo."
+    ],
+    "trust": [
+      "Ništa ne ide na internet",
+      "Bez korisničkog računa",
+      "Datoteke rade i izvan mreže"
+    ],
+    "promo": "Spremite sve slike objave jednim klikom"
+  },
+  "hu": {
+    "s1": [
+      "Teljes poszt egy kattintással",
+      "Nyiss meg egy WeChat-cikket vagy Xiaohongshu-jegyzetet, és mentsd képekként, egyetlen HTML-fájlként vagy hosszú képként."
+    ],
+    "s2": [
+      "Egy gomb az oldalon",
+      "Kattints rá, vagy nyomd meg az Alt+Shift+D billentyűt. A menüjében állítod be, mit mentsen: képeket, HTML-t vagy hosszú képet."
+    ],
+    "s3": [
+      "Oszd meg hosszú képként",
+      "Az egész poszt, szöveg és képek, egyetlen hosszú képen. Küldd el bármelyik chatben; minden telefonon megnyílik."
+    ],
+    "s4": [
+      "Csak a kívánt képeket válaszd",
+      "Nézd meg előnézetben az összes képet, és vedd ki a pipát a feleslegesekről. A fájlok olvasási sorrendben számozva, szerző és dátum szerint elnevezve mentődnek."
+    ],
+    "s5": [
+      "WeChat és Xiaohongshu, bizalmasan",
+      "Minden a saját gépedre mentődik."
+    ],
+    "trust": [
+      "Semmi sem töltődik fel",
+      "Nem kell fiók",
+      "Fájlok offline is nyithatók"
+    ],
+    "promo": "Mentsd el a poszt összes képét egy kattintással"
+  },
+  "id": {
+    "s1": [
+      "Seluruh postingan, satu klik",
+      "Buka artikel WeChat atau catatan Xiaohongshu, lalu simpan sebagai gambar, satu file HTML, atau gambar panjang."
+    ],
+    "s2": [
+      "Satu tombol di halaman",
+      "Klik atau tekan Alt+Shift+D. Menunya menentukan apa yang disimpan: gambar, HTML, atau gambar panjang."
+    ],
+    "s3": [
+      "Bagikan jadi gambar panjang",
+      "Seluruh postingan, teks dan gambar, dalam satu gambar panjang. Kirim ke chat mana pun; bisa dibuka di semua ponsel."
+    ],
+    "s4": [
+      "Pilih persis gambar yang Anda mau",
+      "Pratinjau setiap gambar dan hapus centang yang tidak perlu. File diberi nomor sesuai urutan baca dan dinamai menurut penulis dan tanggal."
+    ],
+    "s5": [
+      "WeChat dan Xiaohongshu, tetap privat",
+      "Semua tersimpan di komputer Anda sendiri."
+    ],
+    "trust": [
+      "Tidak ada yang diunggah",
+      "Tidak perlu akun",
+      "File bisa dibuka offline"
+    ],
+    "promo": "Simpan semua gambar postingan dalam satu klik"
+  },
+  "it": {
+    "s1": [
+      "Un post intero in un clic",
+      "Apri un articolo WeChat o una nota Xiaohongshu e salva tutto come immagini, un solo file HTML o un'immagine lunga."
+    ],
+    "s2": [
+      "Un pulsante nella pagina",
+      "Fai clic o premi Alt+Shift+D. Dal suo menu scegli cosa salvare: immagini, HTML o un'immagine lunga."
+    ],
+    "s3": [
+      "Condividi un'immagine lunga",
+      "Tutto il post, testo e immagini, in un'unica immagine lunga. Inviala in qualsiasi chat; si apre su ogni telefono."
+    ],
+    "s4": [
+      "Scegli solo le immagini che vuoi",
+      "Visualizza l'anteprima di ogni immagine e deseleziona quelle che non servono. I file sono numerati in ordine di lettura e nominati per autore e data."
+    ],
+    "s5": [
+      "WeChat e Xiaohongshu, in privato",
+      "Tutto viene salvato sul tuo computer."
+    ],
+    "trust": [
+      "Nessun caricamento online",
+      "Nessun account richiesto",
+      "File consultabili offline"
+    ],
+    "promo": "Salva tutte le immagini di un post con un clic"
+  },
+  "ja": {
+    "s1": [
+      "投稿をまるごとワンクリック保存",
+      "WeChatの記事や小紅書のノートを開いて、画像、HTMLファイル1つ、長い画像のどれかで保存できます。"
+    ],
+    "s2": [
+      "ページ上のボタン1つで",
+      "クリックするか Alt+Shift+D を押すだけ。メニューで保存するもの（画像・HTML・長い画像）を選べます。"
+    ],
+    "s3": [
+      "長い画像で共有",
+      "テキストも写真も、投稿全体を縦に長い1枚の画像に。どのチャットにも送れて、どのスマホでも開けます。"
+    ],
+    "s4": [
+      "欲しい画像だけを選べる",
+      "すべての画像をプレビューし、不要なもののチェックを外します。ファイルは読む順に番号が付き、作者と日付で名前が付きます。"
+    ],
+    "s5": [
+      "WeChatと小紅書、プライバシーも安心",
+      "すべて自分のパソコンに保存されます。"
+    ],
+    "trust": [
+      "何もアップロードしない",
+      "アカウント不要",
+      "オフラインでも開ける"
+    ],
+    "promo": "投稿の全画像をワンクリックで保存"
+  },
+  "kn": {
+    "s1": [
+      "ಒಂದೇ ಕ್ಲಿಕ್‌ನಲ್ಲಿ ಪೂರ್ಣ ಪೋಸ್ಟ್ ಉಳಿಸಿ",
+      "WeChat ಲೇಖನ ಅಥವಾ Xiaohongshu ಟಿಪ್ಪಣಿಯನ್ನು ತೆರೆಯಿರಿ, ನಂತರ ಅದನ್ನು ಚಿತ್ರಗಳಾಗಿ, ಒಂದೇ HTML ಫೈಲ್ ಆಗಿ ಅಥವಾ ಉದ್ದ ಚಿತ್ರವಾಗಿ ಉಳಿಸಿ."
+    ],
+    "s2": [
+      "ಪುಟದಲ್ಲಿ ಒಂದು ಬಟನ್",
+      "ಅದನ್ನು ಕ್ಲಿಕ್ ಮಾಡಿ ಅಥವಾ Alt+Shift+D ಒತ್ತಿ. ಏನು ಉಳಿಸಬೇಕೆಂದು ಅದರ ಮೆನುವಿನಲ್ಲಿ ಆರಿಸಿ: ಚಿತ್ರಗಳು, HTML ಅಥವಾ ಉದ್ದ ಚಿತ್ರ."
+    ],
+    "s3": [
+      "ಉದ್ದ ಚಿತ್ರವಾಗಿ ಹಂಚಿಕೊಳ್ಳಿ",
+      "ಪಠ್ಯ ಮತ್ತು ಚಿತ್ರಗಳು ಸೇರಿ ಇಡೀ ಪೋಸ್ಟ್ ಒಂದೇ ಉದ್ದ ಚಿತ್ರದಲ್ಲಿ. ಯಾವುದೇ ಚಾಟ್‌ಗೆ ಕಳುಹಿಸಿ; ಪ್ರತಿ ಫೋನ್‌ನಲ್ಲೂ ತೆರೆಯುತ್ತದೆ."
+    ],
+    "s4": [
+      "ನಿಮಗೆ ಬೇಕಾದ ಚಿತ್ರಗಳನ್ನು ಮಾತ್ರ ಆರಿಸಿ",
+      "ಪ್ರತಿ ಚಿತ್ರದ ಪೂರ್ವವೀಕ್ಷಣೆ ನೋಡಿ, ಬೇಡವಾದವುಗಳ ಟಿಕ್ ತೆಗೆಯಿರಿ. ಫೈಲ್‌ಗಳಿಗೆ ಓದುವ ಕ್ರಮದಲ್ಲಿ ಸಂಖ್ಯೆ ಮತ್ತು ಲೇಖಕ ಹಾಗೂ ದಿನಾಂಕದ ಹೆಸರು ಸಿಗುತ್ತದೆ."
+    ],
+    "s5": [
+      "WeChat, Xiaohongshu ಖಾಸಗಿಯಾಗಿ",
+      "ಎಲ್ಲವೂ ನಿಮ್ಮದೇ ಕಂಪ್ಯೂಟರ್‌ನಲ್ಲಿ ಉಳಿಯುತ್ತದೆ."
+    ],
+    "trust": [
+      "ಏನನ್ನೂ ಅಪ್‌ಲೋಡ್ ಮಾಡುವುದಿಲ್ಲ",
+      "ಖಾತೆ ಅಗತ್ಯವಿಲ್ಲ",
+      "ಫೈಲ್‌ಗಳು ಆಫ್‌ಲೈನ್‌ನಲ್ಲಿ ತೆರೆಯುತ್ತವೆ"
+    ],
+    "promo": "ಒಂದೇ ಕ್ಲಿಕ್‌ನಲ್ಲಿ ಪೋಸ್ಟ್‌ನ ಎಲ್ಲಾ ಚಿತ್ರಗಳನ್ನು ಉಳಿಸಿ"
+  },
+  "ko": {
+    "s1": [
+      "게시물 전체를 한 번에 저장",
+      "WeChat 글이나 Xiaohongshu 노트를 열고 이미지, HTML 파일 하나, 긴 이미지 중 하나로 저장하세요."
+    ],
+    "s2": [
+      "페이지의 버튼 하나로",
+      "클릭하거나 Alt+Shift+D를 누르세요. 메뉴에서 이미지, HTML, 긴 이미지 중 무엇을 저장할지 고릅니다."
+    ],
+    "s3": [
+      "긴 이미지로 공유",
+      "텍스트와 사진을 포함한 게시물 전체를 세로로 긴 이미지 한 장으로. 어떤 채팅에 보내도 모든 휴대폰에서 열립니다."
+    ],
+    "s4": [
+      "원하는 이미지만 골라 저장",
+      "모든 이미지를 미리 보고 필요 없는 것은 체크 해제하세요. 파일에는 읽는 순서대로 번호가 붙고, 작성자와 날짜로 이름이 지정됩니다."
+    ],
+    "s5": [
+      "WeChat과 Xiaohongshu, 비공개로 안전하게",
+      "모든 파일은 내 컴퓨터에만 저장됩니다."
+    ],
+    "trust": [
+      "아무것도 업로드하지 않음",
+      "계정 필요 없음",
+      "파일은 오프라인에서도 열림"
+    ],
+    "promo": "게시물의 모든 이미지를 한 번에 저장"
+  },
+  "lt": {
+    "s1": [
+      "Visas įrašas vienu spustelėjimu",
+      "Atidarykite „WeChat“ straipsnį arba „Xiaohongshu“ pastabą ir išsaugokite turinį kaip vaizdus, vieną HTML failą arba ilgą vaizdą."
+    ],
+    "s2": [
+      "Vienas mygtukas puslapyje",
+      "Spustelėkite jį arba paspauskite Alt+Shift+D. Jo meniu nustato, ką išsaugoti: vaizdus, HTML arba ilgą vaizdą."
+    ],
+    "s3": [
+      "Bendrinkite kaip ilgą vaizdą",
+      "Visas įrašas, tekstas ir nuotraukos, viename ilgame vaizde. Siųskite į bet kurį pokalbį; jis atsidaro bet kuriame telefone."
+    ],
+    "s4": [
+      "Pasirinkite tik norimus vaizdus",
+      "Peržiūrėkite kiekvieną vaizdą ir nuimkite žymes nuo nereikalingų. Failai sunumeruojami skaitymo tvarka ir pavadinami pagal autorių ir datą."
+    ],
+    "s5": [
+      "„WeChat“ ir „Xiaohongshu“ privačiai",
+      "Viskas išsaugoma jūsų pačių kompiuteryje."
+    ],
+    "trust": [
+      "Niekas neįkeliama",
+      "Paskyros nereikia",
+      "Failai atsidaro be interneto"
+    ],
+    "promo": "Išsaugokite visus įrašo vaizdus vienu spustelėjimu"
+  },
+  "lv": {
+    "s1": [
+      "Viss ieraksts ar vienu klikšķi",
+      "Atveriet WeChat rakstu vai Xiaohongshu piezīmi un saglabājiet to kā attēlus, vienu HTML failu vai garu attēlu."
+    ],
+    "s2": [
+      "Viena poga lapā",
+      "Noklikšķiniet uz tās vai nospiediet Alt+Shift+D. Tās izvēlnē nosakāt, ko saglabāt: attēlus, HTML vai garu attēlu."
+    ],
+    "s3": [
+      "Kopīgojiet kā garu attēlu",
+      "Viss ieraksts, teksts un attēli, vienā garā attēlā. Sūtiet to jebkurā tērzēšanā; tas atveras jebkurā tālrunī."
+    ],
+    "s4": [
+      "Izvēlieties tieši vajadzīgos attēlus",
+      "Priekšskatiet katru attēlu un noņemiet atzīmes nevajadzīgajiem. Faili tiek numurēti lasīšanas secībā un nosaukti pēc autora un datuma."
+    ],
+    "s5": [
+      "WeChat un Xiaohongshu privāti",
+      "Viss tiek saglabāts jūsu pašu datorā."
+    ],
+    "trust": [
+      "Nekas netiek augšupielādēts",
+      "Konts nav vajadzīgs",
+      "Faili atveras bezsaistē"
+    ],
+    "promo": "Saglabājiet visus ieraksta attēlus ar vienu klikšķi"
+  },
+  "ml": {
+    "s1": [
+      "ഒറ്റ ക്ലിക്കിൽ പോസ്റ്റ് മുഴുവൻ",
+      "WeChat ലേഖനമോ Xiaohongshu കുറിപ്പോ തുറന്ന് ചിത്രങ്ങളായോ ഒറ്റ HTML ഫയലായോ നീളമുള്ള ചിത്രമായോ സേവ് ചെയ്യുക."
+    ],
+    "s2": [
+      "പേജിൽ ഒരു ബട്ടൺ",
+      "അതിൽ ക്ലിക്ക് ചെയ്യുക അല്ലെങ്കിൽ Alt+Shift+D അമർത്തുക. എന്ത് സേവ് ചെയ്യണമെന്ന് അതിന്റെ മെനുവിൽ തീരുമാനിക്കാം: ചിത്രങ്ങൾ, HTML അല്ലെങ്കിൽ നീളമുള്ള ചിത്രം."
+    ],
+    "s3": [
+      "നീളമുള്ള ചിത്രമായി പങ്കിടൂ",
+      "ടെക്സ്റ്റും ചിത്രങ്ങളും ഉൾപ്പെടെ പോസ്റ്റ് മുഴുവൻ ഒരൊറ്റ നീളമുള്ള ചിത്രത്തിൽ. ഏത് ചാറ്റിലേക്കും അയയ്ക്കാം; എല്ലാ ഫോണിലും തുറക്കും."
+    ],
+    "s4": [
+      "വേണ്ട ചിത്രങ്ങൾ മാത്രം തിരഞ്ഞെടുക്കുക",
+      "ഓരോ ചിത്രവും പ്രിവ്യൂ ചെയ്ത് വേണ്ടാത്തവയുടെ ടിക്ക് മാറ്റുക. ഫയലുകൾക്ക് വായനാക്രമത്തിൽ നമ്പറും രചയിതാവിന്റെയും തീയതിയുടെയും പേരും ലഭിക്കും."
+    ],
+    "s5": [
+      "WeChat, Xiaohongshu, സ്വകാര്യമായി",
+      "എല്ലാം നിങ്ങളുടെ സ്വന്തം കമ്പ്യൂട്ടറിലാണ് സേവ് ചെയ്യുന്നത്."
+    ],
+    "trust": [
+      "ഒന്നും അപ്‌ലോഡ് ചെയ്യുന്നില്ല",
+      "അക്കൗണ്ട് ആവശ്യമില്ല",
+      "ഫയലുകൾ ഓഫ്‌ലൈനായി തുറക്കാം"
+    ],
+    "promo": "ഒറ്റ ക്ലിക്കിൽ പോസ്റ്റിലെ എല്ലാ ചിത്രങ്ങളും സേവ് ചെയ്യുക"
+  },
+  "mr": {
+    "s1": [
+      "एका क्लिकमध्ये पूर्ण पोस्ट सेव्ह करा",
+      "WeChat लेख किंवा Xiaohongshu नोट उघडा आणि प्रतिमा, एकच HTML फाइल किंवा लांब प्रतिमा म्हणून सेव्ह करा."
+    ],
+    "s2": [
+      "पेजवर एकच बटण",
+      "त्यावर क्लिक करा किंवा Alt+Shift+D दाबा. काय सेव्ह करायचे ते त्याच्या मेनूमध्ये ठरवा: प्रतिमा, HTML किंवा लांब प्रतिमा."
+    ],
+    "s3": [
+      "लांब प्रतिमा म्हणून शेअर करा",
+      "मजकूर आणि चित्रांसह संपूर्ण पोस्ट एकाच लांब प्रतिमेत. कोणत्याही चॅटमध्ये पाठवा; प्रत्येक फोनवर उघडते."
+    ],
+    "s4": [
+      "हव्या त्याच प्रतिमा निवडा",
+      "प्रत्येक प्रतिमेचे पूर्वावलोकन करा आणि नको असलेल्यांवरील खूण काढा. फाइल्सना वाचनाच्या क्रमाने क्रमांक आणि लेखक व तारखेनुसार नावे मिळतात."
+    ],
+    "s5": [
+      "WeChat आणि Xiaohongshu, खाजगी",
+      "सर्व काही तुमच्या स्वतःच्या संगणकावर सेव्ह होते."
+    ],
+    "trust": [
+      "काहीही अपलोड होत नाही",
+      "खात्याची गरज नाही",
+      "फाइल्स ऑफलाइन उघडतात"
+    ],
+    "promo": "एका क्लिकमध्ये पोस्टमधील सर्व प्रतिमा जतन करा"
+  },
+  "ms": {
+    "s1": [
+      "Seluruh siaran, satu klik",
+      "Buka artikel WeChat atau nota Xiaohongshu dan simpan sebagai imej, satu fail HTML atau imej panjang."
+    ],
+    "s2": [
+      "Satu butang pada halaman",
+      "Klik butang itu atau tekan Alt+Shift+D. Menunya menetapkan apa yang disimpan: imej, HTML atau imej panjang."
+    ],
+    "s3": [
+      "Kongsi sebagai imej panjang",
+      "Seluruh siaran, teks dan gambar, dalam satu imej panjang. Hantar ke mana-mana sembang; ia dibuka pada setiap telefon."
+    ],
+    "s4": [
+      "Pilih imej yang anda mahu sahaja",
+      "Pratonton setiap imej dan nyahtanda yang tidak diperlukan. Fail dinomborkan mengikut susunan bacaan dan dinamakan mengikut pengarang dan tarikh."
+    ],
+    "s5": [
+      "WeChat dan Xiaohongshu, kekal peribadi",
+      "Semuanya disimpan dalam komputer anda sendiri."
+    ],
+    "trust": [
+      "Tiada apa-apa dimuat naik",
+      "Tiada akaun diperlukan",
+      "Fail dibuka tanpa internet"
+    ],
+    "promo": "Simpan semua imej siaran dengan satu klik"
+  },
+  "nl": {
+    "s1": [
+      "Een hele post in één klik",
+      "Open een WeChat-artikel of Xiaohongshu-notitie en sla die op als afbeeldingen, één HTML-bestand of een lange afbeelding."
+    ],
+    "s2": [
+      "Eén knop op de pagina",
+      "Klik erop of druk op Alt+Shift+D. In het menu kies je wat er wordt opgeslagen: afbeeldingen, HTML of een lange afbeelding."
+    ],
+    "s3": [
+      "Deel als lange afbeelding",
+      "De hele post, tekst en foto's, als één lange afbeelding. Stuur hem in elke chat; hij opent op elke telefoon."
+    ],
+    "s4": [
+      "Kies precies de afbeeldingen die je wilt",
+      "Bekijk elke afbeelding vooraf en vink de rest uit. Bestanden worden genummerd in leesvolgorde en benoemd naar auteur en datum."
+    ],
+    "s5": [
+      "WeChat en Xiaohongshu, privé",
+      "Alles wordt op je eigen computer opgeslagen."
+    ],
+    "trust": [
+      "Er wordt niets geüpload",
+      "Geen account nodig",
+      "Bestanden openen ook offline"
+    ],
+    "promo": "Sla alle afbeeldingen van een post op met één klik"
+  },
+  "no": {
+    "s1": [
+      "Hele innlegget med ett klikk",
+      "Åpne en WeChat-artikkel eller et Xiaohongshu-notat, og lagre det som bilder, én HTML-fil eller et langt bilde."
+    ],
+    "s2": [
+      "Én knapp på siden",
+      "Klikk på den eller trykk Alt+Shift+D. Menyen bestemmer hva den lagrer: bilder, HTML eller et langt bilde."
+    ],
+    "s3": [
+      "Del som et langt bilde",
+      "Hele innlegget, tekst og bilder, i ett langt bilde. Send det i en hvilken som helst chat; det åpnes på alle telefoner."
+    ],
+    "s4": [
+      "Velg nøyaktig de bildene du vil ha",
+      "Forhåndsvis hvert bilde og fjern haken for resten. Filene nummereres i leserekkefølge og navngis etter forfatter og dato."
+    ],
+    "s5": [
+      "WeChat og Xiaohongshu, helt privat",
+      "Alt lagres på din egen datamaskin."
+    ],
+    "trust": [
+      "Ingenting lastes opp",
+      "Ingen konto nødvendig",
+      "Filene åpnes uten nett"
+    ],
+    "promo": "Lagre alle bildene i et innlegg med ett klikk"
+  },
+  "pl": {
+    "s1": [
+      "Cały wpis jednym kliknięciem",
+      "Otwórz artykuł WeChat lub notatkę Xiaohongshu i zapisz całość jako obrazy, jeden plik HTML lub długi obraz."
+    ],
+    "s2": [
+      "Jeden przycisk na stronie",
+      "Kliknij go lub naciśnij Alt+Shift+D. W jego menu wybierasz, co ma zapisywać: obrazy, HTML lub długi obraz."
+    ],
+    "s3": [
+      "Udostępnij jako długi obraz",
+      "Cały wpis, tekst i zdjęcia, na jednym długim obrazie. Wyślij go na dowolny czat; otworzy się na każdym telefonie."
+    ],
+    "s4": [
+      "Wybierz dokładnie te obrazy, które chcesz",
+      "Obejrzyj podgląd każdego obrazu i odznacz niepotrzebne. Pliki są numerowane w kolejności czytania i nazwane według autora i daty."
+    ],
+    "s5": [
+      "WeChat i Xiaohongshu, prywatnie",
+      "Wszystko zapisuje się na Twoim własnym komputerze."
+    ],
+    "trust": [
+      "Nic nie jest wysyłane",
+      "Bez zakładania konta",
+      "Pliki działają offline"
+    ],
+    "promo": "Zapisz wszystkie obrazy wpisu jednym kliknięciem"
+  },
+  "pt_BR": {
+    "s1": [
+      "O post inteiro em um clique",
+      "Abra um artigo do WeChat ou uma nota do Xiaohongshu e salve como imagens, um só arquivo HTML ou uma imagem longa."
+    ],
+    "s2": [
+      "Um botão na página",
+      "Clique nele ou pressione Alt+Shift+D. O menu define o que ele salva: imagens, HTML ou uma imagem longa."
+    ],
+    "s3": [
+      "Compartilhe como imagem longa",
+      "O post inteiro, texto e fotos, em uma única imagem longa. Envie em qualquer chat; abre em qualquer celular."
+    ],
+    "s4": [
+      "Escolha exatamente as imagens que quiser",
+      "Visualize cada imagem e desmarque as que não quiser. Os arquivos são numerados na ordem de leitura e nomeados por autor e data."
+    ],
+    "s5": [
+      "WeChat e Xiaohongshu, com privacidade",
+      "Tudo fica salvo no seu próprio computador."
+    ],
+    "trust": [
+      "Nada vai para a internet",
+      "Não precisa de conta",
+      "Arquivos abrem sem internet"
+    ],
+    "promo": "Salve todas as imagens de uma publicação com um clique"
+  },
+  "pt_PT": {
+    "s1": [
+      "A publicação toda num clique",
+      "Abra um artigo do WeChat ou uma nota do Xiaohongshu e guarde tudo como imagens, um só ficheiro HTML ou uma imagem longa."
+    ],
+    "s2": [
+      "Um botão na página",
+      "Clique nele ou prima Alt+Shift+D. O menu define o que guarda: imagens, HTML ou uma imagem longa."
+    ],
+    "s3": [
+      "Partilhe como imagem longa",
+      "A publicação inteira, texto e fotografias, numa só imagem longa. Envie-a em qualquer conversa; abre em qualquer telemóvel."
+    ],
+    "s4": [
+      "Escolha exatamente as imagens que quer",
+      "Pré-visualize cada imagem e desmarque as que não quer. Os ficheiros são numerados pela ordem de leitura e nomeados por autor e data."
+    ],
+    "s5": [
+      "WeChat e Xiaohongshu, com privacidade",
+      "Tudo fica guardado no seu próprio computador."
+    ],
+    "trust": [
+      "Nada vai para a internet",
+      "Não precisa de conta",
+      "Ficheiros abrem sem internet"
+    ],
+    "promo": "Guarde todas as imagens de uma publicação com um clique"
+  },
+  "ro": {
+    "s1": [
+      "Toată postarea dintr-un clic",
+      "Deschide un articol WeChat sau o notă Xiaohongshu și salvează totul ca imagini, un singur fișier HTML sau o imagine lungă."
+    ],
+    "s2": [
+      "Un singur buton pe pagină",
+      "Fă clic pe el sau apasă Alt+Shift+D. Meniul lui stabilește ce salvează: imagini, HTML sau o imagine lungă."
+    ],
+    "s3": [
+      "Distribuie ca imagine lungă",
+      "Toată postarea, text și poze, într-o singură imagine lungă. Trimite-o în orice chat; se deschide pe orice telefon."
+    ],
+    "s4": [
+      "Alege exact imaginile dorite",
+      "Previzualizează fiecare imagine și debifează-le pe cele de care nu ai nevoie. Fișierele sunt numerotate în ordinea de citire și denumite după autor și dată."
+    ],
+    "s5": [
+      "WeChat și Xiaohongshu, în privat",
+      "Totul se salvează pe propriul tău computer."
+    ],
+    "trust": [
+      "Nimic nu este încărcat",
+      "Nu e nevoie de cont",
+      "Fișierele se deschid offline"
+    ],
+    "promo": "Salvează toate imaginile unei postări cu un clic"
+  },
+  "ru": {
+    "s1": [
+      "Весь пост одним щелчком",
+      "Откройте статью WeChat или заметку Xiaohongshu и сохраните её как изображения, один HTML-файл или длинное изображение."
+    ],
+    "s2": [
+      "Одна кнопка на странице",
+      "Нажмите на неё или на Alt+Shift+D. В меню кнопки выберите, что сохранять: изображения, HTML или длинное изображение."
+    ],
+    "s3": [
+      "Делитесь длинным изображением",
+      "Весь пост, текст и фото, в одном длинном изображении. Отправьте его в любой чат; оно откроется на любом телефоне."
+    ],
+    "s4": [
+      "Выбирайте только нужные изображения",
+      "Просмотрите каждое изображение и снимите галочки с ненужных. Файлы нумеруются в порядке чтения и называются по автору и дате."
+    ],
+    "s5": [
+      "WeChat и Xiaohongshu — приватно",
+      "Всё сохраняется на вашем собственном компьютере."
+    ],
+    "trust": [
+      "Ничего не загружается в сеть",
+      "Аккаунт не нужен",
+      "Файлы открываются офлайн"
+    ],
+    "promo": "Сохраните все изображения публикации одним щелчком"
+  },
+  "sk": {
+    "s1": [
+      "Celý príspevok jedným kliknutím",
+      "Otvorte článok na WeChat alebo poznámku na Xiaohongshu a uložte obsah ako obrázky, jeden súbor HTML alebo dlhý obrázok."
+    ],
+    "s2": [
+      "Jedno tlačidlo na stránke",
+      "Kliknite naň alebo stlačte Alt+Shift+D. V jeho ponuke zvolíte, čo uloží: obrázky, HTML alebo dlhý obrázok."
+    ],
+    "s3": [
+      "Zdieľajte ako dlhý obrázok",
+      "Celý príspevok, text aj obrázky, ako jeden dlhý obrázok. Pošlite ho do akéhokoľvek četu; otvorí sa na každom telefóne."
+    ],
+    "s4": [
+      "Vyberte presne tie obrázky, ktoré chcete",
+      "Pozrite si ukážku každého obrázka a zrušte začiarknutie nepotrebných. Súbory sú očíslované v poradí čítania a pomenované podľa autora a dátumu."
+    ],
+    "s5": [
+      "WeChat a Xiaohongshu v súkromí",
+      "Všetko sa ukladá do vášho vlastného počítača."
+    ],
+    "trust": [
+      "Nič sa nenahráva",
+      "Nie je potrebný účet",
+      "Súbory sa otvoria offline"
+    ],
+    "promo": "Uložte všetky obrázky príspevku jedným kliknutím"
+  },
+  "sl": {
+    "s1": [
+      "Celotna objava z enim klikom",
+      "Odprite članek WeChat ali zapis Xiaohongshu in ga shranite kot slike, eno datoteko HTML ali dolgo sliko."
+    ],
+    "s2": [
+      "En gumb na strani",
+      "Kliknite ga ali pritisnite Alt+Shift+D. V njegovem meniju izberete, kaj shrani: slike, HTML ali dolgo sliko."
+    ],
+    "s3": [
+      "Delite kot dolgo sliko",
+      "Celotna objava, besedilo in slike, v eni dolgi sliki. Pošljite jo v katerikoli klepet; odpre se na vsakem telefonu."
+    ],
+    "s4": [
+      "Izberite natanko tiste slike, ki jih želite",
+      "Predoglejte vsako sliko in odznačite nepotrebne. Datoteke so oštevilčene po vrstnem redu branja in poimenovane po avtorju in datumu."
+    ],
+    "s5": [
+      "WeChat in Xiaohongshu, zasebno",
+      "Vse se shrani na vaš lastni računalnik."
+    ],
+    "trust": [
+      "Nič se ne naloži na splet",
+      "Račun ni potreben",
+      "Datoteke delujejo brez mreže"
+    ],
+    "promo": "Shranite vse slike objave z enim klikom"
+  },
+  "sr": {
+    "s1": [
+      "Цела објава једним кликом",
+      "Отворите WeChat чланак или Xiaohongshu белешку и сачувајте садржај као слике, једну HTML датотеку или дугу слику."
+    ],
+    "s2": [
+      "Једно дугме на страници",
+      "Кликните на њега или притисните Alt+Shift+D. У његовом менију бирате шта чува: слике, HTML или дугу слику."
+    ],
+    "s3": [
+      "Поделите као дугу слику",
+      "Цела објава, текст и слике, у једној дугој слици. Пошаљите је у било који чет; отвара се на сваком телефону."
+    ],
+    "s4": [
+      "Изаберите тачно оне слике које желите",
+      "Прегледајте сваку слику и поништите избор непотребних. Датотеке су нумерисане редоследом читања и назване по аутору и датуму."
+    ],
+    "s5": [
+      "WeChat и Xiaohongshu, приватно",
+      "Све се чува на вашем рачунару."
+    ],
+    "trust": [
+      "Ништа се не отпрема",
+      "Налог није потребан",
+      "Датотеке раде и ван мреже"
+    ],
+    "promo": "Сачувајте све слике објаве једним кликом"
+  },
+  "sv": {
+    "s1": [
+      "Hela inlägget med ett klick",
+      "Öppna en WeChat-artikel eller en Xiaohongshu-anteckning och spara den som bilder, en HTML-fil eller en lång bild."
+    ],
+    "s2": [
+      "En knapp på sidan",
+      "Klicka på den eller tryck på Alt+Shift+D. I menyn väljer du vad den sparar: bilder, HTML eller en lång bild."
+    ],
+    "s3": [
+      "Dela som en lång bild",
+      "Hela inlägget, text och bilder, i en enda lång bild. Skicka den i valfri chatt; den öppnas i alla telefoner."
+    ],
+    "s4": [
+      "Välj exakt de bilder du vill ha",
+      "Förhandsgranska varje bild och avmarkera resten. Filerna numreras i läsordning och namnges efter författare och datum."
+    ],
+    "s5": [
+      "WeChat och Xiaohongshu, helt privat",
+      "Allt sparas på din egen dator."
+    ],
+    "trust": [
+      "Inget laddas upp",
+      "Inget konto behövs",
+      "Filerna öppnas offline"
+    ],
+    "promo": "Spara alla bilder i ett inlägg med ett klick"
+  },
+  "sw": {
+    "s1": [
+      "Chapisho zima kwa mbofyo mmoja",
+      "Fungua makala ya WeChat au dokezo la Xiaohongshu, kisha hifadhi kama picha, faili moja ya HTML au picha ndefu."
+    ],
+    "s2": [
+      "Kitufe kimoja ukurasani",
+      "Kibofye au bonyeza Alt+Shift+D. Menyu yake huchagua kinachohifadhiwa: picha, HTML au picha ndefu."
+    ],
+    "s3": [
+      "Shiriki kama picha ndefu",
+      "Chapisho zima, maandishi na picha, katika picha moja ndefu. Itume kwenye gumzo lolote; hufunguka kwenye kila simu."
+    ],
+    "s4": [
+      "Chagua picha unazotaka tu",
+      "Hakiki kila picha na uondoe tiki kwenye usizohitaji. Faili hupewa namba kwa mpangilio wa kusoma na majina kwa mwandishi na tarehe."
+    ],
+    "s5": [
+      "WeChat na Xiaohongshu, kwa faragha",
+      "Kila kitu huhifadhiwa kwenye kompyuta yako mwenyewe."
+    ],
+    "trust": [
+      "Hakuna kinachopakiwa",
+      "Huhitaji akaunti",
+      "Faili hufunguka bila mtandao"
+    ],
+    "promo": "Hifadhi picha zote za chapisho kwa mbofyo mmoja"
+  },
+  "ta": {
+    "s1": [
+      "ஒரே கிளிக்கில் முழு இடுகையும்",
+      "WeChat கட்டுரை அல்லது Xiaohongshu குறிப்பைத் திறந்து, படங்களாக, ஒரே HTML கோப்பாக அல்லது நீண்ட படமாகச் சேமியுங்கள்."
+    ],
+    "s2": [
+      "பக்கத்தில் ஒரே பொத்தான்",
+      "அதைக் கிளிக் செய்யுங்கள் அல்லது Alt+Shift+D அழுத்துங்கள். எதைச் சேமிக்க வேண்டும் என்பதை அதன் மெனுவில் அமைக்கலாம்: படங்கள், HTML அல்லது நீண்ட படம்."
+    ],
+    "s3": [
+      "நீண்ட படமாகப் பகிருங்கள்",
+      "உரையும் படங்களும் உட்பட முழு இடுகையும் ஒரே நீண்ட படமாக. எந்த அரட்டைக்கும் அனுப்பலாம்; எல்லா ஃபோனிலும் திறக்கும்."
+    ],
+    "s4": [
+      "தேவையான படங்களை மட்டும் தேர்ந்தெடுங்கள்",
+      "ஒவ்வொரு படத்தையும் முன்னோட்டம் பார்த்து, தேவையற்றவற்றின் தேர்வை நீக்குங்கள். கோப்புகள் படிக்கும் வரிசையில் எண்ணிடப்பட்டு, ஆசிரியர், தேதி கொண்டு பெயரிடப்படும்."
+    ],
+    "s5": [
+      "WeChat, Xiaohongshu தனிப்பட்டதாக",
+      "அனைத்தும் உங்கள் சொந்தக் கணினியிலேயே சேமிக்கப்படும்."
+    ],
+    "trust": [
+      "எதுவும் பதிவேற்றப்படாது",
+      "கணக்கு தேவையில்லை",
+      "கோப்புகள் ஆஃப்லைனில் திறக்கும்"
+    ],
+    "promo": "ஒரே கிளிக்கில் இடுகையின் அனைத்துப் படங்களையும் சேமியுங்கள்"
+  },
+  "te": {
+    "s1": [
+      "ఒక్క క్లిక్‌తో పూర్తి పోస్ట్ సేవ్ చేయండి",
+      "WeChat వ్యాసం లేదా Xiaohongshu నోట్‌ను తెరిచి, చిత్రాలుగా, ఒకే HTML ఫైల్‌గా లేదా పొడవైన చిత్రంగా సేవ్ చేయండి."
+    ],
+    "s2": [
+      "పేజీలో ఒకే బటన్",
+      "దానిపై క్లిక్ చేయండి లేదా Alt+Shift+D నొక్కండి. ఏమి సేవ్ చేయాలో దాని మెనూలో ఎంచుకోండి: చిత్రాలు, HTML లేదా పొడవైన చిత్రం."
+    ],
+    "s3": [
+      "పొడవైన చిత్రంగా షేర్ చేయండి",
+      "టెక్స్ట్, చిత్రాలతో సహా మొత్తం పోస్ట్ ఒకే పొడవైన చిత్రంగా. ఏ చాట్‌లోనైనా పంపండి; ప్రతి ఫోన్‌లోనూ తెరుచుకుంటుంది."
+    ],
+    "s4": [
+      "మీకు కావలసిన చిత్రాలను మాత్రమే ఎంచుకోండి",
+      "ప్రతి చిత్రాన్ని ప్రివ్యూ చేసి, అవసరం లేనివాటి టిక్ తీసివేయండి. ఫైల్‌లకు చదివే క్రమంలో నంబర్లు, రచయిత, తేదీతో పేర్లు వస్తాయి."
+    ],
+    "s5": [
+      "WeChat, Xiaohongshu, గోప్యంగా",
+      "అంతా మీ సొంత కంప్యూటర్‌లోనే సేవ్ అవుతుంది."
+    ],
+    "trust": [
+      "ఏదీ అప్‌లోడ్ కాదు",
+      "ఖాతా అవసరం లేదు",
+      "ఫైల్‌లు ఆఫ్‌లైన్‌లో తెరుచుకుంటాయి"
+    ],
+    "promo": "ఒక్క క్లిక్‌తో పోస్ట్‌లోని అన్ని చిత్రాలను సేవ్ చేయండి"
+  },
+  "th": {
+    "s1": [
+      "บันทึกทั้งโพสต์ในคลิกเดียว",
+      "เปิดบทความ WeChat หรือโน้ต Xiaohongshu แล้วบันทึกเป็นรูปภาพ ไฟล์ HTML ไฟล์เดียว หรือภาพยาว"
+    ],
+    "s2": [
+      "ปุ่มเดียวบนหน้าเว็บ",
+      "คลิกปุ่มหรือกด Alt+Shift+D แล้วเลือกในเมนูว่าจะบันทึกเป็นรูปภาพ HTML หรือภาพยาว"
+    ],
+    "s3": [
+      "แชร์เป็นภาพยาว",
+      "ทั้งโพสต์ ทั้งข้อความและรูป รวมเป็นภาพยาวภาพเดียว ส่งในแชตไหนก็ได้ เปิดได้บนมือถือทุกเครื่อง"
+    ],
+    "s4": [
+      "เลือกเฉพาะรูปที่ต้องการ",
+      "ดูตัวอย่างทุกรูป แล้วเอาเครื่องหมายถูกออกจากรูปที่ไม่ต้องการ ไฟล์จะมีเลขลำดับตามการอ่าน และตั้งชื่อตามผู้เขียนและวันที่"
+    ],
+    "s5": [
+      "WeChat และ Xiaohongshu อย่างเป็นส่วนตัว",
+      "ทุกอย่างบันทึกไว้ในคอมพิวเตอร์ของคุณเอง"
+    ],
+    "trust": [
+      "ไม่อัปโหลดสิ่งใด",
+      "ไม่ต้องมีบัญชี",
+      "เปิดไฟล์ได้แม้ออฟไลน์"
+    ],
+    "promo": "บันทึกรูปทั้งหมดของโพสต์ในคลิกเดียว"
+  },
+  "tr": {
+    "s1": [
+      "Gönderinin tamamı tek tıkla",
+      "Bir WeChat makalesini veya Xiaohongshu notunu açın ve görseller, tek bir HTML dosyası ya da uzun görsel olarak kaydedin."
+    ],
+    "s2": [
+      "Sayfada tek bir düğme",
+      "Tıklayın veya Alt+Shift+D tuşlarına basın. Menüsünden neyin kaydedileceğini seçin: görseller, HTML ya da uzun görsel."
+    ],
+    "s3": [
+      "Uzun görsel olarak paylaşın",
+      "Gönderinin tamamı, metin ve resimlerle, tek bir uzun görselde. Herhangi bir sohbete gönderin; her telefonda açılır."
+    ],
+    "s4": [
+      "Yalnızca istediğiniz görselleri seçin",
+      "Her görseli önizleyin ve gerekmeyenlerin işaretini kaldırın. Dosyalar okuma sırasıyla numaralanır, yazar ve tarihle adlandırılır."
+    ],
+    "s5": [
+      "WeChat ve Xiaohongshu, gizli kalır",
+      "Her şey kendi bilgisayarınıza kaydedilir."
+    ],
+    "trust": [
+      "Hiçbir şey yüklenmez",
+      "Hesap gerekmez",
+      "Dosyalar çevrimdışı açılır"
+    ],
+    "promo": "Bir gönderinin tüm görsellerini tek tıkla kaydedin"
+  },
+  "uk": {
+    "s1": [
+      "Увесь допис одним кліком",
+      "Відкрийте статтю WeChat або нотатку Xiaohongshu і збережіть її як зображення, один HTML-файл або довге зображення."
+    ],
+    "s2": [
+      "Одна кнопка на сторінці",
+      "Натисніть її або Alt+Shift+D. У меню кнопки виберіть, що зберігати: зображення, HTML або довге зображення."
+    ],
+    "s3": [
+      "Діліться довгим зображенням",
+      "Увесь допис, текст і фото, в одному довгому зображенні. Надішліть його в будь-який чат; воно відкриється на будь-якому телефоні."
+    ],
+    "s4": [
+      "Оберіть лише потрібні зображення",
+      "Перегляньте кожне зображення і зніміть позначки з непотрібних. Файли пронумеровано в порядку читання й названо за автором і датою."
+    ],
+    "s5": [
+      "WeChat і Xiaohongshu — приватно",
+      "Усе зберігається на вашому власному комп’ютері."
+    ],
+    "trust": [
+      "Нічого не вивантажується",
+      "Акаунт не потрібен",
+      "Файли відкриваються офлайн"
+    ],
+    "promo": "Збережіть усі зображення публікації одним кліком"
+  },
+  "vi": {
+    "s1": [
+      "Lưu trọn bài chỉ một cú nhấp",
+      "Mở bài viết WeChat hoặc ghi chú Xiaohongshu rồi lưu thành ảnh, một tệp HTML hoặc ảnh dài."
+    ],
+    "s2": [
+      "Một nút ngay trên trang",
+      "Nhấp vào nút hoặc nhấn Alt+Shift+D. Trong menu của nút, chọn lưu ảnh, HTML hay ảnh dài."
+    ],
+    "s3": [
+      "Chia sẻ dưới dạng ảnh dài",
+      "Cả bài đăng, chữ và hình, trong một tấm ảnh dài duy nhất. Gửi vào bất kỳ cuộc trò chuyện nào; điện thoại nào cũng mở được."
+    ],
+    "s4": [
+      "Chọn đúng những ảnh bạn muốn",
+      "Xem trước từng ảnh và bỏ chọn ảnh không cần. Tệp được đánh số theo thứ tự đọc và đặt tên theo tác giả và ngày."
+    ],
+    "s5": [
+      "WeChat và Xiaohongshu, riêng tư",
+      "Mọi thứ được lưu trên máy tính của chính bạn."
+    ],
+    "trust": [
+      "Không tải lên bất cứ thứ gì",
+      "Không cần tài khoản",
+      "Tệp mở được khi ngoại tuyến"
+    ],
+    "promo": "Lưu mọi ảnh trong bài đăng chỉ với một cú nhấp"
+  },
+  "zh_CN": {
+    "s1": [
+      "一键保存整篇内容",
+      "打开微信文章或小红书笔记，保存为图片、单个 HTML 文件或长图。"
+    ],
+    "s2": [
+      "页面上的一个按钮",
+      "点击它，或按 Alt+Shift+D。在菜单里选择保存图片、HTML 还是长图。"
+    ],
+    "s3": [
+      "存为长图，随手分享",
+      "整篇内容连文带图，拼成一张长图。发到任何聊天里，哪部手机都能打开。"
+    ],
+    "s4": [
+      "只选你想要的图片",
+      "预览每一张图片，取消勾选不需要的。文件按阅读顺序编号，并以作者和日期命名。"
+    ],
+    "s5": [
+      "微信和小红书，隐私无忧",
+      "所有内容都保存在你自己的电脑上。"
+    ],
+    "trust": [
+      "不上传任何内容",
+      "无需注册账号",
+      "保存的文件离线也能打开"
+    ],
+    "promo": "一键保存帖子的所有图片"
+  },
+  "zh_TW": {
+    "s1": [
+      "一鍵儲存整篇內容",
+      "開啟微信文章或小紅書筆記，儲存為圖片、單一 HTML 檔案或長圖。"
+    ],
+    "s2": [
+      "頁面上的一個按鈕",
+      "點擊它，或按 Alt+Shift+D。在選單中選擇要儲存圖片、HTML 還是長圖。"
+    ],
+    "s3": [
+      "存成長圖，隨手分享",
+      "整篇內容連文帶圖，合成一張長圖。傳到任何聊天室，每支手機都能開啟。"
+    ],
+    "s4": [
+      "只選你想要的圖片",
+      "預覽每一張圖片，取消勾選不需要的。檔案依閱讀順序編號，並以作者和日期命名。"
+    ],
+    "s5": [
+      "微信與小紅書，隱私無虞",
+      "所有內容都儲存在你自己的電腦上。"
+    ],
+    "trust": [
+      "不上傳任何內容",
+      "不需註冊帳號",
+      "儲存的檔案離線也能開"
+    ],
+    "promo": "一鍵儲存貼文的所有圖片"
+  }
+}

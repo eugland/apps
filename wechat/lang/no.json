@@ -1,0 +1,105 @@
+{
+  "lang": "no",
+  "dir": "ltr",
+  "images": "images/i18n/no/",
+  "title": "Bildenedlasting for WeChat og Xiaohongshu",
+  "description": "Uoffisiell: lagre alle bilder fra et WeChat-innlegg eller Xiaohongshu-notat med ett klikk, med sorterbare filnavn med forfatter.",
+  "headline": "Lagre alle bildene i et innlegg med ett klikk",
+  "lead": "Åpne en WeChat-artikkel eller et Xiaohongshu-notat, og lagre det som bilder, én HTML-fil eller et langt bilde.",
+  "addChrome": "Legg til i Chrome",
+  "addEdge": "Legg til i Edge",
+  "addFirefox": "Legg til i Firefox",
+  "soon": "Kommer snart",
+  "shots": "Skjermbilder",
+  "tour": [
+    {
+      "title": "Hele innlegget med ett klikk",
+      "body": ""
+    },
+    {
+      "title": "Én knapp på siden",
+      "body": "Klikk på den eller trykk Alt+Shift+D. Menyen bestemmer hva den lagrer: bilder, HTML eller et langt bilde."
+    },
+    {
+      "title": "Del som et langt bilde",
+      "body": "Hele innlegget, tekst og bilder, i ett langt bilde. Send det i en hvilken som helst chat; det åpnes på alle telefoner."
+    },
+    {
+      "title": "Velg nøyaktig de bildene du vil ha",
+      "body": "Forhåndsvis hvert bilde og fjern haken for resten. Filene nummereres i leserekkefølge og navngis etter forfatter og dato."
+    },
+    {
+      "title": "WeChat og Xiaohongshu, helt privat",
+      "body": "Alt lagres på din egen datamaskin."
+    }
+  ],
+  "note": "Uoffisielt verktøy. Ikke tilknyttet, godkjent av eller sponset av Tencent, WeChat eller Xiaohongshu.",
+  "formatsTitle": "Tre formater",
+  "formats": [
+    {
+      "title": "Bilder",
+      "body": "Alle bildene i innlegget, i leserekkefølge, én mappe per innlegg. Eksempel på navn: wx_author_20261218_1432_01.jpg."
+    },
+    {
+      "title": "HTML",
+      "body": "Hele innlegget, tekst og bilder, i én .html-fil. Den åpnes i alle nettlesere uten internettilkobling."
+    },
+    {
+      "title": "Langt bilde",
+      "body": "Hele innlegget som ett høyt JPEG-bilde (flere for et svært langt innlegg). Send det i hvilken som helst chatteapp; det åpnes på alle telefoner."
+    }
+  ],
+  "stepsTitle": "Slik bruker du den",
+  "steps": [
+    "Åpne en artikkel eller et notat.",
+    "Klikk på utvidelsesikonet eller den runde knappen på siden, eller trykk Alt+Shift+D.",
+    "Velg «Last ned», «Lagre som HTML» eller «Lagre som langt bilde»."
+  ],
+  "stepsEnd": "Filene havner i mappen Nedlastinger, i en mappe oppkalt etter innleggets forfatter og dato.",
+  "detailsTitle": "Detaljer",
+  "details": [
+    "Velg hvilke bilder som skal lagres, ut fra miniatyrbilder.",
+    "Den runde knappen har en liten meny: velg hva knappen og hurtigtasten lagrer.",
+    "Små bilder som ikoner hoppes over. Du bestemmer størrelsesgrensen.",
+    "Et nytt klikk lagrer over de samme filene, uten «(1)»-kopier.",
+    "Mislykkede nedlastinger kan prøves på nytt med ett klikk.",
+    "Innstillinger: prefiks for filnavn, mappe per innlegg, innleggstittel i filnavn, knappens hjørne, hvert nettsted på eller av.",
+    "Lyst og mørkt utseende. Grensesnitt på 51 språk."
+  ],
+  "faqTitle": "Spørsmål og svar",
+  "faq": [
+    {
+      "title": "Laster den opp noe?",
+      "body": "Nei. Den har ingen server, ingen konto og ingen analyseverktøy. Filene lagres bare på datamaskinen din."
+    },
+    {
+      "title": "Lagrer den videoer?",
+      "body": "Nei. Fra et videoinnlegg lagres bare omslagsbildet. Live-bilder lagres som stillbilder."
+    },
+    {
+      "title": "Kan den lagre en hel profil eller mange innlegg på én gang?",
+      "body": "Nei. Den lagrer det ene innlegget som er åpent i fanen din."
+    },
+    {
+      "title": "Fungerer den på andre nettsteder?",
+      "body": "Nei. Bare på de to nettstedene som er nevnt ovenfor."
+    },
+    {
+      "title": "Viser den reklame?",
+      "body": "Nei."
+    },
+    {
+      "title": "Hvor havner filene?",
+      "body": "I Downloads/wx eller Downloads/xhs, i en mappe oppkalt etter forfatteren og datoen. Innstillingen «Mappe per innlegg» kan slås av."
+    }
+  ],
+  "privacyTitle": "Personvern",
+  "privacy": "Utvidelsen sender ingenting om deg eller nettlesingen din noe sted. Innstillingene dine lagres i utvidelseslagringen i nettleseren. Bildene hentes fra innleggets egne bildeservere og lagres på datamaskinen din.",
+  "promises": [
+    "Ingenting lastes opp",
+    "Ingen konto nødvendig",
+    "Filene åpnes uten nett"
+  ],
+  "privacyLink": "Personvernerklæring",
+  "support": "Støtte"
+}

@@ -1,0 +1,38 @@
+Uofficielt værktøj. Har ingen tilknytning til Tencent, WeChat eller Xiaohongshu og er hverken godkendt eller sponsoreret af dem.
+
+Postbilleder er en Chrome-udvidelse, der gemmer opslaget, som er åbent i din fane, på din egen computer. Den virker på artikler fra offentlige WeChat-konti (mp.weixin.qq.com) og på noter fra Xiaohongshu (rednote). Med ét klik gemmer du opslaget i et af tre formater: billederne som nummererede filer, én HTML-fil eller ét langt billede.
+
+HVEM ER DEN TIL
+Læsere, der samler billederne fra et opslag, skribenter, der tager backup af deres egne artikler, og alle, der vil sende et helt opslag til en ven som ét enkelt billede.
+
+TRE FORMATER
+- Billeder: alle billeder i opslaget i læserækkefølge, én mappe pr. opslag. Eksempel på navn: wx_author_20261218_1432_01.jpg.
+- HTML: hele opslaget, tekst og billeder, i én enkelt .html-fil. Den kan åbnes i enhver browser uden internetforbindelse.
+- Langt billede: hele opslaget som ét højt JPEG-billede (flere, hvis opslaget er meget langt). Send det i en hvilken som helst chatapp; det kan åbnes på alle telefoner.
+
+SÅDAN BRUGER DU DEN
+1. Åbn en artikel eller en note.
+2. Klik på udvidelsens ikon eller på den runde knap på siden, eller tryk på Alt+Shift+D.
+3. Vælg "Download", "Gem som HTML" eller "Gem som langt billede".
+Filerne gemmes i din mappe Downloads, i en mappe opkaldt efter opslagets forfatter og dato.
+
+DETALJER
+- Vælg ud fra miniaturer, hvilke billeder der skal gemmes.
+- Den runde knap har en lille menu: Vælg, hvad knappen og genvejen gemmer.
+- Små billeder som ikoner springes over. Du bestemmer selv størrelsesgrænsen.
+- Klikker du igen, overskrives de samme filer, uden kopier med "(1)".
+- Mislykkede downloads kan prøves igen med ét klik.
+- Indstillinger: præfiks for filnavn, mappe pr. opslag, opslagets titel i filnavne, knappens hjørne, hvert websted til eller fra.
+- Lyst og mørkt udseende. Brugerflade på 51 sprog.
+
+SPØRGSMÅL OG SVAR
+Uploader den noget? Nej. Den har ingen server, ingen konto og ingen analyseværktøjer. Filerne gemmes kun på din computer.
+Gemmer den videoer? Nej. Fra et videoopslag gemmes kun forsidebilledet. Live-fotos gemmes som stillbilleder.
+Kan den gemme en hel profil eller mange opslag på én gang? Nej. Den gemmer det ene opslag, der er åbent i din fane.
+Virker den på andre websteder? Nej. Kun på de to websteder, der er nævnt ovenfor.
+Viser den reklamer? Nej.
+Hvor havner filerne? I Downloads/wx eller Downloads/xhs, i en mappe opkaldt efter forfatter og dato. Indstillingen "Mappe pr. opslag" kan slås fra.
+Hvordan ændrer jeg genvejen? Åbn chrome://extensions/shortcuts.
+
+PRIVATLIV
+Udvidelsen sender intet om dig eller din færden på nettet nogen steder hen. Dine indstillinger opbevares i din browsers udvidelseslager. Billederne hentes fra opslagets egne billedservere og gemmes på din computer.

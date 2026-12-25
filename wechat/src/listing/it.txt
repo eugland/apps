@@ -1,0 +1,38 @@
+Strumento non ufficiale. Non è affiliato a Tencent, WeChat o Xiaohongshu, né approvato o sponsorizzato da loro.
+
+"Scarica foto" è un'estensione di Chrome che salva sul tuo computer il post aperto nella scheda. Funziona con gli articoli degli account pubblici WeChat (mp.weixin.qq.com) e con le note Xiaohongshu (rednote). Con un clic salvi il post in uno di tre formati: le sue immagini come file numerati, un unico file HTML o un'unica immagine lunga.
+
+PER CHI È
+Lettori che raccolgono le immagini di un post, autori che fanno il backup dei propri articoli e chiunque voglia inviare un intero post a un amico come un'unica immagine.
+
+TRE FORMATI
+- Immagini: tutte le immagini del post, in ordine di lettura, una cartella per post. Nome di esempio: wx_author_20261218_1432_01.jpg.
+- HTML: l'intero post, testo e immagini, in un unico file .html. Si apre in qualsiasi browser, senza connessione a internet.
+- Immagine lunga: l'intero post come un'unica immagine JPEG alta (più immagini per un post molto lungo). Inviala in qualsiasi app di chat; si apre su qualsiasi telefono.
+
+COME SI USA
+1. Apri un articolo o una nota.
+2. Fai clic sull'icona dell'estensione o sul pulsante rotondo nella pagina, oppure premi Alt+Shift+D.
+3. Scegli "Scarica", "Salva come HTML" o "Salva come immagine lunga".
+I file finiscono nella cartella "Download", in una cartella con il nome dell'autore del post e la data.
+
+DETTAGLI
+- Scegli quali immagini salvare dalle miniature.
+- Il pulsante rotondo ha un piccolo menu: scegli cosa salvano il pulsante e la scorciatoia.
+- Le immagini piccole, come le icone, vengono saltate. Il limite di dimensione lo decidi tu.
+- Un secondo clic sovrascrive gli stessi file, senza copie "(1)".
+- I download non riusciti si possono riprovare con un clic.
+- Impostazioni: prefisso nome file, cartella per post, titolo del post nei nomi file, angolo del pulsante, attivazione o disattivazione di ogni sito.
+- Aspetto chiaro e scuro. Interfaccia in 51 lingue.
+
+DOMANDE E RISPOSTE
+Carica qualcosa online? No. Non ha server, account né sistemi di analisi. I file vengono salvati solo sul tuo computer.
+Salva i video? No. Di un post video salva solo l'immagine di copertina. Le Live Photo vengono salvate come immagini fisse.
+Può salvare un intero profilo o molti post insieme? No. Salva il singolo post aperto nella scheda.
+Funziona su altri siti web? No. Solo sui due siti indicati sopra.
+Mostra pubblicità? No.
+Dove finiscono i file? In Downloads/wx o Downloads/xhs, in una cartella con il nome dell'autore e la data. La cartella per post si può disattivare.
+Come cambio la scorciatoia? Apri chrome://extensions/shortcuts.
+
+PRIVACY
+L'estensione non invia da nessuna parte nulla che riguardi te o la tua navigazione. Le impostazioni restano nello spazio di archiviazione delle estensioni del tuo browser. Le immagini vengono scaricate dai server di immagini del post stesso e salvate sul tuo computer.

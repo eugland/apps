@@ -1,4 +1,4 @@
-name: New Tab pages
+name: Extension pages
 
 on:
   push:
@@ -12,5 +12,7 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 24
-      - name: The page and its languages are built from the current sources
-        run: node new-tab/src/build.mjs --check
+      - name: The pages and their languages are built from the current sources
+        run: |
+          node new-tab/src/build.mjs --check
+          node wechat/src/build.mjs --check

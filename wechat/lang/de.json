@@ -1,0 +1,105 @@
+{
+  "lang": "de",
+  "dir": "ltr",
+  "images": "images/i18n/de/",
+  "title": "Post Image Download für WeChat & Xiaohongshu",
+  "description": "Inoffiziell: Speichere alle Bilder eines WeChat-Beitrags oder einer Xiaohongshu-Notiz mit einem Klick, mit sortierbaren Dateinamen.",
+  "headline": "Alle Bilder eines Beitrags mit einem Klick speichern",
+  "lead": "Öffne einen WeChat-Artikel oder eine Xiaohongshu-Notiz und speichere den Beitrag als Bilder, eine HTML-Datei oder ein langes Bild.",
+  "addChrome": "Zu Chrome hinzufügen",
+  "addEdge": "Zu Edge hinzufügen",
+  "addFirefox": "Zu Firefox hinzufügen",
+  "soon": "Demnächst",
+  "shots": "Screenshots",
+  "tour": [
+    {
+      "title": "Ganzer Beitrag mit einem Klick",
+      "body": ""
+    },
+    {
+      "title": "Ein Button auf der Seite",
+      "body": "Klicke darauf oder drücke Alt+Shift+D. Im Menü legst du fest, was gespeichert wird: Bilder, HTML oder ein langes Bild."
+    },
+    {
+      "title": "Als langes Bild teilen",
+      "body": "Der ganze Beitrag, Text und Bilder, als ein einziges langes Bild. Schick es in jeden Chat; es öffnet sich auf jedem Handy."
+    },
+    {
+      "title": "Wähle genau die Bilder, die du willst",
+      "body": "Sieh dir jedes Bild in der Vorschau an und entferne bei den übrigen das Häkchen. Die Dateien sind in Lesereihenfolge nummeriert und nach Autor und Datum benannt."
+    },
+    {
+      "title": "WeChat und Xiaohongshu, privat",
+      "body": "Alles wird auf deinem eigenen Computer gespeichert."
+    }
+  ],
+  "note": "Inoffizielles Tool. Weder mit Tencent, WeChat oder Xiaohongshu verbunden noch von ihnen befürwortet oder gesponsert.",
+  "formatsTitle": "Drei Formate",
+  "formats": [
+    {
+      "title": "Bilder",
+      "body": "Jedes Bild des Beitrags in Lesereihenfolge, ein Ordner pro Beitrag. Beispielname: wx_author_20261218_1432_01.jpg."
+    },
+    {
+      "title": "HTML",
+      "body": "Der ganze Beitrag, Text und Bilder, in einer einzigen .html-Datei. Sie lässt sich in jedem Browser ohne Internetverbindung öffnen."
+    },
+    {
+      "title": "Langes Bild",
+      "body": "Der ganze Beitrag als ein hohes JPEG (bei sehr langen Beiträgen mehrere). Verschicke es über jede Chat-App; es lässt sich auf jedem Handy öffnen."
+    }
+  ],
+  "stepsTitle": "Anleitung",
+  "steps": [
+    "Öffne einen Artikel oder eine Notiz.",
+    "Klicke auf das Erweiterungssymbol oder auf die runde Schaltfläche auf der Seite oder drücke Alt+Shift+D.",
+    "Wähle „Herunterladen“, „Als HTML speichern“ oder „Als langes Bild speichern“."
+  ],
+  "stepsEnd": "Die Dateien werden in deinem Ordner „Downloads“ gespeichert, in einem Ordner, der nach Autor und Datum des Beitrags benannt ist.",
+  "detailsTitle": "Details",
+  "details": [
+    "Wähle anhand von Vorschaubildern aus, welche Bilder gespeichert werden.",
+    "Die runde Schaltfläche hat ein kleines Menü: Dort legst du fest, was Schaltfläche und Tastenkürzel speichern.",
+    "Kleine Bilder wie Symbole werden übersprungen. Den Grenzwert für die Größe legst du selbst fest.",
+    "Ein zweiter Klick überschreibt dieselben Dateien, ohne Kopien mit „(1)“.",
+    "Fehlgeschlagene Downloads lassen sich mit einem Klick wiederholen.",
+    "Einstellungen: Dateinamen-Präfix, Ordner pro Beitrag, Beitragstitel im Dateinamen, Ecke der Schaltfläche, jede Website ein oder aus.",
+    "Helles und dunkles Erscheinungsbild. Oberfläche in 51 Sprachen."
+  ],
+  "faqTitle": "Fragen und Antworten",
+  "faq": [
+    {
+      "title": "Lädt die Erweiterung etwas hoch?",
+      "body": "Nein. Sie hat keinen Server, kein Konto und keine Analysedienste. Dateien werden nur auf deinem Computer gespeichert."
+    },
+    {
+      "title": "Speichert sie Videos?",
+      "body": "Nein. Bei einem Videobeitrag wird nur das Titelbild gespeichert. Live Photos werden als Standbilder gespeichert."
+    },
+    {
+      "title": "Kann sie ein ganzes Profil oder viele Beiträge auf einmal speichern?",
+      "body": "Nein. Sie speichert den einen Beitrag, der in deinem Tab geöffnet ist."
+    },
+    {
+      "title": "Funktioniert sie auf anderen Websites?",
+      "body": "Nein. Nur auf den beiden oben genannten."
+    },
+    {
+      "title": "Zeigt sie Werbung?",
+      "body": "Nein."
+    },
+    {
+      "title": "Wo landen die Dateien?",
+      "body": "In Downloads/wx oder Downloads/xhs, in einem Ordner, der nach Autor und Datum benannt ist. Die Option „Ordner pro Beitrag“ lässt sich ausschalten."
+    }
+  ],
+  "privacyTitle": "Datenschutz",
+  "privacy": "Die Erweiterung sendet keinerlei Daten über dich oder dein Surfverhalten irgendwohin. Deine Einstellungen liegen im Erweiterungsspeicher deines Browsers. Die Bilder werden von den Bildservern des Beitrags selbst geladen und auf deinem Computer gespeichert.",
+  "promises": [
+    "Nichts wird hochgeladen",
+    "Kein Konto nötig",
+    "Dateien auch offline nutzbar"
+  ],
+  "privacyLink": "Datenschutzerklärung",
+  "support": "Support"
+}

@@ -1,0 +1,105 @@
+{
+  "lang": "fr",
+  "dir": "ltr",
+  "images": "images/i18n/fr/",
+  "title": "Post Image Download pour WeChat et Xiaohongshu",
+  "description": "Non officiel : enregistrez toutes les images d'une publication WeChat ou Xiaohongshu en un clic, noms de fichiers triables.",
+  "headline": "Enregistrez toutes les images d'une publication en un clic",
+  "lead": "Ouvrez un article WeChat ou une note Xiaohongshu et enregistrez tout en images, en un seul fichier HTML ou en image longue.",
+  "addChrome": "Ajouter à Chrome",
+  "addEdge": "Ajouter à Edge",
+  "addFirefox": "Ajouter à Firefox",
+  "soon": "Bientôt disponible",
+  "shots": "Captures d'écran",
+  "tour": [
+    {
+      "title": "Tout un post en un seul clic",
+      "body": ""
+    },
+    {
+      "title": "Un bouton sur la page",
+      "body": "Cliquez dessus ou appuyez sur Alt+Shift+D. Son menu définit ce qu'il enregistre : images, HTML ou image longue."
+    },
+    {
+      "title": "Partagez-le en image longue",
+      "body": "Tout le post, texte et images, en une seule image tout en hauteur. Envoyez-la dans n'importe quelle discussion ; elle s'ouvre sur tous les téléphones."
+    },
+    {
+      "title": "Choisissez exactement les images voulues",
+      "body": "Prévisualisez chaque image et décochez celles dont vous ne voulez pas. Les fichiers sont numérotés dans l'ordre de lecture et nommés par auteur et date."
+    },
+    {
+      "title": "WeChat et Xiaohongshu, en privé",
+      "body": "Tout est enregistré sur votre propre ordinateur."
+    }
+  ],
+  "note": "Outil non officiel. Il n'est ni affilié à Tencent, WeChat ou Xiaohongshu, ni approuvé ou sponsorisé par eux.",
+  "formatsTitle": "Trois formats",
+  "formats": [
+    {
+      "title": "Images",
+      "body": "Toutes les images de la publication, dans l'ordre de lecture, un dossier par publication. Exemple de nom : wx_author_20261218_1432_01.jpg."
+    },
+    {
+      "title": "HTML",
+      "body": "Toute la publication, texte et images, dans un seul fichier .html. Il s'ouvre dans n'importe quel navigateur, sans connexion internet."
+    },
+    {
+      "title": "Image longue",
+      "body": "Toute la publication en une seule image JPEG tout en hauteur (plusieurs pour une publication très longue). Envoyez-la dans n'importe quelle messagerie ; elle s'ouvre sur tous les téléphones."
+    }
+  ],
+  "stepsTitle": "Mode d'emploi",
+  "steps": [
+    "Ouvrez un article ou une note.",
+    "Cliquez sur l'icône de l'extension ou sur le bouton rond de la page, ou appuyez sur Alt+Shift+D.",
+    "Choisissez Télécharger, Enregistrer en HTML ou Enregistrer en image longue."
+  ],
+  "stepsEnd": "Les fichiers sont enregistrés dans votre dossier Téléchargements, dans un dossier nommé d'après l'auteur et la date de la publication.",
+  "detailsTitle": "Détails",
+  "details": [
+    "Choisissez les images à enregistrer à partir des miniatures.",
+    "Le bouton rond a un petit menu : choisissez ce que le bouton et le raccourci enregistrent.",
+    "Les petites images, comme les icônes, sont ignorées. C'est vous qui fixez la taille limite.",
+    "Un deuxième clic remplace les mêmes fichiers, sans copies \"(1)\".",
+    "Les téléchargements qui ont échoué peuvent être relancés en un clic.",
+    "Paramètres : préfixe du nom de fichier, un dossier par publication, titre de la publication dans les noms de fichiers, coin du bouton, activation ou désactivation de chaque site.",
+    "Apparence claire et sombre. Interface en 51 langues."
+  ],
+  "faqTitle": "Questions et réponses",
+  "faq": [
+    {
+      "title": "Envoie-t-elle quoi que ce soit en ligne ?",
+      "body": "Non. Elle n'a ni serveur, ni compte, ni outil d'analyse. Les fichiers sont enregistrés uniquement sur votre ordinateur."
+    },
+    {
+      "title": "Enregistre-t-elle les vidéos ?",
+      "body": "Non. Pour une publication vidéo, seule l'image de couverture est enregistrée. Les Live Photos sont enregistrées comme images fixes."
+    },
+    {
+      "title": "Peut-elle enregistrer tout un profil ou de nombreuses publications à la fois ?",
+      "body": "Non. Elle enregistre uniquement la publication ouverte dans votre onglet."
+    },
+    {
+      "title": "Fonctionne-t-elle sur d'autres sites ?",
+      "body": "Non. Uniquement sur les deux sites cités plus haut."
+    },
+    {
+      "title": "Affiche-t-elle des publicités ?",
+      "body": "Non."
+    },
+    {
+      "title": "Où vont les fichiers ?",
+      "body": "Dans Downloads/wx ou Downloads/xhs, dans un dossier nommé d'après l'auteur et la date. Le dossier par publication peut être désactivé."
+    }
+  ],
+  "privacyTitle": "Confidentialité",
+  "privacy": "L'extension n'envoie nulle part aucune information sur vous ou votre navigation. Vos paramètres sont conservés dans le stockage des extensions de votre navigateur. Les images sont récupérées sur les serveurs d'images de la publication elle-même, puis enregistrées sur votre ordinateur.",
+  "promises": [
+    "Rien n'est envoyé en ligne",
+    "Aucun compte requis",
+    "Fichiers lisibles hors ligne"
+  ],
+  "privacyLink": "Politique de confidentialité",
+  "support": "Assistance"
+}

@@ -1,0 +1,38 @@
+Zana isiyo rasmi. Haina uhusiano na Tencent, WeChat au Xiaohongshu, wala haijaidhinishwa au kufadhiliwa nao.
+
+"Pakua Picha" ni kiendelezi cha Chrome kinachohifadhi kwenye kompyuta yako mwenyewe chapisho lililo wazi kwenye kichupo chako. Kinafanya kazi kwenye makala za akaunti za umma za WeChat (mp.weixin.qq.com) na kwenye madokezo ya Xiaohongshu (rednote). Mbofyo mmoja huhifadhi chapisho katika mojawapo ya miundo mitatu: picha zake kama faili zenye nambari, faili moja ya HTML, au picha moja ndefu.
+
+KINAFAA KWA NANI
+Wasomaji wanaokusanya picha za machapisho, waandishi wanaohifadhi nakala za makala zao wenyewe, na yeyote anayetaka kumtumia rafiki chapisho zima kama picha moja.
+
+MIUNDO MITATU
+- Picha: kila picha ya chapisho, kwa mpangilio wa kusoma, folda moja kwa kila chapisho. Mfano wa jina: wx_author_20261218_1432_01.jpg.
+- HTML: chapisho zima, maandishi na picha, katika faili moja ya .html. Hufunguka katika kivinjari chochote bila muunganisho wa intaneti.
+- Picha ndefu: chapisho zima kama JPEG moja ndefu (kadhaa kwa chapisho refu sana). Itume katika programu yoyote ya gumzo; hufunguka kwenye kila simu.
+
+JINSI YA KUTUMIA
+1. Fungua makala au dokezo.
+2. Bofya aikoni ya kiendelezi au kitufe cha duara kwenye ukurasa, au bonyeza Alt+Shift+D.
+3. Chagua "Pakua", "Hifadhi kama HTML" au "Hifadhi kama picha ndefu".
+Faili huenda kwenye folda ya Vipakuliwa, ndani ya folda yenye jina la mwandishi wa chapisho na tarehe.
+
+MAELEZO ZAIDI
+- Chagua picha za kuhifadhi kutoka kwenye vijipicha.
+- Kitufe cha duara kina menyu ndogo: chagua kile ambacho kitufe na njia ya mkato huhifadhi.
+- Picha ndogo kama aikoni hurukwa. Wewe ndiye unayeweka kikomo cha ukubwa.
+- Mbofyo wa pili huhifadhi juu ya faili zilezile, bila nakala za "(1)".
+- Upakuaji ulioshindwa unaweza kujaribiwa tena kwa mbofyo mmoja.
+- Mipangilio: kiambishi awali cha jina la faili, folda kwa kila chapisho, kichwa cha chapisho katika majina ya faili, pembe ya kitufe, kuwasha au kuzima kila tovuti.
+- Mwonekano wa mwanga na wa giza. Kiolesura kinapatikana katika lugha 51.
+
+MASWALI NA MAJIBU
+Je, kinapakia chochote mtandaoni? Hapana. Hakina seva, akaunti wala takwimu za matumizi. Faili huhifadhiwa kwenye kompyuta yako pekee.
+Je, kinahifadhi video? Hapana. Kwa chapisho la video, picha ya jalada pekee ndiyo huhifadhiwa. Picha hai huhifadhiwa kama picha tuli.
+Je, kinaweza kuhifadhi wasifu mzima au machapisho mengi kwa wakati mmoja? Hapana. Kinahifadhi chapisho moja lililo wazi kwenye kichupo chako.
+Je, kinafanya kazi kwenye tovuti nyingine? Hapana. Kwenye tovuti mbili zilizotajwa hapo juu pekee.
+Je, kinaonyesha matangazo? Hapana.
+Faili huenda wapi? Downloads/wx au Downloads/xhs, ndani ya folda yenye jina la mwandishi na tarehe. Folda kwa kila chapisho inaweza kuzimwa.
+Nitabadilishaje njia ya mkato? Fungua chrome://extensions/shortcuts.
+
+FARAGHA
+Kiendelezi hakitumi popote chochote kukuhusu wewe au kuvinjari kwako. Mipangilio yako huhifadhiwa katika hifadhi ya viendelezi ya kivinjari chako. Picha huchukuliwa kutoka kwenye seva za picha za chapisho lenyewe na kuhifadhiwa kwenye kompyuta yako.

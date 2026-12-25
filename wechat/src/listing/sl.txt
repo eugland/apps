@@ -1,0 +1,38 @@
+Neuradno orodje. Tencent, WeChat in Xiaohongshu z njim niso povezani, ga ne odobravajo in ne sponzorirajo.
+
+„Prenos slik“ je razširitev za Chrome, ki objavo, odprto v zavihku, shrani v vaš lastni računalnik. Deluje s članki javnih računov WeChat (mp.weixin.qq.com) in z zapiski Xiaohongshu (rednote). Z enim klikom shranite objavo v enem od treh formatov: njene slike kot oštevilčene datoteke, ena datoteka HTML ali ena dolga slika.
+
+ZA KOGA JE
+Za bralce, ki zbirajo slike iz objav, za avtorje, ki varnostno kopirajo svoje članke, in za vse, ki želijo prijatelju poslati celo objavo kot eno sliko.
+
+TRIJE FORMATI
+- Slike: vse slike iz objave po vrstnem redu branja, za vsako objavo svoja mapa. Primer imena: wx_author_20261218_1432_01.jpg.
+- HTML: cela objava, besedilo in slike, v eni datoteki .html. Odpre se v vsakem brskalniku, tudi brez internetne povezave.
+- Dolga slika: cela objava kot ena visoka slika JPEG (pri zelo dolgi objavi več). Pošljite jo v kateri koli aplikaciji za klepet; odpre se na vsakem telefonu.
+
+KAKO UPORABLJATI
+1. Odprite članek ali zapisek.
+2. Kliknite ikono razširitve ali okrogli gumb na strani oziroma pritisnite Alt+Shift+D.
+3. Izberite „Prenesi“, „Shrani kot HTML“ ali „Shrani kot dolgo sliko“.
+Datoteke se shranijo v mapo Prenosi, v podmapo z imenom avtorja objave in datumom.
+
+PODROBNOSTI
+- Na sličicah izberite, katere slike želite shraniti.
+- Okrogli gumb ima majhen meni: izberite, kaj shranita gumb in bližnjica.
+- Majhne slike, kot so ikone, se preskočijo. Mejo velikosti določite sami.
+- Ponoven klik prepiše iste datoteke, brez kopij „(1)“.
+- Neuspele prenose lahko ponovite z enim klikom.
+- Nastavitve: predpona imena datoteke, mapa za vsako objavo, naslov objave v imenih datotek, kot gumba, vklop ali izklop posameznih spletnih mest.
+- Svetel in temen videz. Vmesnik v 51 jezikih.
+
+VPRAŠANJA IN ODGOVORI
+Ali kaj naloži na splet? Ne. Nima ne strežnika ne računa ne analitike. Datoteke se shranijo samo v vaš računalnik.
+Ali shranjuje videoposnetke? Ne. Pri video objavi se shrani samo naslovna slika. Žive fotografije se shranijo kot mirujoče slike.
+Ali lahko shrani cel profil ali več objav hkrati? Ne. Shrani eno objavo, tisto, ki je odprta v zavihku.
+Ali deluje na drugih spletnih mestih? Ne. Samo na dveh zgoraj navedenih.
+Ali prikazuje oglase? Ne.
+Kam se shranijo datoteke? V Downloads/wx ali Downloads/xhs, v mapo z imenom avtorja in datumom. Mapo za vsako objavo lahko izklopite.
+Kako spremenim bližnjico? Odprite chrome://extensions/shortcuts.
+
+ZASEBNOST
+Razširitev nikamor ne pošilja ničesar o vas ali vašem brskanju. Nastavitve so shranjene v shrambi razširitev vašega brskalnika. Slike se prenesejo s strežnikov za slike, ki jih uporablja objava, in se shranijo v vaš računalnik.

@@ -1,0 +1,105 @@
+{
+  "lang": "lt",
+  "dir": "ltr",
+  "images": "images/i18n/lt/",
+  "title": "Įrašų vaizdų atsisiuntimas „WeChat“ ir „Xiaohongshu“",
+  "description": "Neoficialus: išsaugokite visus „WeChat“ įrašo ar „Xiaohongshu“ užrašo vaizdus vienu paspaudimu, su rūšiuojamais failų pavadinimais.",
+  "headline": "Išsaugokite visus įrašo vaizdus vienu spustelėjimu",
+  "lead": "Atidarykite „WeChat“ straipsnį arba „Xiaohongshu“ pastabą ir išsaugokite turinį kaip vaizdus, vieną HTML failą arba ilgą vaizdą.",
+  "addChrome": "Pridėti prie „Chrome“",
+  "addEdge": "Pridėti prie „Edge“",
+  "addFirefox": "Pridėti prie „Firefox“",
+  "soon": "Jau greitai",
+  "shots": "Ekrano kopijos",
+  "tour": [
+    {
+      "title": "Visas įrašas vienu spustelėjimu",
+      "body": ""
+    },
+    {
+      "title": "Vienas mygtukas puslapyje",
+      "body": "Spustelėkite jį arba paspauskite Alt+Shift+D. Jo meniu nustato, ką išsaugoti: vaizdus, HTML arba ilgą vaizdą."
+    },
+    {
+      "title": "Bendrinkite kaip ilgą vaizdą",
+      "body": "Visas įrašas, tekstas ir nuotraukos, viename ilgame vaizde. Siųskite į bet kurį pokalbį; jis atsidaro bet kuriame telefone."
+    },
+    {
+      "title": "Pasirinkite tik norimus vaizdus",
+      "body": "Peržiūrėkite kiekvieną vaizdą ir nuimkite žymes nuo nereikalingų. Failai sunumeruojami skaitymo tvarka ir pavadinami pagal autorių ir datą."
+    },
+    {
+      "title": "„WeChat“ ir „Xiaohongshu“ privačiai",
+      "body": "Viskas išsaugoma jūsų pačių kompiuteryje."
+    }
+  ],
+  "note": "Neoficialus įrankis. Jis nėra susijęs su „Tencent“, „WeChat“ ar „Xiaohongshu“, jų nepatvirtintas ir neremiamas.",
+  "formatsTitle": "Trys formatai",
+  "formats": [
+    {
+      "title": "Vaizdai",
+      "body": "Visi įrašo vaizdai skaitymo tvarka, po vieną aplanką kiekvienam įrašui. Pavadinimo pavyzdys: wx_author_20261218_1432_01.jpg."
+    },
+    {
+      "title": "HTML",
+      "body": "Visas įrašas, tekstas ir vaizdai, viename .html faile. Jis atsidaro bet kurioje naršyklėje be interneto ryšio."
+    },
+    {
+      "title": "Ilgas vaizdas",
+      "body": "Visas įrašas kaip vienas aukštas JPEG vaizdas (labai ilgo įrašo atveju – keli). Nusiųskite jį bet kuria pokalbių programėle; jis atsidaro bet kuriame telefone."
+    }
+  ],
+  "stepsTitle": "Kaip naudoti",
+  "steps": [
+    "Atidarykite straipsnį arba užrašą.",
+    "Spustelėkite plėtinio piktogramą ar apvalų mygtuką puslapyje arba paspauskite Alt+Shift+D.",
+    "Pasirinkite „Atsisiųsti“, „Išsaugoti kaip HTML“ arba „Išsaugoti kaip ilgą vaizdą“."
+  ],
+  "stepsEnd": "Failai išsaugomi aplanke „Atsisiuntimai“, aplanke su įrašo autoriaus vardu ir data.",
+  "detailsTitle": "Išsamiau",
+  "details": [
+    "Pasirinkite, kuriuos vaizdus išsaugoti, iš miniatiūrų.",
+    "Apvalus mygtukas turi nedidelį meniu: pasirinkite, ką išsaugo mygtukas ir spartusis klavišas.",
+    "Maži vaizdai, pavyzdžiui, piktogramos, praleidžiami. Dydžio ribą nustatote jūs.",
+    "Spustelėjus dar kartą, tie patys failai perrašomi ir „(1)“ kopijų neatsiranda.",
+    "Nepavykusius atsisiuntimus galima pakartoti vienu paspaudimu.",
+    "Nustatymai: failo pavadinimo priešdėlis, aplankas kiekvienam įrašui, įrašo pavadinimas failų pavadinimuose, mygtuko kampas, kiekvienos svetainės įjungimas ar išjungimas.",
+    "Šviesi ir tamsi išvaizda. Sąsaja 51 kalba."
+  ],
+  "faqTitle": "Klausimai ir atsakymai",
+  "faq": [
+    {
+      "title": "Ar jis ką nors įkelia?",
+      "body": "Ne. Jis neturi nei serverio, nei paskyros, nei analitikos. Failai išsaugomi tik jūsų kompiuteryje."
+    },
+    {
+      "title": "Ar jis išsaugo vaizdo įrašus?",
+      "body": "Ne. Iš įrašo su vaizdo įrašu išsaugomas tik viršelio vaizdas. Gyvos nuotraukos išsaugomos kaip nejudantys vaizdai."
+    },
+    {
+      "title": "Ar galima vienu metu išsaugoti visą profilį ar daug įrašų?",
+      "body": "Ne. Jis išsaugo vieną jūsų kortelėje atidarytą įrašą."
+    },
+    {
+      "title": "Ar jis veikia kitose svetainėse?",
+      "body": "Ne. Tik dviejose aukščiau nurodytose svetainėse."
+    },
+    {
+      "title": "Ar jis rodo reklamas?",
+      "body": "Ne."
+    },
+    {
+      "title": "Kur patenka failai?",
+      "body": "Į Downloads/wx arba Downloads/xhs, į aplanką su autoriaus vardu ir data. Nustatymą „Aplankas kiekvienam įrašui“ galima išjungti."
+    }
+  ],
+  "privacyTitle": "Privatumas",
+  "privacy": "Plėtinys niekur nesiunčia jokios informacijos apie jus ar jūsų naršymą. Jūsų nustatymai laikomi naršyklės plėtinių saugykloje. Vaizdai gaunami iš paties įrašo vaizdų serverių ir išsaugomi jūsų kompiuteryje.",
+  "promises": [
+    "Niekas neįkeliama",
+    "Paskyros nereikia",
+    "Failai atsidaro be interneto"
+  ],
+  "privacyLink": "Privatumo politika",
+  "support": "Pagalba"
+}

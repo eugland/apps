@@ -1,0 +1,38 @@
+Unofficial tool. Not affiliated with, endorsed by or sponsored by Tencent, WeChat or Xiaohongshu.
+
+Post Image Download is a Chrome extension that saves the post open in your tab to your own computer. It works on WeChat public-account articles (mp.weixin.qq.com) and on Xiaohongshu (rednote) notes. One click saves the post in one of three formats: its pictures as numbered files, one HTML file, or one long image.
+
+WHO IT IS FOR
+Readers who collect the pictures of a post, writers who back up their own articles, and anyone who wants to send a whole post to a friend as a single picture.
+
+THREE FORMATS
+- Images: every picture in the post, in reading order, one folder per post. Example name: wx_author_20261218_1432_01.jpg.
+- HTML: the whole post, text and pictures, in a single .html file. It opens in any browser with no internet connection.
+- Long image: the whole post as one tall JPEG (several for a very long post). Send it in any chat app; it opens on every phone.
+
+HOW TO USE
+1. Open an article or a note.
+2. Click the extension icon or the round button on the page, or press Alt+Shift+D.
+3. Choose Download, Save as HTML or Save as long image.
+The files go to your Downloads folder, in a folder named after the post's author and date.
+
+DETAILS
+- Pick which pictures to save, from thumbnails.
+- The round button has a small menu: choose what the button and the shortcut save.
+- Small pictures such as icons are skipped. You set the size limit.
+- A second click saves over the same files, with no "(1)" copies.
+- Failed downloads can be retried with one click.
+- Settings: filename prefix, folder per post, post title in filenames, the button's corner, each site on or off.
+- Light and dark appearance. Interface in 51 languages.
+
+QUESTIONS AND ANSWERS
+Does it upload anything? No. It has no server, no account and no analytics. Files are saved on your computer only.
+Does it save videos? No. A video post saves its cover picture only. Live photos are saved as still pictures.
+Can it save a whole profile or many posts at once? No. It saves the one post open in your tab.
+Does it work on other websites? No. Only on the two sites named above.
+Does it show ads? No.
+Where do the files go? Downloads/wx or Downloads/xhs, in a folder named after the author and date. The folder per post can be turned off.
+How do I change the shortcut? Open chrome://extensions/shortcuts.
+
+PRIVACY
+The extension sends nothing about you or your browsing anywhere. Your settings are kept in your browser's extension storage. Pictures are fetched from the post's own image servers and saved to your computer.

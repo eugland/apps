@@ -1,0 +1,105 @@
+{
+  "lang": "nl",
+  "dir": "ltr",
+  "images": "images/i18n/nl/",
+  "title": "Afbeeldingen downloaden voor WeChat & Xiaohongshu",
+  "description": "Onofficieel: sla alle afbeeldingen van een WeChat-bericht of Xiaohongshu-notitie met één klik op, met sorteerbare namen met auteur.",
+  "headline": "Sla alle afbeeldingen van een post op met één klik",
+  "lead": "Open een WeChat-artikel of Xiaohongshu-notitie en sla die op als afbeeldingen, één HTML-bestand of een lange afbeelding.",
+  "addChrome": "Toevoegen aan Chrome",
+  "addEdge": "Toevoegen aan Edge",
+  "addFirefox": "Toevoegen aan Firefox",
+  "soon": "Binnenkort",
+  "shots": "Screenshots",
+  "tour": [
+    {
+      "title": "Een hele post in één klik",
+      "body": ""
+    },
+    {
+      "title": "Eén knop op de pagina",
+      "body": "Klik erop of druk op Alt+Shift+D. In het menu kies je wat er wordt opgeslagen: afbeeldingen, HTML of een lange afbeelding."
+    },
+    {
+      "title": "Deel als lange afbeelding",
+      "body": "De hele post, tekst en foto's, als één lange afbeelding. Stuur hem in elke chat; hij opent op elke telefoon."
+    },
+    {
+      "title": "Kies precies de afbeeldingen die je wilt",
+      "body": "Bekijk elke afbeelding vooraf en vink de rest uit. Bestanden worden genummerd in leesvolgorde en benoemd naar auteur en datum."
+    },
+    {
+      "title": "WeChat en Xiaohongshu, privé",
+      "body": "Alles wordt op je eigen computer opgeslagen."
+    }
+  ],
+  "note": "Onofficiële tool. Niet gelieerd aan, goedgekeurd door of gesponsord door Tencent, WeChat of Xiaohongshu.",
+  "formatsTitle": "Drie formaten",
+  "formats": [
+    {
+      "title": "Afbeeldingen",
+      "body": "Elke afbeelding uit het bericht, in leesvolgorde, één map per bericht. Voorbeeldnaam: wx_author_20261218_1432_01.jpg."
+    },
+    {
+      "title": "HTML",
+      "body": "Het hele bericht, tekst en afbeeldingen, in één .html-bestand. Het opent in elke browser, ook zonder internetverbinding."
+    },
+    {
+      "title": "Lange afbeelding",
+      "body": "Het hele bericht als één hoge JPEG (meerdere bij een heel lang bericht). Stuur hem via elke chatapp; hij opent op elke telefoon."
+    }
+  ],
+  "stepsTitle": "Zo gebruik je het",
+  "steps": [
+    "Open een artikel of een notitie.",
+    "Klik op het extensiepictogram of op de ronde knop op de pagina, of druk op Alt+Shift+D.",
+    "Kies ‘Downloaden’, ‘Opslaan als HTML’ of ‘Opslaan als lange afbeelding’."
+  ],
+  "stepsEnd": "De bestanden komen in je map Downloads terecht, in een map met de naam van de auteur en de datum van het bericht.",
+  "detailsTitle": "Details",
+  "details": [
+    "Kies aan de hand van miniaturen welke afbeeldingen je opslaat.",
+    "De ronde knop heeft een klein menu: kies wat de knop en de sneltoets opslaan.",
+    "Kleine afbeeldingen zoals pictogrammen worden overgeslagen. De groottegrens stel je zelf in.",
+    "Een tweede klik overschrijft dezelfde bestanden, zonder kopieën met ‘(1)’.",
+    "Mislukte downloads kun je met één klik opnieuw proberen.",
+    "Instellingen: voorvoegsel bestandsnaam, map per bericht, berichttitel in bestandsnamen, hoek van de knop, elke site aan of uit.",
+    "Lichte en donkere weergave. Interface in 51 talen."
+  ],
+  "faqTitle": "Vragen en antwoorden",
+  "faq": [
+    {
+      "title": "Uploadt het iets?",
+      "body": "Nee. Er is geen server, geen account en geen analytics. Bestanden worden alleen op je computer opgeslagen."
+    },
+    {
+      "title": "Slaat het video's op?",
+      "body": "Nee. Van een videobericht wordt alleen de omslagafbeelding opgeslagen. Live-foto's worden als stilstaande afbeeldingen opgeslagen."
+    },
+    {
+      "title": "Kan het een heel profiel of veel berichten tegelijk opslaan?",
+      "body": "Nee. Het slaat het ene bericht op dat in je tabblad openstaat."
+    },
+    {
+      "title": "Werkt het op andere websites?",
+      "body": "Nee. Alleen op de twee hierboven genoemde sites."
+    },
+    {
+      "title": "Toont het advertenties?",
+      "body": "Nee."
+    },
+    {
+      "title": "Waar komen de bestanden terecht?",
+      "body": "In Downloads/wx of Downloads/xhs, in een map met de naam van de auteur en de datum. De instelling ‘Map per bericht’ kun je uitzetten."
+    }
+  ],
+  "privacyTitle": "Privacy",
+  "privacy": "De extensie stuurt niets over jou of je surfgedrag ergens naartoe. Je instellingen worden bewaard in de extensieopslag van je browser. Afbeeldingen worden opgehaald van de eigen afbeeldingsservers van het bericht en op je computer opgeslagen.",
+  "promises": [
+    "Er wordt niets geüpload",
+    "Geen account nodig",
+    "Bestanden openen ook offline"
+  ],
+  "privacyLink": "Privacybeleid",
+  "support": "Ondersteuning"
+}

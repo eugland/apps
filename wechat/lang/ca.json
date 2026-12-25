@@ -1,0 +1,105 @@
+{
+  "lang": "ca",
+  "dir": "ltr",
+  "images": "images/i18n/ca/",
+  "title": "Baixada d'imatges de WeChat i Xiaohongshu",
+  "description": "No oficial: desa totes les imatges d'una publicació de WeChat o Xiaohongshu amb un clic, amb noms de fitxer ordenables i amb autor.",
+  "headline": "Desa totes les imatges d'una publicació d'un clic",
+  "lead": "Obre un article de WeChat o una nota de Xiaohongshu i desa-ho com a imatges, un sol fitxer HTML o una imatge llarga.",
+  "addChrome": "Afegeix a Chrome",
+  "addEdge": "Afegeix a Edge",
+  "addFirefox": "Afegeix a Firefox",
+  "soon": "Properament",
+  "shots": "Captures de pantalla",
+  "tour": [
+    {
+      "title": "Tota la publicació d'un clic",
+      "body": ""
+    },
+    {
+      "title": "Un botó a la pàgina",
+      "body": "Fes-hi clic o prem Alt+Shift+D. Al seu menú tries què desa: imatges, HTML o una imatge llarga."
+    },
+    {
+      "title": "Comparteix una imatge llarga",
+      "body": "Tota la publicació, text i imatges, en una sola imatge llarga. Envia-la a qualsevol xat; s'obre a tots els mòbils."
+    },
+    {
+      "title": "Tria exactament les imatges que vulguis",
+      "body": "Previsualitza cada imatge i desmarca les que no vulguis. Els fitxers es numeren en ordre de lectura i es nomenen per autor i data."
+    },
+    {
+      "title": "WeChat i Xiaohongshu, en privat",
+      "body": "Tot es desa al teu propi ordinador."
+    }
+  ],
+  "note": "Eina no oficial. No està vinculada a Tencent, WeChat ni Xiaohongshu, ni avalada ni patrocinada per cap d'ells.",
+  "formatsTitle": "Tres formats",
+  "formats": [
+    {
+      "title": "Imatges",
+      "body": "Totes les imatges de la publicació, en ordre de lectura, una carpeta per publicació. Exemple de nom: wx_author_20261218_1432_01.jpg."
+    },
+    {
+      "title": "HTML",
+      "body": "Tota la publicació, text i imatges, en un sol fitxer .html. S'obre en qualsevol navegador sense connexió a internet."
+    },
+    {
+      "title": "Imatge llarga",
+      "body": "Tota la publicació en un sol JPEG alt (diversos si la publicació és molt llarga). Envia-la per qualsevol aplicació de xat; s'obre a tots els mòbils."
+    }
+  ],
+  "stepsTitle": "Com s'utilitza",
+  "steps": [
+    "Obre un article o una nota.",
+    "Fes clic a la icona de l'extensió o al botó rodó de la pàgina, o prem Alt+Shift+D.",
+    "Tria «Baixa», «Desa com a HTML» o «Desa com a imatge llarga»."
+  ],
+  "stepsEnd": "Els fitxers es desen a la carpeta Baixades, dins d'una carpeta amb el nom de l'autor i la data de la publicació.",
+  "detailsTitle": "Detalls",
+  "details": [
+    "Tria a partir de les miniatures quines imatges vols desar.",
+    "El botó rodó té un petit menú: tria què desen el botó i la drecera.",
+    "Les imatges petites, com les icones, s'ometen. El límit de mida el decideixes tu.",
+    "Un segon clic sobreescriu els mateixos fitxers, sense còpies amb «(1)».",
+    "Les baixades fallides es poden tornar a provar amb un clic.",
+    "Configuració: prefix del nom de fitxer, una carpeta per publicació, títol de la publicació als noms de fitxer, cantonada del botó, cada lloc activat o desactivat.",
+    "Aspecte clar i fosc. Interfície en 51 idiomes."
+  ],
+  "faqTitle": "Preguntes i respostes",
+  "faq": [
+    {
+      "title": "Puja res enlloc?",
+      "body": "No. No té servidor, ni compte, ni analítiques. Els fitxers només es desen al teu ordinador."
+    },
+    {
+      "title": "Desa vídeos?",
+      "body": "No. D'una publicació de vídeo només es desa la imatge de portada. Les fotos en directe es desen com a imatges fixes."
+    },
+    {
+      "title": "Pot desar un perfil sencer o moltes publicacions alhora?",
+      "body": "No. Desa la publicació que tens oberta a la pestanya."
+    },
+    {
+      "title": "Funciona en altres llocs web?",
+      "body": "No. Només als dos llocs esmentats més amunt."
+    },
+    {
+      "title": "Mostra anuncis?",
+      "body": "No."
+    },
+    {
+      "title": "On van els fitxers?",
+      "body": "A Downloads/wx o Downloads/xhs, dins d'una carpeta amb el nom de l'autor i la data. L'opció «Una carpeta per publicació» es pot desactivar."
+    }
+  ],
+  "privacyTitle": "Privadesa",
+  "privacy": "L'extensió no envia res sobre tu ni sobre la teva navegació a cap lloc. La teva configuració es guarda a l'emmagatzematge d'extensions del navegador. Les imatges s'obtenen dels servidors d'imatges de la mateixa publicació i es desen al teu ordinador.",
+  "promises": [
+    "No es puja res",
+    "No cal cap compte",
+    "Fitxers usables sense xarxa"
+  ],
+  "privacyLink": "Política de privadesa",
+  "support": "Assistència"
+}

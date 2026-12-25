@@ -1,0 +1,38 @@
+Neoficialus įrankis. Jis nėra susijęs su „Tencent“, „WeChat“ ar „Xiaohongshu“, jų nepatvirtintas ir neremiamas.
+
+„Vaizdai“ – tai „Chrome“ plėtinys, kuris kortelėje atidarytą įrašą išsaugo jūsų kompiuteryje. Jis veikia su „WeChat“ viešųjų paskyrų straipsniais (mp.weixin.qq.com) ir „Xiaohongshu“ („rednote“) užrašais. Vienu paspaudimu įrašas išsaugomas vienu iš trijų formatų: vaizdai kaip sunumeruoti failai, vienas HTML failas arba vienas ilgas vaizdas.
+
+KAM JIS SKIRTAS
+Skaitytojams, kurie renka įrašų vaizdus, autoriams, kurie daro savo straipsnių atsargines kopijas, ir visiems, kurie nori nusiųsti draugui visą įrašą kaip vieną vaizdą.
+
+TRYS FORMATAI
+- Vaizdai: visi įrašo vaizdai skaitymo tvarka, po vieną aplanką kiekvienam įrašui. Pavadinimo pavyzdys: wx_author_20261218_1432_01.jpg.
+- HTML: visas įrašas, tekstas ir vaizdai, viename .html faile. Jis atsidaro bet kurioje naršyklėje be interneto ryšio.
+- Ilgas vaizdas: visas įrašas kaip vienas aukštas JPEG vaizdas (labai ilgo įrašo atveju – keli). Nusiųskite jį bet kuria pokalbių programėle; jis atsidaro bet kuriame telefone.
+
+KAIP NAUDOTI
+1. Atidarykite straipsnį arba užrašą.
+2. Spustelėkite plėtinio piktogramą ar apvalų mygtuką puslapyje arba paspauskite Alt+Shift+D.
+3. Pasirinkite „Atsisiųsti“, „Išsaugoti kaip HTML“ arba „Išsaugoti kaip ilgą vaizdą“.
+Failai išsaugomi aplanke „Atsisiuntimai“, aplanke su įrašo autoriaus vardu ir data.
+
+IŠSAMIAU
+- Pasirinkite, kuriuos vaizdus išsaugoti, iš miniatiūrų.
+- Apvalus mygtukas turi nedidelį meniu: pasirinkite, ką išsaugo mygtukas ir spartusis klavišas.
+- Maži vaizdai, pavyzdžiui, piktogramos, praleidžiami. Dydžio ribą nustatote jūs.
+- Spustelėjus dar kartą, tie patys failai perrašomi ir „(1)“ kopijų neatsiranda.
+- Nepavykusius atsisiuntimus galima pakartoti vienu paspaudimu.
+- Nustatymai: failo pavadinimo priešdėlis, aplankas kiekvienam įrašui, įrašo pavadinimas failų pavadinimuose, mygtuko kampas, kiekvienos svetainės įjungimas ar išjungimas.
+- Šviesi ir tamsi išvaizda. Sąsaja 51 kalba.
+
+KLAUSIMAI IR ATSAKYMAI
+Ar jis ką nors įkelia? Ne. Jis neturi nei serverio, nei paskyros, nei analitikos. Failai išsaugomi tik jūsų kompiuteryje.
+Ar jis išsaugo vaizdo įrašus? Ne. Iš įrašo su vaizdo įrašu išsaugomas tik viršelio vaizdas. Gyvos nuotraukos išsaugomos kaip nejudantys vaizdai.
+Ar galima vienu metu išsaugoti visą profilį ar daug įrašų? Ne. Jis išsaugo vieną jūsų kortelėje atidarytą įrašą.
+Ar jis veikia kitose svetainėse? Ne. Tik dviejose aukščiau nurodytose svetainėse.
+Ar jis rodo reklamas? Ne.
+Kur patenka failai? Į Downloads/wx arba Downloads/xhs, į aplanką su autoriaus vardu ir data. Nustatymą „Aplankas kiekvienam įrašui“ galima išjungti.
+Kaip pakeisti spartųjį klavišą? Atidarykite chrome://extensions/shortcuts.
+
+PRIVATUMAS
+Plėtinys niekur nesiunčia jokios informacijos apie jus ar jūsų naršymą. Jūsų nustatymai laikomi naršyklės plėtinių saugykloje. Vaizdai gaunami iš paties įrašo vaizdų serverių ir išsaugomi jūsų kompiuteryje.

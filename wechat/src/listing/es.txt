@@ -1,0 +1,38 @@
+Herramienta no oficial. No está afiliada a Tencent, WeChat ni Xiaohongshu, ni cuenta con su respaldo o patrocinio.
+
+Post Imagen es una extensión de Chrome que guarda en tu propio ordenador la publicación que tienes abierta en la pestaña. Funciona con los artículos de cuentas públicas de WeChat (mp.weixin.qq.com) y con las notas de Xiaohongshu (rednote). Con un clic guardas la publicación en uno de tres formatos: sus imágenes como archivos numerados, un solo archivo HTML o una sola imagen larga.
+
+PARA QUIÉN ES
+Lectores que coleccionan las imágenes de una publicación, autores que guardan copias de seguridad de sus propios artículos y cualquiera que quiera enviar una publicación entera a un amigo como una sola imagen.
+
+TRES FORMATOS
+- Imágenes: todas las imágenes de la publicación, en orden de lectura, una carpeta por publicación. Nombre de ejemplo: wx_author_20261218_1432_01.jpg.
+- HTML: la publicación completa, texto e imágenes, en un solo archivo .html. Se abre en cualquier navegador sin conexión a internet.
+- Imagen larga: la publicación completa como un único JPEG alto (varios si la publicación es muy larga). Envíala por cualquier app de mensajería; se abre en cualquier móvil.
+
+CÓMO SE USA
+1. Abre un artículo o una nota.
+2. Haz clic en el icono de la extensión o en el botón redondo de la página, o pulsa Alt+Shift+D.
+3. Elige Descargar, Guardar como HTML o Guardar como imagen larga.
+Los archivos se guardan en tu carpeta Descargas, dentro de una carpeta con el nombre del autor y la fecha de la publicación.
+
+DETALLES
+- Elige qué imágenes guardar a partir de las miniaturas.
+- El botón redondo tiene un pequeño menú: elige qué guardan el botón y el atajo.
+- Las imágenes pequeñas, como los iconos, se omiten. Tú decides el límite de tamaño.
+- Un segundo clic sobrescribe los mismos archivos, sin copias "(1)".
+- Las descargas fallidas se pueden reintentar con un clic.
+- Configuración: prefijo del nombre de archivo, una carpeta por publicación, título de la publicación en los nombres de archivo, esquina del botón, activar o desactivar cada sitio.
+- Apariencia clara y oscura. Interfaz en 51 idiomas.
+
+PREGUNTAS Y RESPUESTAS
+¿Sube algo a internet? No. No tiene servidor, ni cuenta, ni analíticas. Los archivos solo se guardan en tu ordenador.
+¿Guarda vídeos? No. De una publicación de vídeo solo se guarda la imagen de portada. Las Live Photos se guardan como imágenes fijas.
+¿Puede guardar un perfil entero o muchas publicaciones a la vez? No. Guarda solo la publicación que tienes abierta en la pestaña.
+¿Funciona en otros sitios web? No. Solo en los dos sitios mencionados arriba.
+¿Muestra anuncios? No.
+¿Dónde se guardan los archivos? En Downloads/wx o Downloads/xhs, dentro de una carpeta con el nombre del autor y la fecha. La carpeta por publicación se puede desactivar.
+¿Cómo cambio el atajo? Abre chrome://extensions/shortcuts.
+
+PRIVACIDAD
+La extensión no envía a ningún sitio nada sobre ti ni sobre tu navegación. Tu configuración se guarda en el almacenamiento de extensiones de tu navegador. Las imágenes se obtienen de los servidores de imágenes de la propia publicación y se guardan en tu ordenador.

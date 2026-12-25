@@ -1,0 +1,38 @@
+Nem hivatalos eszköz. Nem áll kapcsolatban a Tencenttel, a WeChattel vagy a Xiaohongshuval, és egyikük sem hagyta jóvá vagy szponzorálta.
+
+A Képletöltő egy Chrome-bővítmény, amely a lapon éppen megnyitott bejegyzést a saját számítógépére menti. A WeChat nyilvános fiókjainak cikkein (mp.weixin.qq.com) és a Xiaohongshu (rednote) jegyzetein működik. Egy kattintással három formátum egyikében menti a bejegyzést: a képeit számozott fájlokként, egyetlen HTML-fájlként vagy egyetlen hosszú képként.
+
+KINEK SZÓL
+Olvasóknak, akik egy bejegyzés képeit gyűjtik, szerzőknek, akik a saját cikkeikről biztonsági másolatot készítenek, és mindenkinek, aki egy teljes bejegyzést egyetlen képként küldene el egy barátjának.
+
+HÁROM FORMÁTUM
+- Képek: a bejegyzés minden képe, olvasási sorrendben, bejegyzésenként egy mappában. Példanév: wx_author_20261218_1432_01.jpg.
+- HTML: a teljes bejegyzés, szöveggel és képekkel, egyetlen .html fájlban. Bármely böngészőben megnyílik, internetkapcsolat nélkül is.
+- Hosszú kép: a teljes bejegyzés egyetlen magas JPEG-képként (nagyon hosszú bejegyzésnél több képben). Bármely csevegőalkalmazásban elküldhető, és minden telefonon megnyílik.
+
+HASZNÁLAT
+1. Nyisson meg egy cikket vagy jegyzetet.
+2. Kattintson a bővítmény ikonjára vagy az oldalon lévő kerek gombra, vagy nyomja meg az Alt+Shift+D billentyűkombinációt.
+3. Válassza a "Letöltés", a "Mentés HTML-ként" vagy a "Mentés hosszú képként" lehetőséget.
+A fájlok a "Letöltések" mappába kerülnek, egy, a bejegyzés szerzőjéről és dátumáról elnevezett mappába.
+
+RÉSZLETEK
+- A bélyegképek alapján kiválaszthatja, mely képeket szeretné menteni.
+- A kerek gombnak van egy kis menüje: itt választhatja ki, mit mentsen a gomb és a gyorsbillentyű.
+- A kis képeket, például az ikonokat, kihagyja. A mérethatárt Ön állítja be.
+- A második kattintás ugyanazokat a fájlokat írja felül, "(1)" jelű másolatok nélkül.
+- A sikertelen letöltések egy kattintással újrapróbálhatók.
+- Beállítások: fájlnév előtag, mappa bejegyzésenként, a bejegyzés címe a fájlnevekben, a gomb sarka, az egyes webhelyek be- vagy kikapcsolása.
+- Világos és sötét megjelenés. Felület 51 nyelven.
+
+KÉRDÉSEK ÉS VÁLASZOK
+Feltölt bármit? Nem. Nincs szerver, nincs fiók és nincs analitika. A fájlokat csak az Ön számítógépére menti.
+Menti a videókat? Nem. Videós bejegyzésnél csak a borítóképet menti. Az élő fotókat állóképként menti.
+Le tud menteni egy teljes profilt vagy egyszerre több bejegyzést? Nem. A lapon megnyitott egyetlen bejegyzést menti.
+Működik más webhelyeken? Nem. Csak a fent említett két webhelyen.
+Jelenít meg hirdetéseket? Nem.
+Hová kerülnek a fájlok? A Downloads/wx vagy a Downloads/xhs mappán belül egy, a szerzőről és a dátumról elnevezett mappába. A bejegyzésenkénti mappa kikapcsolható.
+Hogyan módosíthatom a gyorsbillentyűt? Nyissa meg a chrome://extensions/shortcuts oldalt.
+
+ADATVÉDELEM
+A bővítmény semmit nem küld sehova Önről vagy a böngészéséről. A beállításai a böngészője bővítménytárhelyén maradnak. A képeket a bejegyzés saját képszervereiről tölti le, és az Ön számítógépére menti.

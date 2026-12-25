@@ -1,0 +1,105 @@
+{
+  "lang": "id",
+  "dir": "ltr",
+  "images": "images/i18n/id/",
+  "title": "Unduh Gambar Postingan untuk WeChat & Xiaohongshu",
+  "description": "Tidak resmi: simpan semua gambar postingan WeChat atau catatan Xiaohongshu sekali klik, dengan nama file berurutan berlabel penulis.",
+  "headline": "Simpan semua gambar postingan dalam satu klik",
+  "lead": "Buka artikel WeChat atau catatan Xiaohongshu, lalu simpan sebagai gambar, satu file HTML, atau gambar panjang.",
+  "addChrome": "Tambahkan ke Chrome",
+  "addEdge": "Tambahkan ke Edge",
+  "addFirefox": "Tambahkan ke Firefox",
+  "soon": "Segera hadir",
+  "shots": "Tangkapan layar",
+  "tour": [
+    {
+      "title": "Seluruh postingan, satu klik",
+      "body": ""
+    },
+    {
+      "title": "Satu tombol di halaman",
+      "body": "Klik atau tekan Alt+Shift+D. Menunya menentukan apa yang disimpan: gambar, HTML, atau gambar panjang."
+    },
+    {
+      "title": "Bagikan jadi gambar panjang",
+      "body": "Seluruh postingan, teks dan gambar, dalam satu gambar panjang. Kirim ke chat mana pun; bisa dibuka di semua ponsel."
+    },
+    {
+      "title": "Pilih persis gambar yang Anda mau",
+      "body": "Pratinjau setiap gambar dan hapus centang yang tidak perlu. File diberi nomor sesuai urutan baca dan dinamai menurut penulis dan tanggal."
+    },
+    {
+      "title": "WeChat dan Xiaohongshu, tetap privat",
+      "body": "Semua tersimpan di komputer Anda sendiri."
+    }
+  ],
+  "note": "Alat tidak resmi. Tidak berafiliasi dengan, didukung oleh, atau disponsori oleh Tencent, WeChat, maupun Xiaohongshu.",
+  "formatsTitle": "Tiga format",
+  "formats": [
+    {
+      "title": "Gambar",
+      "body": "Setiap gambar dalam postingan, sesuai urutan baca, satu folder per postingan. Contoh nama: wx_author_20261218_1432_01.jpg."
+    },
+    {
+      "title": "HTML",
+      "body": "Seluruh postingan, teks dan gambar, dalam satu file .html. File ini bisa dibuka di browser apa pun tanpa koneksi internet."
+    },
+    {
+      "title": "Gambar panjang",
+      "body": "Seluruh postingan sebagai satu gambar JPEG yang tinggi (beberapa gambar untuk postingan yang sangat panjang). Kirim lewat aplikasi chat apa pun; gambar ini bisa dibuka di semua ponsel."
+    }
+  ],
+  "stepsTitle": "Cara menggunakan",
+  "steps": [
+    "Buka artikel atau catatan.",
+    "Klik ikon ekstensi atau tombol bulat di halaman, atau tekan Alt+Shift+D.",
+    "Pilih \"Unduh\", \"Simpan sebagai HTML\", atau \"Simpan sebagai gambar panjang\"."
+  ],
+  "stepsEnd": "File disimpan di folder \"Unduhan\" Anda, dalam folder yang diberi nama sesuai penulis dan tanggal postingan.",
+  "detailsTitle": "Detail",
+  "details": [
+    "Pilih gambar yang ingin disimpan dari thumbnail.",
+    "Tombol bulat punya menu kecil: pilih apa yang disimpan oleh tombol dan pintasan.",
+    "Gambar kecil seperti ikon dilewati. Anda yang menentukan batas ukurannya.",
+    "Klik kedua menimpa file yang sama, tanpa salinan \"(1)\".",
+    "Unduhan yang gagal bisa dicoba lagi dengan satu klik.",
+    "Pengaturan: awalan nama file, folder per postingan, judul postingan di nama file, sudut tombol, aktif atau mati untuk setiap situs.",
+    "Tampilan terang dan gelap. Antarmuka dalam 51 bahasa."
+  ],
+  "faqTitle": "Tanya jawab",
+  "faq": [
+    {
+      "title": "Apakah ekstensi ini mengunggah sesuatu?",
+      "body": "Tidak. Tidak ada server, tidak ada akun, dan tidak ada analitik. File hanya disimpan di komputer Anda."
+    },
+    {
+      "title": "Apakah video ikut disimpan?",
+      "body": "Tidak. Dari postingan video, hanya gambar sampulnya yang disimpan. Foto live disimpan sebagai gambar diam."
+    },
+    {
+      "title": "Bisakah menyimpan seluruh profil atau banyak postingan sekaligus?",
+      "body": "Tidak. Ekstensi ini menyimpan satu postingan yang terbuka di tab Anda."
+    },
+    {
+      "title": "Apakah bisa dipakai di situs web lain?",
+      "body": "Tidak. Hanya di dua situs yang disebutkan di atas."
+    },
+    {
+      "title": "Apakah ada iklan?",
+      "body": "Tidak."
+    },
+    {
+      "title": "Ke mana file disimpan?",
+      "body": "Ke Downloads/wx atau Downloads/xhs, dalam folder yang diberi nama sesuai penulis dan tanggal. Folder per postingan bisa dimatikan."
+    }
+  ],
+  "privacyTitle": "Privasi",
+  "privacy": "Ekstensi ini tidak mengirim apa pun tentang Anda atau aktivitas penjelajahan Anda ke mana pun. Pengaturan Anda disimpan di penyimpanan ekstensi browser Anda. Gambar diambil dari server gambar milik postingan itu sendiri dan disimpan ke komputer Anda.",
+  "promises": [
+    "Tidak ada yang diunggah",
+    "Tidak perlu akun",
+    "File bisa dibuka offline"
+  ],
+  "privacyLink": "Kebijakan privasi",
+  "support": "Dukungan"
+}

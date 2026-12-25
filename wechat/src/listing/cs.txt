@@ -1,0 +1,38 @@
+Neoficiální nástroj. Není přidružen ke společnosti Tencent ani ke službám WeChat či Xiaohongshu a není jimi schválen ani sponzorován.
+
+WeChat foto je rozšíření pro Chrome, které uloží příspěvek otevřený na vaší kartě do vašeho vlastního počítače. Funguje s články veřejných účtů WeChat (mp.weixin.qq.com) a s poznámkami na Xiaohongshu (rednote). Jedním kliknutím příspěvek uložíte v jednom ze tří formátů: jeho obrázky jako číslované soubory, jeden soubor HTML nebo jeden dlouhý obrázek.
+
+PRO KOHO JE
+Pro čtenáře, kteří si sbírají obrázky z příspěvků, pro autory, kteří zálohují své vlastní články, a pro každého, kdo chce poslat kamarádovi celý příspěvek jako jediný obrázek.
+
+TŘI FORMÁTY
+- Obrázky: všechny obrázky z příspěvku v pořadí čtení, pro každý příspěvek jedna složka. Příklad názvu: wx_author_20261218_1432_01.jpg.
+- HTML: celý příspěvek, text i obrázky, v jediném souboru .html. Otevře se v jakémkoli prohlížeči i bez připojení k internetu.
+- Dlouhý obrázek: celý příspěvek jako jeden vysoký JPEG (u velmi dlouhého příspěvku několik). Pošlete ho v jakékoli chatovací aplikaci; otevře se na každém telefonu.
+
+JAK NA TO
+1. Otevřete článek nebo poznámku.
+2. Klikněte na ikonu rozšíření nebo na kulaté tlačítko na stránce, nebo stiskněte Alt+Shift+D.
+3. Zvolte „Stáhnout“, „Uložit jako HTML“ nebo „Uložit jako dlouhý obrázek“.
+Soubory se uloží do složky Stažené soubory, do podsložky pojmenované podle autora a data příspěvku.
+
+PODROBNOSTI
+- Podle náhledů vyberte, které obrázky chcete uložit.
+- Kulaté tlačítko má malou nabídku: zvolte, co tlačítko a zkratka uloží.
+- Malé obrázky, například ikony, se přeskakují. Limit velikosti si nastavíte sami.
+- Druhé kliknutí přepíše stejné soubory, bez kopií s „(1)“.
+- Neúspěšná stahování lze zopakovat jedním kliknutím.
+- Nastavení: předpona názvu souboru, složka pro každý příspěvek, název příspěvku v názvech souborů, roh tlačítka, zapnutí či vypnutí jednotlivých webů.
+- Světlý a tmavý vzhled. Rozhraní v 51 jazycích.
+
+OTÁZKY A ODPOVĚDI
+Nahrává někam něco? Ne. Nemá žádný server, žádný účet ani žádnou analytiku. Soubory se ukládají jen do vašeho počítače.
+Ukládá videa? Ne. U videopříspěvku se uloží jen úvodní obrázek. Živé fotky se ukládají jako statické obrázky.
+Umí uložit celý profil nebo mnoho příspěvků najednou? Ne. Uloží ten jeden příspěvek, který máte otevřený na kartě.
+Funguje i na jiných webech? Ne. Jen na dvou výše uvedených webech.
+Zobrazuje reklamy? Ne.
+Kam se soubory ukládají? Do Downloads/wx nebo Downloads/xhs, do složky pojmenované podle autora a data. Volbu „Složka pro každý příspěvek“ lze vypnout.
+Jak změním zkratku? Otevřete chrome://extensions/shortcuts.
+
+SOUKROMÍ
+Rozšíření nikam neodesílá nic o vás ani o tom, co prohlížíte. Vaše nastavení se ukládá do úložiště rozšíření ve vašem prohlížeči. Obrázky se stahují z obrázkových serverů samotného příspěvku a ukládají se do vašeho počítače.

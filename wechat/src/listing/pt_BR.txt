@@ -1,0 +1,38 @@
+Ferramenta não oficial. Não é afiliada à Tencent, ao WeChat ou ao Xiaohongshu, nem endossada ou patrocinada por eles.
+
+“Imagens post” é uma extensão do Chrome que salva no seu próprio computador a publicação aberta na sua aba. Funciona em artigos de contas públicas do WeChat (mp.weixin.qq.com) e em notas do Xiaohongshu (rednote). Com um clique, a publicação é salva em um de três formatos: as imagens como arquivos numerados, um único arquivo HTML ou uma única imagem longa.
+
+PARA QUEM É
+Leitores que colecionam as imagens de uma publicação, autores que fazem backup dos próprios artigos e qualquer pessoa que queira enviar uma publicação inteira a um amigo como uma única imagem.
+
+TRÊS FORMATOS
+- Imagens: todas as imagens da publicação, na ordem de leitura, uma pasta por publicação. Exemplo de nome: wx_author_20261218_1432_01.jpg.
+- HTML: a publicação inteira, texto e imagens, em um único arquivo .html. Abre em qualquer navegador, sem conexão com a internet.
+- Imagem longa: a publicação inteira como um único JPEG alto (vários, se a publicação for muito longa). Envie por qualquer app de mensagens; ela abre em qualquer celular.
+
+COMO USAR
+1. Abra um artigo ou uma nota.
+2. Clique no ícone da extensão ou no botão redondo na página, ou pressione Alt+Shift+D.
+3. Escolha “Baixar”, “Salvar como HTML” ou “Salvar como imagem longa”.
+Os arquivos vão para a pasta Downloads, dentro de uma pasta com o nome do autor da publicação e a data.
+
+DETALHES
+- Escolha nas miniaturas quais imagens salvar.
+- O botão redondo tem um pequeno menu: escolha o que o botão e o atalho salvam.
+- Imagens pequenas, como ícones, são ignoradas. Você define o limite de tamanho.
+- Clicar de novo substitui os mesmos arquivos, sem criar cópias “(1)”.
+- Os downloads que falharem podem ser repetidos com um clique.
+- Configurações: prefixo do nome do arquivo, pasta por publicação, título da publicação no nome dos arquivos, canto do botão, cada site ativado ou desativado.
+- Aparência clara e escura. Interface em 51 idiomas.
+
+PERGUNTAS E RESPOSTAS
+Envia alguma coisa para a internet? Não. Não tem servidor, conta nem análise de uso. Os arquivos ficam salvos apenas no seu computador.
+Salva vídeos? Não. De uma publicação de vídeo, só a imagem de capa é salva. As Live Photos são salvas como imagens estáticas.
+Dá para salvar um perfil inteiro ou várias publicações de uma vez? Não. Ela salva só a publicação aberta na sua aba.
+Funciona em outros sites? Não. Só nos dois sites citados acima.
+Mostra anúncios? Não.
+Para onde vão os arquivos? Para Downloads/wx ou Downloads/xhs, em uma pasta com o nome do autor e a data. A pasta por publicação pode ser desativada.
+Como mudo o atalho? Abra chrome://extensions/shortcuts.
+
+PRIVACIDADE
+A extensão não envia nada sobre você ou sua navegação para lugar nenhum. Suas configurações ficam no armazenamento de extensões do navegador. As imagens são baixadas dos próprios servidores de imagens da publicação e salvas no seu computador.

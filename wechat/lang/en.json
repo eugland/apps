@@ -1,0 +1,105 @@
+{
+  "lang": "en",
+  "dir": "ltr",
+  "images": "images/i18n/en/",
+  "title": "WeChat rednote Image Post Downloader",
+  "description": "Unofficial: save every image of a WeChat post or Xiaohongshu note in one click, with sortable, author-tagged filenames.",
+  "headline": "Save all images of a post in one click",
+  "lead": "Open a WeChat article or a Xiaohongshu note and save it as images, one HTML file, or a long image.",
+  "addChrome": "Add to Chrome",
+  "addEdge": "Add to Edge",
+  "addFirefox": "Add to Firefox",
+  "soon": "Coming soon",
+  "shots": "Screenshots",
+  "tour": [
+    {
+      "title": "Save a whole post in one click",
+      "body": ""
+    },
+    {
+      "title": "One button on the page",
+      "body": "Click it or press Alt+Shift+D. Its menu sets what it saves: images, HTML or a long image."
+    },
+    {
+      "title": "Share it as a long image",
+      "body": "The whole post, text and pictures, as one tall picture. Send it in any chat; it opens on every phone."
+    },
+    {
+      "title": "Pick exactly the images you want",
+      "body": "Preview every image and untick the rest. Files are numbered in reading order and named by author and date."
+    },
+    {
+      "title": "WeChat and Xiaohongshu, kept private",
+      "body": "Everything is saved on your own computer."
+    }
+  ],
+  "note": "Unofficial tool. Not affiliated with, endorsed by or sponsored by Tencent, WeChat or Xiaohongshu.",
+  "formatsTitle": "Three formats",
+  "formats": [
+    {
+      "title": "Images",
+      "body": "Every picture in the post, in reading order, one folder per post. Example name: wx_author_20261218_1432_01.jpg."
+    },
+    {
+      "title": "HTML",
+      "body": "The whole post, text and pictures, in a single .html file. It opens in any browser with no internet connection."
+    },
+    {
+      "title": "Long image",
+      "body": "The whole post as one tall JPEG (several for a very long post). Send it in any chat app; it opens on every phone."
+    }
+  ],
+  "stepsTitle": "How to use",
+  "steps": [
+    "Open an article or a note.",
+    "Click the extension icon or the round button on the page, or press Alt+Shift+D.",
+    "Choose Download, Save as HTML or Save as long image."
+  ],
+  "stepsEnd": "The files go to your Downloads folder, in a folder named after the post's author and date.",
+  "detailsTitle": "Details",
+  "details": [
+    "Pick which pictures to save, from thumbnails.",
+    "The round button has a small menu: choose what the button and the shortcut save.",
+    "Small pictures such as icons are skipped. You set the size limit.",
+    "A second click saves over the same files, with no \"(1)\" copies.",
+    "Failed downloads can be retried with one click.",
+    "Settings: filename prefix, folder per post, post title in filenames, the button's corner, each site on or off.",
+    "Light and dark appearance. Interface in 51 languages."
+  ],
+  "faqTitle": "Questions and answers",
+  "faq": [
+    {
+      "title": "Does it upload anything?",
+      "body": "No. It has no server, no account and no analytics. Files are saved on your computer only."
+    },
+    {
+      "title": "Does it save videos?",
+      "body": "No. A video post saves its cover picture only. Live photos are saved as still pictures."
+    },
+    {
+      "title": "Can it save a whole profile or many posts at once?",
+      "body": "No. It saves the one post open in your tab."
+    },
+    {
+      "title": "Does it work on other websites?",
+      "body": "No. Only on the two sites named above."
+    },
+    {
+      "title": "Does it show ads?",
+      "body": "No."
+    },
+    {
+      "title": "Where do the files go?",
+      "body": "Downloads/wx or Downloads/xhs, in a folder named after the author and date. The folder per post can be turned off."
+    }
+  ],
+  "privacyTitle": "Privacy",
+  "privacy": "The extension sends nothing about you or your browsing anywhere. Your settings are kept in your browser's extension storage. Pictures are fetched from the post's own image servers and saved to your computer.",
+  "promises": [
+    "Nothing is uploaded",
+    "No account needed",
+    "Saved files open offline"
+  ],
+  "privacyLink": "Privacy policy",
+  "support": "Support"
+}

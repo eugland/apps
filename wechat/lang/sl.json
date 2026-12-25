@@ -1,0 +1,105 @@
+{
+  "lang": "sl",
+  "dir": "ltr",
+  "images": "images/i18n/sl/",
+  "title": "Prenos slik iz objav WeChat in Xiaohongshu",
+  "description": "Neuradno: shranite vse slike objave WeChat ali zapiska Xiaohongshu z enim klikom, z razvrstljivimi imeni datotek z oznako avtorja.",
+  "headline": "Shranite vse slike objave z enim klikom",
+  "lead": "Odprite članek WeChat ali zapis Xiaohongshu in ga shranite kot slike, eno datoteko HTML ali dolgo sliko.",
+  "addChrome": "Dodaj v Chrome",
+  "addEdge": "Dodaj v Edge",
+  "addFirefox": "Dodaj v Firefox",
+  "soon": "Kmalu",
+  "shots": "Posnetki zaslona",
+  "tour": [
+    {
+      "title": "Celotna objava z enim klikom",
+      "body": ""
+    },
+    {
+      "title": "En gumb na strani",
+      "body": "Kliknite ga ali pritisnite Alt+Shift+D. V njegovem meniju izberete, kaj shrani: slike, HTML ali dolgo sliko."
+    },
+    {
+      "title": "Delite kot dolgo sliko",
+      "body": "Celotna objava, besedilo in slike, v eni dolgi sliki. Pošljite jo v katerikoli klepet; odpre se na vsakem telefonu."
+    },
+    {
+      "title": "Izberite natanko tiste slike, ki jih želite",
+      "body": "Predoglejte vsako sliko in odznačite nepotrebne. Datoteke so oštevilčene po vrstnem redu branja in poimenovane po avtorju in datumu."
+    },
+    {
+      "title": "WeChat in Xiaohongshu, zasebno",
+      "body": "Vse se shrani na vaš lastni računalnik."
+    }
+  ],
+  "note": "Neuradno orodje. Tencent, WeChat in Xiaohongshu z njim niso povezani, ga ne odobravajo in ne sponzorirajo.",
+  "formatsTitle": "Trije formati",
+  "formats": [
+    {
+      "title": "Slike",
+      "body": "Vse slike iz objave po vrstnem redu branja, za vsako objavo svoja mapa. Primer imena: wx_author_20261218_1432_01.jpg."
+    },
+    {
+      "title": "HTML",
+      "body": "Cela objava, besedilo in slike, v eni datoteki .html. Odpre se v vsakem brskalniku, tudi brez internetne povezave."
+    },
+    {
+      "title": "Dolga slika",
+      "body": "Cela objava kot ena visoka slika JPEG (pri zelo dolgi objavi več). Pošljite jo v kateri koli aplikaciji za klepet; odpre se na vsakem telefonu."
+    }
+  ],
+  "stepsTitle": "Kako uporabljati",
+  "steps": [
+    "Odprite članek ali zapisek.",
+    "Kliknite ikono razširitve ali okrogli gumb na strani oziroma pritisnite Alt+Shift+D.",
+    "Izberite „Prenesi“, „Shrani kot HTML“ ali „Shrani kot dolgo sliko“."
+  ],
+  "stepsEnd": "Datoteke se shranijo v mapo Prenosi, v podmapo z imenom avtorja objave in datumom.",
+  "detailsTitle": "Podrobnosti",
+  "details": [
+    "Na sličicah izberite, katere slike želite shraniti.",
+    "Okrogli gumb ima majhen meni: izberite, kaj shranita gumb in bližnjica.",
+    "Majhne slike, kot so ikone, se preskočijo. Mejo velikosti določite sami.",
+    "Ponoven klik prepiše iste datoteke, brez kopij „(1)“.",
+    "Neuspele prenose lahko ponovite z enim klikom.",
+    "Nastavitve: predpona imena datoteke, mapa za vsako objavo, naslov objave v imenih datotek, kot gumba, vklop ali izklop posameznih spletnih mest.",
+    "Svetel in temen videz. Vmesnik v 51 jezikih."
+  ],
+  "faqTitle": "Vprašanja in odgovori",
+  "faq": [
+    {
+      "title": "Ali kaj naloži na splet?",
+      "body": "Ne. Nima ne strežnika ne računa ne analitike. Datoteke se shranijo samo v vaš računalnik."
+    },
+    {
+      "title": "Ali shranjuje videoposnetke?",
+      "body": "Ne. Pri video objavi se shrani samo naslovna slika. Žive fotografije se shranijo kot mirujoče slike."
+    },
+    {
+      "title": "Ali lahko shrani cel profil ali več objav hkrati?",
+      "body": "Ne. Shrani eno objavo, tisto, ki je odprta v zavihku."
+    },
+    {
+      "title": "Ali deluje na drugih spletnih mestih?",
+      "body": "Ne. Samo na dveh zgoraj navedenih."
+    },
+    {
+      "title": "Ali prikazuje oglase?",
+      "body": "Ne."
+    },
+    {
+      "title": "Kam se shranijo datoteke?",
+      "body": "V Downloads/wx ali Downloads/xhs, v mapo z imenom avtorja in datumom. Mapo za vsako objavo lahko izklopite."
+    }
+  ],
+  "privacyTitle": "Zasebnost",
+  "privacy": "Razširitev nikamor ne pošilja ničesar o vas ali vašem brskanju. Nastavitve so shranjene v shrambi razširitev vašega brskalnika. Slike se prenesejo s strežnikov za slike, ki jih uporablja objava, in se shranijo v vaš računalnik.",
+  "promises": [
+    "Nič se ne naloži na splet",
+    "Račun ni potreben",
+    "Datoteke delujejo brez mreže"
+  ],
+  "privacyLink": "Pravilnik o zasebnosti",
+  "support": "Podpora"
+}

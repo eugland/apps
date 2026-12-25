@@ -1,0 +1,38 @@
+Alat tidak rasmi. Tidak bergabung dengan, disokong atau ditaja oleh Tencent, WeChat atau Xiaohongshu.
+
+“Muat Turun” ialah sambungan Chrome yang menyimpan siaran yang dibuka dalam tab anda ke komputer anda sendiri. Ia berfungsi pada artikel akaun awam WeChat (mp.weixin.qq.com) dan nota Xiaohongshu (rednote). Satu klik menyimpan siaran dalam salah satu daripada tiga format: imejnya sebagai fail bernombor, satu fail HTML atau satu imej panjang.
+
+UNTUK SIAPA
+Pembaca yang mengumpul imej sesuatu siaran, penulis yang membuat sandaran artikel sendiri, dan sesiapa sahaja yang mahu menghantar keseluruhan siaran kepada rakan sebagai satu imej.
+
+TIGA FORMAT
+- Imej: setiap imej dalam siaran, mengikut urutan bacaan, satu folder bagi setiap siaran. Contoh nama: wx_author_20261218_1432_01.jpg.
+- HTML: keseluruhan siaran, teks dan imej, dalam satu fail .html. Ia boleh dibuka dalam mana-mana pelayar tanpa sambungan internet.
+- Imej panjang: keseluruhan siaran sebagai satu JPEG yang tinggi (beberapa keping untuk siaran yang sangat panjang). Hantar dalam mana-mana aplikasi sembang; ia boleh dibuka pada semua telefon.
+
+CARA MENGGUNAKAN
+1. Buka artikel atau nota.
+2. Klik ikon sambungan atau butang bulat pada halaman, atau tekan Alt+Shift+D.
+3. Pilih “Muat turun”, “Simpan sebagai HTML” atau “Simpan sebagai imej panjang”.
+Fail disimpan ke folder “Muat turun” anda, dalam folder yang dinamakan sempena pengarang dan tarikh siaran.
+
+BUTIRAN
+- Pilih imej yang hendak disimpan daripada lakaran kecil.
+- Butang bulat mempunyai menu kecil: pilih apa yang disimpan oleh butang dan pintasan.
+- Imej kecil seperti ikon dilangkau. Anda yang menetapkan had saiz.
+- Klik kali kedua akan menulis ganti fail yang sama, tanpa salinan “(1)”.
+- Muat turun yang gagal boleh dicuba semula dengan satu klik.
+- Tetapan: awalan nama fail, folder setiap siaran, tajuk siaran dalam nama fail, sudut butang, hidupkan atau matikan setiap laman.
+- Penampilan cerah dan gelap. Antara muka dalam 51 bahasa.
+
+SOALAN DAN JAWAPAN
+Adakah ia memuat naik apa-apa? Tidak. Tiada pelayan, tiada akaun dan tiada analitik. Fail disimpan pada komputer anda sahaja.
+Adakah ia menyimpan video? Tidak. Bagi siaran video, hanya imej muka depannya disimpan. Foto langsung disimpan sebagai imej pegun.
+Bolehkah ia menyimpan seluruh profil atau banyak siaran sekali gus? Tidak. Ia menyimpan satu siaran yang dibuka dalam tab anda.
+Adakah ia berfungsi di laman web lain? Tidak. Hanya pada dua laman yang dinyatakan di atas.
+Adakah ia memaparkan iklan? Tidak.
+Ke mana fail disimpan? Downloads/wx atau Downloads/xhs, dalam folder yang dinamakan sempena pengarang dan tarikh. Folder setiap siaran boleh dimatikan.
+Bagaimana untuk menukar pintasan? Buka chrome://extensions/shortcuts.
+
+PRIVASI
+Sambungan ini tidak menghantar apa-apa maklumat tentang anda atau penyemakan imbas anda ke mana-mana. Tetapan anda disimpan dalam storan sambungan pelayar anda. Imej diambil daripada pelayan imej siaran itu sendiri dan disimpan ke komputer anda.

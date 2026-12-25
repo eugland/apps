@@ -1,0 +1,38 @@
+Onofficiële tool. Niet gelieerd aan, goedgekeurd door of gesponsord door Tencent, WeChat of Xiaohongshu.
+
+Postbeelden is een Chrome-extensie die het bericht dat in je tabblad openstaat, opslaat op je eigen computer. Het werkt op artikelen van openbare WeChat-accounts (mp.weixin.qq.com) en op notities van Xiaohongshu (rednote). Met één klik sla je het bericht op in een van drie formaten: de afbeeldingen als genummerde bestanden, één HTML-bestand of één lange afbeelding.
+
+VOOR WIE
+Lezers die de afbeeldingen van een bericht verzamelen, schrijvers die een back-up van hun eigen artikelen maken, en iedereen die een heel bericht als één afbeelding naar een vriend wil sturen.
+
+DRIE FORMATEN
+- Afbeeldingen: elke afbeelding uit het bericht, in leesvolgorde, één map per bericht. Voorbeeldnaam: wx_author_20261218_1432_01.jpg.
+- HTML: het hele bericht, tekst en afbeeldingen, in één .html-bestand. Het opent in elke browser, ook zonder internetverbinding.
+- Lange afbeelding: het hele bericht als één hoge JPEG (meerdere bij een heel lang bericht). Stuur hem via elke chatapp; hij opent op elke telefoon.
+
+ZO GEBRUIK JE HET
+1. Open een artikel of een notitie.
+2. Klik op het extensiepictogram of op de ronde knop op de pagina, of druk op Alt+Shift+D.
+3. Kies ‘Downloaden’, ‘Opslaan als HTML’ of ‘Opslaan als lange afbeelding’.
+De bestanden komen in je map Downloads terecht, in een map met de naam van de auteur en de datum van het bericht.
+
+DETAILS
+- Kies aan de hand van miniaturen welke afbeeldingen je opslaat.
+- De ronde knop heeft een klein menu: kies wat de knop en de sneltoets opslaan.
+- Kleine afbeeldingen zoals pictogrammen worden overgeslagen. De groottegrens stel je zelf in.
+- Een tweede klik overschrijft dezelfde bestanden, zonder kopieën met ‘(1)’.
+- Mislukte downloads kun je met één klik opnieuw proberen.
+- Instellingen: voorvoegsel bestandsnaam, map per bericht, berichttitel in bestandsnamen, hoek van de knop, elke site aan of uit.
+- Lichte en donkere weergave. Interface in 51 talen.
+
+VRAGEN EN ANTWOORDEN
+Uploadt het iets? Nee. Er is geen server, geen account en geen analytics. Bestanden worden alleen op je computer opgeslagen.
+Slaat het video's op? Nee. Van een videobericht wordt alleen de omslagafbeelding opgeslagen. Live-foto's worden als stilstaande afbeeldingen opgeslagen.
+Kan het een heel profiel of veel berichten tegelijk opslaan? Nee. Het slaat het ene bericht op dat in je tabblad openstaat.
+Werkt het op andere websites? Nee. Alleen op de twee hierboven genoemde sites.
+Toont het advertenties? Nee.
+Waar komen de bestanden terecht? In Downloads/wx of Downloads/xhs, in een map met de naam van de auteur en de datum. De instelling ‘Map per bericht’ kun je uitzetten.
+Hoe wijzig ik de sneltoets? Open chrome://extensions/shortcuts.
+
+PRIVACY
+De extensie stuurt niets over jou of je surfgedrag ergens naartoe. Je instellingen worden bewaard in de extensieopslag van je browser. Afbeeldingen worden opgehaald van de eigen afbeeldingsservers van het bericht en op je computer opgeslagen.

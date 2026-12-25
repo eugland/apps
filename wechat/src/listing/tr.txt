@@ -1,0 +1,38 @@
+Resmî olmayan bir araçtır. Tencent, WeChat veya Xiaohongshu ile bağlantılı değildir; bunlar tarafından onaylanmamış veya sponsor edilmemiştir.
+
+"Görsel İndir", sekmenizde açık olan gönderiyi kendi bilgisayarınıza kaydeden bir Chrome uzantısıdır. WeChat herkese açık hesaplarının makalelerinde (mp.weixin.qq.com) ve Xiaohongshu (rednote) notlarında çalışır. Tek tıkla gönderiyi üç biçimden birinde kaydeder: görsellerini numaralı dosyalar olarak, tek bir HTML dosyası olarak veya tek bir uzun görsel olarak.
+
+KİMLER İÇİN
+Bir gönderinin görsellerini biriktiren okurlar, kendi makalelerini yedekleyen yazarlar ve bütün bir gönderiyi bir arkadaşına tek bir görsel olarak göndermek isteyen herkes.
+
+ÜÇ BİÇİM
+- Görseller: gönderideki her görsel, okuma sırasıyla, gönderi başına bir klasörde. Örnek ad: wx_author_20261218_1432_01.jpg.
+- HTML: gönderinin tamamı, metin ve görseller, tek bir .html dosyasında. İnternet bağlantısı olmadan her tarayıcıda açılır.
+- Uzun görsel: gönderinin tamamı tek bir uzun JPEG olarak (çok uzun bir gönderide birkaç tane). Herhangi bir sohbet uygulamasıyla gönderin; her telefonda açılır.
+
+NASIL KULLANILIR
+1. Bir makale veya not açın.
+2. Uzantı simgesine ya da sayfadaki yuvarlak düğmeye tıklayın veya Alt+Shift+D tuşlarına basın.
+3. "İndir", "HTML olarak kaydet" veya "Uzun görsel olarak kaydet" seçeneğini seçin.
+Dosyalar İndirilenler klasörünüze, gönderinin yazarı ve tarihiyle adlandırılan bir klasöre kaydedilir.
+
+AYRINTILAR
+- Kaydedilecek görselleri küçük resimlerden seçin.
+- Yuvarlak düğmenin küçük bir menüsü vardır: düğmenin ve kısayolun neyi kaydedeceğini seçin.
+- Simgeler gibi küçük görseller atlanır. Boyut sınırını siz belirlersiniz.
+- İkinci tıklama aynı dosyaların üzerine kaydeder, "(1)" kopyaları oluşmaz.
+- Başarısız indirmeler tek tıkla yeniden denenebilir.
+- Ayarlar: dosya adı ön eki, gönderi başına klasör, dosya adlarında gönderi başlığı, düğme köşesi, her siteyi açma veya kapatma.
+- Açık ve koyu görünüm. Arayüz 51 dilde.
+
+SORULAR VE CEVAPLAR
+İnternete bir şey yüklüyor mu? Hayır. Sunucusu, hesabı ve analiz aracı yoktur. Dosyalar yalnızca bilgisayarınıza kaydedilir.
+Video kaydediyor mu? Hayır. Video gönderisinden yalnızca kapak görseli kaydedilir. Canlı fotoğraflar durağan görsel olarak kaydedilir.
+Bütün bir profili veya birçok gönderiyi aynı anda kaydedebilir mi? Hayır. Yalnızca sekmenizde açık olan gönderiyi kaydeder.
+Başka sitelerde çalışır mı? Hayır. Yalnızca yukarıda adı geçen iki sitede.
+Reklam gösteriyor mu? Hayır.
+Dosyalar nereye kaydedilir? Downloads/wx veya Downloads/xhs içinde, yazar ve tarihle adlandırılan bir klasöre. Gönderi başına klasör kapatılabilir.
+Kısayolu nasıl değiştiririm? chrome://extensions/shortcuts adresini açın.
+
+GİZLİLİK
+Uzantı, sizinle veya gezinmenizle ilgili hiçbir şeyi hiçbir yere göndermez. Ayarlarınız tarayıcınızın uzantı depolama alanında tutulur. Görseller gönderinin kendi görsel sunucularından alınır ve bilgisayarınıza kaydedilir.

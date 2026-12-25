@@ -1,0 +1,105 @@
+{
+  "lang": "cs",
+  "dir": "ltr",
+  "images": "images/i18n/cs/",
+  "title": "Stažení obrázků z WeChat a Xiaohongshu",
+  "description": "Neoficiální: uložte všechny obrázky z příspěvku WeChat nebo Xiaohongshu jedním kliknutím, s řaditelnými názvy souborů s autorem.",
+  "headline": "Uložte všechny obrázky příspěvku jedním kliknutím",
+  "lead": "Otevřete článek na WeChat nebo poznámku na Xiaohongshu a uložte obsah jako obrázky, jeden soubor HTML nebo dlouhý obrázek.",
+  "addChrome": "Přidat do Chromu",
+  "addEdge": "Přidat do Edge",
+  "addFirefox": "Přidat do Firefoxu",
+  "soon": "Již brzy",
+  "shots": "Snímky obrazovky",
+  "tour": [
+    {
+      "title": "Celý příspěvek jedním kliknutím",
+      "body": ""
+    },
+    {
+      "title": "Jedno tlačítko na stránce",
+      "body": "Klikněte na něj nebo stiskněte Alt+Shift+D. V jeho nabídce zvolíte, co uloží: obrázky, HTML nebo dlouhý obrázek."
+    },
+    {
+      "title": "Sdílejte jako dlouhý obrázek",
+      "body": "Celý příspěvek, text i obrázky, jako jeden dlouhý obrázek. Pošlete ho do jakéhokoli chatu; otevře se na každém telefonu."
+    },
+    {
+      "title": "Vyberte přesně ty obrázky, které chcete",
+      "body": "Prohlédněte si každý obrázek a zrušte zaškrtnutí nepotřebných. Soubory jsou očíslované v pořadí čtení a pojmenované podle autora a data."
+    },
+    {
+      "title": "WeChat a Xiaohongshu v soukromí",
+      "body": "Vše se ukládá do vašeho vlastního počítače."
+    }
+  ],
+  "note": "Neoficiální nástroj. Není přidružen ke společnosti Tencent ani ke službám WeChat či Xiaohongshu a není jimi schválen ani sponzorován.",
+  "formatsTitle": "Tři formáty",
+  "formats": [
+    {
+      "title": "Obrázky",
+      "body": "Všechny obrázky z příspěvku v pořadí čtení, pro každý příspěvek jedna složka. Příklad názvu: wx_author_20261218_1432_01.jpg."
+    },
+    {
+      "title": "HTML",
+      "body": "Celý příspěvek, text i obrázky, v jediném souboru .html. Otevře se v jakémkoli prohlížeči i bez připojení k internetu."
+    },
+    {
+      "title": "Dlouhý obrázek",
+      "body": "Celý příspěvek jako jeden vysoký JPEG (u velmi dlouhého příspěvku několik). Pošlete ho v jakékoli chatovací aplikaci; otevře se na každém telefonu."
+    }
+  ],
+  "stepsTitle": "Jak na to",
+  "steps": [
+    "Otevřete článek nebo poznámku.",
+    "Klikněte na ikonu rozšíření nebo na kulaté tlačítko na stránce, nebo stiskněte Alt+Shift+D.",
+    "Zvolte „Stáhnout“, „Uložit jako HTML“ nebo „Uložit jako dlouhý obrázek“."
+  ],
+  "stepsEnd": "Soubory se uloží do složky Stažené soubory, do podsložky pojmenované podle autora a data příspěvku.",
+  "detailsTitle": "Podrobnosti",
+  "details": [
+    "Podle náhledů vyberte, které obrázky chcete uložit.",
+    "Kulaté tlačítko má malou nabídku: zvolte, co tlačítko a zkratka uloží.",
+    "Malé obrázky, například ikony, se přeskakují. Limit velikosti si nastavíte sami.",
+    "Druhé kliknutí přepíše stejné soubory, bez kopií s „(1)“.",
+    "Neúspěšná stahování lze zopakovat jedním kliknutím.",
+    "Nastavení: předpona názvu souboru, složka pro každý příspěvek, název příspěvku v názvech souborů, roh tlačítka, zapnutí či vypnutí jednotlivých webů.",
+    "Světlý a tmavý vzhled. Rozhraní v 51 jazycích."
+  ],
+  "faqTitle": "Otázky a odpovědi",
+  "faq": [
+    {
+      "title": "Nahrává někam něco?",
+      "body": "Ne. Nemá žádný server, žádný účet ani žádnou analytiku. Soubory se ukládají jen do vašeho počítače."
+    },
+    {
+      "title": "Ukládá videa?",
+      "body": "Ne. U videopříspěvku se uloží jen úvodní obrázek. Živé fotky se ukládají jako statické obrázky."
+    },
+    {
+      "title": "Umí uložit celý profil nebo mnoho příspěvků najednou?",
+      "body": "Ne. Uloží ten jeden příspěvek, který máte otevřený na kartě."
+    },
+    {
+      "title": "Funguje i na jiných webech?",
+      "body": "Ne. Jen na dvou výše uvedených webech."
+    },
+    {
+      "title": "Zobrazuje reklamy?",
+      "body": "Ne."
+    },
+    {
+      "title": "Kam se soubory ukládají?",
+      "body": "Do Downloads/wx nebo Downloads/xhs, do složky pojmenované podle autora a data. Volbu „Složka pro každý příspěvek“ lze vypnout."
+    }
+  ],
+  "privacyTitle": "Soukromí",
+  "privacy": "Rozšíření nikam neodesílá nic o vás ani o tom, co prohlížíte. Vaše nastavení se ukládá do úložiště rozšíření ve vašem prohlížeči. Obrázky se stahují z obrázkových serverů samotného příspěvku a ukládají se do vašeho počítače.",
+  "promises": [
+    "Nic se nenahrává",
+    "Není potřeba žádný účet",
+    "Soubory se otevřou offline"
+  ],
+  "privacyLink": "Zásady ochrany soukromí",
+  "support": "Podpora"
+}

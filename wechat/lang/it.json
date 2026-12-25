@@ -1,0 +1,105 @@
+{
+  "lang": "it",
+  "dir": "ltr",
+  "images": "images/i18n/it/",
+  "title": "Scarica immagini dei post per WeChat e Xiaohongshu",
+  "description": "Non ufficiale: salva tutte le immagini di un post WeChat o nota Xiaohongshu con un clic, con nomi file ordinabili e autore.",
+  "headline": "Salva tutte le immagini di un post con un clic",
+  "lead": "Apri un articolo WeChat o una nota Xiaohongshu e salva tutto come immagini, un solo file HTML o un'immagine lunga.",
+  "addChrome": "Aggiungi a Chrome",
+  "addEdge": "Aggiungi a Edge",
+  "addFirefox": "Aggiungi a Firefox",
+  "soon": "Prossimamente",
+  "shots": "Screenshot",
+  "tour": [
+    {
+      "title": "Un post intero in un clic",
+      "body": ""
+    },
+    {
+      "title": "Un pulsante nella pagina",
+      "body": "Fai clic o premi Alt+Shift+D. Dal suo menu scegli cosa salvare: immagini, HTML o un'immagine lunga."
+    },
+    {
+      "title": "Condividi un'immagine lunga",
+      "body": "Tutto il post, testo e immagini, in un'unica immagine lunga. Inviala in qualsiasi chat; si apre su ogni telefono."
+    },
+    {
+      "title": "Scegli solo le immagini che vuoi",
+      "body": "Visualizza l'anteprima di ogni immagine e deseleziona quelle che non servono. I file sono numerati in ordine di lettura e nominati per autore e data."
+    },
+    {
+      "title": "WeChat e Xiaohongshu, in privato",
+      "body": "Tutto viene salvato sul tuo computer."
+    }
+  ],
+  "note": "Strumento non ufficiale. Non è affiliato a Tencent, WeChat o Xiaohongshu, né approvato o sponsorizzato da loro.",
+  "formatsTitle": "Tre formati",
+  "formats": [
+    {
+      "title": "Immagini",
+      "body": "Tutte le immagini del post, in ordine di lettura, una cartella per post. Nome di esempio: wx_author_20261218_1432_01.jpg."
+    },
+    {
+      "title": "HTML",
+      "body": "L'intero post, testo e immagini, in un unico file .html. Si apre in qualsiasi browser, senza connessione a internet."
+    },
+    {
+      "title": "Immagine lunga",
+      "body": "L'intero post come un'unica immagine JPEG alta (più immagini per un post molto lungo). Inviala in qualsiasi app di chat; si apre su qualsiasi telefono."
+    }
+  ],
+  "stepsTitle": "Come si usa",
+  "steps": [
+    "Apri un articolo o una nota.",
+    "Fai clic sull'icona dell'estensione o sul pulsante rotondo nella pagina, oppure premi Alt+Shift+D.",
+    "Scegli \"Scarica\", \"Salva come HTML\" o \"Salva come immagine lunga\"."
+  ],
+  "stepsEnd": "I file finiscono nella cartella \"Download\", in una cartella con il nome dell'autore del post e la data.",
+  "detailsTitle": "Dettagli",
+  "details": [
+    "Scegli quali immagini salvare dalle miniature.",
+    "Il pulsante rotondo ha un piccolo menu: scegli cosa salvano il pulsante e la scorciatoia.",
+    "Le immagini piccole, come le icone, vengono saltate. Il limite di dimensione lo decidi tu.",
+    "Un secondo clic sovrascrive gli stessi file, senza copie \"(1)\".",
+    "I download non riusciti si possono riprovare con un clic.",
+    "Impostazioni: prefisso nome file, cartella per post, titolo del post nei nomi file, angolo del pulsante, attivazione o disattivazione di ogni sito.",
+    "Aspetto chiaro e scuro. Interfaccia in 51 lingue."
+  ],
+  "faqTitle": "Domande e risposte",
+  "faq": [
+    {
+      "title": "Carica qualcosa online?",
+      "body": "No. Non ha server, account né sistemi di analisi. I file vengono salvati solo sul tuo computer."
+    },
+    {
+      "title": "Salva i video?",
+      "body": "No. Di un post video salva solo l'immagine di copertina. Le Live Photo vengono salvate come immagini fisse."
+    },
+    {
+      "title": "Può salvare un intero profilo o molti post insieme?",
+      "body": "No. Salva il singolo post aperto nella scheda."
+    },
+    {
+      "title": "Funziona su altri siti web?",
+      "body": "No. Solo sui due siti indicati sopra."
+    },
+    {
+      "title": "Mostra pubblicità?",
+      "body": "No."
+    },
+    {
+      "title": "Dove finiscono i file?",
+      "body": "In Downloads/wx o Downloads/xhs, in una cartella con il nome dell'autore e la data. La cartella per post si può disattivare."
+    }
+  ],
+  "privacyTitle": "Privacy",
+  "privacy": "L'estensione non invia da nessuna parte nulla che riguardi te o la tua navigazione. Le impostazioni restano nello spazio di archiviazione delle estensioni del tuo browser. Le immagini vengono scaricate dai server di immagini del post stesso e salvate sul tuo computer.",
+  "promises": [
+    "Nessun caricamento online",
+    "Nessun account richiesto",
+    "File consultabili offline"
+  ],
+  "privacyLink": "Informativa sulla privacy",
+  "support": "Assistenza"
+}

@@ -1,0 +1,38 @@
+Alat tidak resmi. Tidak berafiliasi dengan, didukung oleh, atau disponsori oleh Tencent, WeChat, maupun Xiaohongshu.
+
+"Unduh Gambar" adalah ekstensi Chrome yang menyimpan postingan yang terbuka di tab Anda ke komputer Anda sendiri. Ekstensi ini berfungsi di artikel akun publik WeChat (mp.weixin.qq.com) dan catatan Xiaohongshu (rednote). Satu klik menyimpan postingan dalam salah satu dari tiga format: gambarnya sebagai file bernomor, satu file HTML, atau satu gambar panjang.
+
+UNTUK SIAPA
+Pembaca yang mengoleksi gambar dari sebuah postingan, penulis yang mencadangkan artikelnya sendiri, dan siapa saja yang ingin mengirim seluruh postingan ke teman sebagai satu gambar.
+
+TIGA FORMAT
+- Gambar: setiap gambar dalam postingan, sesuai urutan baca, satu folder per postingan. Contoh nama: wx_author_20261218_1432_01.jpg.
+- HTML: seluruh postingan, teks dan gambar, dalam satu file .html. File ini bisa dibuka di browser apa pun tanpa koneksi internet.
+- Gambar panjang: seluruh postingan sebagai satu gambar JPEG yang tinggi (beberapa gambar untuk postingan yang sangat panjang). Kirim lewat aplikasi chat apa pun; gambar ini bisa dibuka di semua ponsel.
+
+CARA MENGGUNAKAN
+1. Buka artikel atau catatan.
+2. Klik ikon ekstensi atau tombol bulat di halaman, atau tekan Alt+Shift+D.
+3. Pilih "Unduh", "Simpan sebagai HTML", atau "Simpan sebagai gambar panjang".
+File disimpan di folder "Unduhan" Anda, dalam folder yang diberi nama sesuai penulis dan tanggal postingan.
+
+DETAIL
+- Pilih gambar yang ingin disimpan dari thumbnail.
+- Tombol bulat punya menu kecil: pilih apa yang disimpan oleh tombol dan pintasan.
+- Gambar kecil seperti ikon dilewati. Anda yang menentukan batas ukurannya.
+- Klik kedua menimpa file yang sama, tanpa salinan "(1)".
+- Unduhan yang gagal bisa dicoba lagi dengan satu klik.
+- Pengaturan: awalan nama file, folder per postingan, judul postingan di nama file, sudut tombol, aktif atau mati untuk setiap situs.
+- Tampilan terang dan gelap. Antarmuka dalam 51 bahasa.
+
+TANYA JAWAB
+Apakah ekstensi ini mengunggah sesuatu? Tidak. Tidak ada server, tidak ada akun, dan tidak ada analitik. File hanya disimpan di komputer Anda.
+Apakah video ikut disimpan? Tidak. Dari postingan video, hanya gambar sampulnya yang disimpan. Foto live disimpan sebagai gambar diam.
+Bisakah menyimpan seluruh profil atau banyak postingan sekaligus? Tidak. Ekstensi ini menyimpan satu postingan yang terbuka di tab Anda.
+Apakah bisa dipakai di situs web lain? Tidak. Hanya di dua situs yang disebutkan di atas.
+Apakah ada iklan? Tidak.
+Ke mana file disimpan? Ke Downloads/wx atau Downloads/xhs, dalam folder yang diberi nama sesuai penulis dan tanggal. Folder per postingan bisa dimatikan.
+Bagaimana cara mengubah pintasan? Buka chrome://extensions/shortcuts.
+
+PRIVASI
+Ekstensi ini tidak mengirim apa pun tentang Anda atau aktivitas penjelajahan Anda ke mana pun. Pengaturan Anda disimpan di penyimpanan ekstensi browser Anda. Gambar diambil dari server gambar milik postingan itu sendiri dan disimpan ke komputer Anda.

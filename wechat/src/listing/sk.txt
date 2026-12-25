@@ -1,0 +1,38 @@
+Neoficiálny nástroj. Nie je prepojený s Tencent, WeChat ani Xiaohongshu a nie je nimi schválený ani sponzorovaný.
+
+„Obrázky“ je rozšírenie pre Chrome, ktoré uloží do vášho vlastného počítača príspevok otvorený na karte. Funguje s článkami verejných účtov WeChat (mp.weixin.qq.com) a s poznámkami Xiaohongshu (rednote). Jedným klikom uložíte príspevok v jednom z troch formátov: jeho obrázky ako očíslované súbory, jeden súbor HTML alebo jeden dlhý obrázok.
+
+PRE KOHO JE
+Pre čitateľov, ktorí si zbierajú obrázky z príspevkov, pre autorov, ktorí si zálohujú vlastné články, a pre každého, kto chce poslať priateľovi celý príspevok ako jeden obrázok.
+
+TRI FORMÁTY
+- Obrázky: všetky obrázky z príspevku v poradí čítania, pre každý príspevok vlastný priečinok. Príklad názvu: wx_author_20261218_1432_01.jpg.
+- HTML: celý príspevok, text aj obrázky, v jednom súbore .html. Otvorí sa v každom prehliadači aj bez pripojenia na internet.
+- Dlhý obrázok: celý príspevok ako jeden vysoký JPEG (pri veľmi dlhom príspevku niekoľko). Pošlite ho v ľubovoľnej chatovacej aplikácii; otvorí sa na každom telefóne.
+
+AKO POUŽÍVAŤ
+1. Otvorte článok alebo poznámku.
+2. Kliknite na ikonu rozšírenia alebo na okrúhle tlačidlo na stránke, prípadne stlačte Alt+Shift+D.
+3. Vyberte „Stiahnuť“, „Uložiť ako HTML“ alebo „Uložiť ako dlhý obrázok“.
+Súbory sa uložia do priečinka Stiahnuté súbory, do podpriečinka pomenovaného podľa autora príspevku a dátumu.
+
+PODROBNOSTI
+- Podľa miniatúr vyberte, ktoré obrázky sa majú uložiť.
+- Okrúhle tlačidlo má malú ponuku: vyberte, čo uložia tlačidlo a skratka.
+- Malé obrázky, napríklad ikony, sa preskakujú. Limit veľkosti si nastavíte sami.
+- Druhé kliknutie prepíše tie isté súbory, bez kópií „(1)“.
+- Neúspešné sťahovania sa dajú zopakovať jedným klikom.
+- Nastavenia: predpona názvu súboru, priečinok pre každý príspevok, názov príspevku v názvoch súborov, roh tlačidla, zapnutie alebo vypnutie jednotlivých stránok.
+- Svetlý a tmavý vzhľad. Rozhranie v 51 jazykoch.
+
+OTÁZKY A ODPOVEDE
+Odosiela niečo na internet? Nie. Nemá server, účet ani analytiku. Súbory sa ukladajú iba do vášho počítača.
+Ukladá videá? Nie. Z video príspevku sa uloží iba titulný obrázok. Živé fotografie sa ukladajú ako statické obrázky.
+Dokáže uložiť celý profil alebo viac príspevkov naraz? Nie. Uloží jeden príspevok, ten, ktorý je otvorený na karte.
+Funguje na iných webových stránkach? Nie. Iba na dvoch stránkach uvedených vyššie.
+Zobrazuje reklamy? Nie.
+Kam sa ukladajú súbory? Do Downloads/wx alebo Downloads/xhs, do priečinka pomenovaného podľa autora a dátumu. Priečinok pre každý príspevok sa dá vypnúť.
+Ako zmením skratku? Otvorte chrome://extensions/shortcuts.
+
+SÚKROMIE
+Rozšírenie nikam neposiela nič o vás ani o vašom prehliadaní. Nastavenia sa uchovávajú v úložisku rozšírení vášho prehliadača. Obrázky sa sťahujú z vlastných serverov obrázkov príspevku a ukladajú sa do vášho počítača.

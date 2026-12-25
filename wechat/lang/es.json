@@ -1,0 +1,105 @@
+{
+  "lang": "es",
+  "dir": "ltr",
+  "images": "images/i18n/es/",
+  "title": "Post Image Download para WeChat y Xiaohongshu",
+  "description": "No oficial: guarda todas las imágenes de un post de WeChat o nota de Xiaohongshu con un clic, con nombres ordenables y autor.",
+  "headline": "Guarda todas las imágenes de una publicación con un clic",
+  "lead": "Abre un artículo de WeChat o una nota de Xiaohongshu y guárdalo como imágenes, un solo archivo HTML o una imagen larga.",
+  "addChrome": "Añadir a Chrome",
+  "addEdge": "Añadir a Edge",
+  "addFirefox": "Añadir a Firefox",
+  "soon": "Próximamente",
+  "shots": "Capturas de pantalla",
+  "tour": [
+    {
+      "title": "Toda la publicación en un clic",
+      "body": ""
+    },
+    {
+      "title": "Un botón en la página",
+      "body": "Haz clic en él o pulsa Alt+Shift+D. En su menú eliges qué guarda: imágenes, HTML o una imagen larga."
+    },
+    {
+      "title": "Compártela como imagen larga",
+      "body": "Toda la publicación, texto e imágenes, en una sola imagen larga. Envíala a cualquier chat; se abre en todos los móviles."
+    },
+    {
+      "title": "Elige justo las imágenes que quieres",
+      "body": "Previsualiza cada imagen y desmarca las que sobren. Los archivos se numeran en orden de lectura y se nombran por autor y fecha."
+    },
+    {
+      "title": "WeChat y Xiaohongshu, en privado",
+      "body": "Todo se guarda en tu propio ordenador."
+    }
+  ],
+  "note": "Herramienta no oficial. No está afiliada a Tencent, WeChat ni Xiaohongshu, ni cuenta con su respaldo o patrocinio.",
+  "formatsTitle": "Tres formatos",
+  "formats": [
+    {
+      "title": "Imágenes",
+      "body": "Todas las imágenes de la publicación, en orden de lectura, una carpeta por publicación. Nombre de ejemplo: wx_author_20261218_1432_01.jpg."
+    },
+    {
+      "title": "HTML",
+      "body": "La publicación completa, texto e imágenes, en un solo archivo .html. Se abre en cualquier navegador sin conexión a internet."
+    },
+    {
+      "title": "Imagen larga",
+      "body": "La publicación completa como un único JPEG alto (varios si la publicación es muy larga). Envíala por cualquier app de mensajería; se abre en cualquier móvil."
+    }
+  ],
+  "stepsTitle": "Cómo se usa",
+  "steps": [
+    "Abre un artículo o una nota.",
+    "Haz clic en el icono de la extensión o en el botón redondo de la página, o pulsa Alt+Shift+D.",
+    "Elige Descargar, Guardar como HTML o Guardar como imagen larga."
+  ],
+  "stepsEnd": "Los archivos se guardan en tu carpeta Descargas, dentro de una carpeta con el nombre del autor y la fecha de la publicación.",
+  "detailsTitle": "Detalles",
+  "details": [
+    "Elige qué imágenes guardar a partir de las miniaturas.",
+    "El botón redondo tiene un pequeño menú: elige qué guardan el botón y el atajo.",
+    "Las imágenes pequeñas, como los iconos, se omiten. Tú decides el límite de tamaño.",
+    "Un segundo clic sobrescribe los mismos archivos, sin copias \"(1)\".",
+    "Las descargas fallidas se pueden reintentar con un clic.",
+    "Configuración: prefijo del nombre de archivo, una carpeta por publicación, título de la publicación en los nombres de archivo, esquina del botón, activar o desactivar cada sitio.",
+    "Apariencia clara y oscura. Interfaz en 51 idiomas."
+  ],
+  "faqTitle": "Preguntas y respuestas",
+  "faq": [
+    {
+      "title": "¿Sube algo a internet?",
+      "body": "No. No tiene servidor, ni cuenta, ni analíticas. Los archivos solo se guardan en tu ordenador."
+    },
+    {
+      "title": "¿Guarda vídeos?",
+      "body": "No. De una publicación de vídeo solo se guarda la imagen de portada. Las Live Photos se guardan como imágenes fijas."
+    },
+    {
+      "title": "¿Puede guardar un perfil entero o muchas publicaciones a la vez?",
+      "body": "No. Guarda solo la publicación que tienes abierta en la pestaña."
+    },
+    {
+      "title": "¿Funciona en otros sitios web?",
+      "body": "No. Solo en los dos sitios mencionados arriba."
+    },
+    {
+      "title": "¿Muestra anuncios?",
+      "body": "No."
+    },
+    {
+      "title": "¿Dónde se guardan los archivos?",
+      "body": "En Downloads/wx o Downloads/xhs, dentro de una carpeta con el nombre del autor y la fecha. La carpeta por publicación se puede desactivar."
+    }
+  ],
+  "privacyTitle": "Privacidad",
+  "privacy": "La extensión no envía a ningún sitio nada sobre ti ni sobre tu navegación. Tu configuración se guarda en el almacenamiento de extensiones de tu navegador. Las imágenes se obtienen de los servidores de imágenes de la propia publicación y se guardan en tu ordenador.",
+  "promises": [
+    "No se sube nada",
+    "No hace falta cuenta",
+    "Archivos usables sin conexión"
+  ],
+  "privacyLink": "Política de privacidad",
+  "support": "Soporte"
+}

@@ -1,0 +1,38 @@
+Neoficiāls rīks. Tas nav saistīts ar Tencent, WeChat vai Xiaohongshu, un tie to nav apstiprinājuši vai sponsorējuši.
+
+„Attēli“ ir Chrome paplašinājums, kas cilnē atvērto ierakstu saglabā jūsu datorā. Tas darbojas ar WeChat publisko kontu rakstiem (mp.weixin.qq.com) un Xiaohongshu (rednote) piezīmēm. Ar vienu klikšķi ieraksts tiek saglabāts vienā no trim formātiem: attēli kā numurēti faili, viens HTML fails vai viens garš attēls.
+
+KAM TAS PAREDZĒTS
+Lasītājiem, kas krāj ierakstu attēlus, autoriem, kas veido savu rakstu rezerves kopijas, un ikvienam, kurš vēlas nosūtīt draugam visu ierakstu kā vienu attēlu.
+
+TRĪS FORMĀTI
+- Attēli: visi ieraksta attēli lasīšanas secībā, katram ierakstam sava mape. Nosaukuma piemērs: wx_author_20261218_1432_01.jpg.
+- HTML: viss ieraksts, teksts un attēli, vienā .html failā. Tas atveras jebkurā pārlūkā bez interneta savienojuma.
+- Garš attēls: viss ieraksts kā viens augsts JPEG attēls (ļoti garam ierakstam – vairāki). Nosūtiet to jebkurā tērzēšanas lietotnē; tas atveras jebkurā tālrunī.
+
+KĀ LIETOT
+1. Atveriet rakstu vai piezīmi.
+2. Noklikšķiniet uz paplašinājuma ikonas vai apaļās pogas lapā vai nospiediet Alt+Shift+D.
+3. Izvēlieties „Lejupielādēt“, „Saglabāt kā HTML“ vai „Saglabāt kā garu attēlu“.
+Faili tiek saglabāti mapē „Lejupielādes“, mapē ar ieraksta autora vārdu un datumu.
+
+SĪKĀK
+- Izvēlieties saglabājamos attēlus no sīktēliem.
+- Apaļajai pogai ir neliela izvēlne: izvēlieties, ko saglabā poga un īsinājumtaustiņš.
+- Mazi attēli, piemēram, ikonas, tiek izlaisti. Izmēra robežu nosakāt jūs.
+- Atkārtots klikšķis pārraksta tos pašus failus, neveidojot „(1)“ kopijas.
+- Neizdevušās lejupielādes var atkārtot ar vienu klikšķi.
+- Iestatījumi: faila nosaukuma prefikss, mape katram ierakstam, ieraksta nosaukums failu nosaukumos, pogas stūris, katras vietnes ieslēgšana vai izslēgšana.
+- Gaišs un tumšs izskats. Saskarne 51 valodā.
+
+JAUTĀJUMI UN ATBILDES
+Vai tas kaut ko augšupielādē? Nē. Tam nav ne servera, ne konta, ne analītikas. Faili tiek saglabāti tikai jūsu datorā.
+Vai tas saglabā video? Nē. No video ieraksta tiek saglabāts tikai vāka attēls. Dzīvie foto tiek saglabāti kā nekustīgi attēli.
+Vai var saglabāt visu profilu vai daudz ierakstu uzreiz? Nē. Tas saglabā vienu jūsu cilnē atvērto ierakstu.
+Vai tas darbojas citās vietnēs? Nē. Tikai abās iepriekš minētajās vietnēs.
+Vai tas rāda reklāmas? Nē.
+Kur nonāk faili? Downloads/wx vai Downloads/xhs, mapē ar autora vārdu un datumu. Iestatījumu „Mape katram ierakstam“ var izslēgt.
+Kā mainīt īsinājumtaustiņu? Atveriet chrome://extensions/shortcuts.
+
+PRIVĀTUMS
+Paplašinājums nekur nesūta nekādu informāciju par jums vai jūsu pārlūkošanu. Jūsu iestatījumi tiek glabāti pārlūka paplašinājumu krātuvē. Attēli tiek ielādēti no paša ieraksta attēlu serveriem un saglabāti jūsu datorā.

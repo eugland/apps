@@ -1,0 +1,105 @@
+{
+  "lang": "et",
+  "dir": "ltr",
+  "images": "images/i18n/et/",
+  "title": "Post Image Download WeChati ja Xiaohongshu jaoks",
+  "description": "Mitteametlik: salvesta WeChati postituse või Xiaohongshu märkme kõik pildid ühe klõpsuga, sorditavate ja autoriga failinimedega.",
+  "headline": "Salvesta postituse kõik pildid ühe klõpsuga",
+  "lead": "Ava WeChati artikkel või Xiaohongshu märge ja salvesta see piltidena, ühe HTML-failina või pika pildina.",
+  "addChrome": "Lisa Chrome'i",
+  "addEdge": "Lisa Edge'i",
+  "addFirefox": "Lisa Firefoxi",
+  "soon": "Tulekul",
+  "shots": "Ekraanipildid",
+  "tour": [
+    {
+      "title": "Terve postitus ühe klõpsuga",
+      "body": ""
+    },
+    {
+      "title": "Üks nupp lehel",
+      "body": "Klõpsa sellel või vajuta Alt+Shift+D. Selle menüüs valid, mida salvestatakse: pildid, HTML või pikk pilt."
+    },
+    {
+      "title": "Jaga pika pildina",
+      "body": "Terve postitus, tekst ja pildid, ühe pika pildina. Saada see mis tahes vestlusesse; see avaneb igas telefonis."
+    },
+    {
+      "title": "Vali täpselt need pildid, mida soovid",
+      "body": "Vaata kõiki pilte eelvaates ja eemalda mittevajalikelt linnuke. Failid nummerdatakse lugemisjärjekorras ja nimetatakse autori ja kuupäeva järgi."
+    },
+    {
+      "title": "WeChat ja Xiaohongshu, privaatselt",
+      "body": "Kõik salvestatakse sinu enda arvutisse."
+    }
+  ],
+  "note": "Mitteametlik tööriist. Ei ole seotud Tencenti, WeChati ega Xiaohongshuga ning pole saanud neilt heakskiitu ega sponsorlust.",
+  "formatsTitle": "Kolm vormingut",
+  "formats": [
+    {
+      "title": "Pildid",
+      "body": "Kõik postituse pildid lugemise järjekorras, üks kaust postituse kohta. Näidisnimi: wx_author_20261218_1432_01.jpg."
+    },
+    {
+      "title": "HTML",
+      "body": "Terve postitus, tekst ja pildid, ühes .html-failis. See avaneb igas brauseris ka ilma internetiühenduseta."
+    },
+    {
+      "title": "Pikk pilt",
+      "body": "Terve postitus ühe kõrge JPEG-pildina (väga pika postituse puhul mitme pildina). Saada see mis tahes vestlusrakendusega; see avaneb igas telefonis."
+    }
+  ],
+  "stepsTitle": "Kuidas kasutada",
+  "steps": [
+    "Ava artikkel või märge.",
+    "Klõpsa laienduse ikoonil või lehel oleval ümmargusel nupul või vajuta Alt+Shift+D.",
+    "Vali Laadi alla, Salvesta HTML-failina või Salvesta pika pildina."
+  ],
+  "stepsEnd": "Failid lähevad kausta Allalaadimised, postituse autori ja kuupäeva järgi nimetatud alamkausta.",
+  "detailsTitle": "Üksikasjad",
+  "details": [
+    "Vali pisipiltide järgi, milliseid pilte salvestada.",
+    "Ümmargusel nupul on väike menüü: vali, mida nupp ja kiirklahv salvestavad.",
+    "Väikesed pildid, näiteks ikoonid, jäetakse vahele. Suuruse piiri määrad ise.",
+    "Teine klõps kirjutab samad failid üle, \"(1)\"-koopiaid ei teki.",
+    "Ebaõnnestunud allalaadimisi saab ühe klõpsuga uuesti proovida.",
+    "Sätted: failinime eesliide, kaust postituse kohta, postituse pealkiri failinimedes, nupu nurk, iga saidi sisse- ja väljalülitamine.",
+    "Hele ja tume välimus. Liides 51 keeles."
+  ],
+  "faqTitle": "Küsimused ja vastused",
+  "faq": [
+    {
+      "title": "Kas see laadib midagi üles?",
+      "body": "Ei. Sellel pole serverit, kontot ega analüütikat. Failid salvestatakse ainult sinu arvutisse."
+    },
+    {
+      "title": "Kas see salvestab videoid?",
+      "body": "Ei. Videopostitusest salvestatakse ainult kaanepilt. Live Photos salvestatakse liikumatute piltidena."
+    },
+    {
+      "title": "Kas sellega saab salvestada terve profiili või palju postitusi korraga?",
+      "body": "Ei. See salvestab ainult selle postituse, mis on sinu vahelehel avatud."
+    },
+    {
+      "title": "Kas see töötab teistel veebisaitidel?",
+      "body": "Ei. Ainult kahel eespool nimetatud saidil."
+    },
+    {
+      "title": "Kas see näitab reklaame?",
+      "body": "Ei."
+    },
+    {
+      "title": "Kuhu failid lähevad?",
+      "body": "Kausta Downloads/wx või Downloads/xhs, autori ja kuupäeva järgi nimetatud alamkausta. Kausta postituse kohta saab välja lülitada."
+    }
+  ],
+  "privacyTitle": "Privaatsus",
+  "privacy": "Laiendus ei saada sinu ega sinu sirvimise kohta kuhugi midagi. Sinu sätted hoitakse brauseri laienduste salvestusruumis. Pildid laaditakse postituse enda pildiserveritest ja salvestatakse sinu arvutisse.",
+  "promises": [
+    "Midagi ei laadita üles",
+    "Kontot pole vaja",
+    "Failid avanevad ka võrguta"
+  ],
+  "privacyLink": "Privaatsuspoliitika",
+  "support": "Tugi"
+}

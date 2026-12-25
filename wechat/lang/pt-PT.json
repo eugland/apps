@@ -1,0 +1,105 @@
+{
+  "lang": "pt-PT",
+  "dir": "ltr",
+  "images": "images/i18n/pt_PT/",
+  "title": "Transferir Imagens do WeChat e Xiaohongshu",
+  "description": "Não oficial: guarde todas as imagens de uma publicação WeChat ou nota Xiaohongshu com um clique, com nomes ordenáveis e com autor.",
+  "headline": "Guarde todas as imagens de uma publicação com um clique",
+  "lead": "Abra um artigo do WeChat ou uma nota do Xiaohongshu e guarde tudo como imagens, um só ficheiro HTML ou uma imagem longa.",
+  "addChrome": "Adicionar ao Chrome",
+  "addEdge": "Adicionar ao Edge",
+  "addFirefox": "Adicionar ao Firefox",
+  "soon": "Brevemente",
+  "shots": "Capturas de ecrã",
+  "tour": [
+    {
+      "title": "A publicação toda num clique",
+      "body": ""
+    },
+    {
+      "title": "Um botão na página",
+      "body": "Clique nele ou prima Alt+Shift+D. O menu define o que guarda: imagens, HTML ou uma imagem longa."
+    },
+    {
+      "title": "Partilhe como imagem longa",
+      "body": "A publicação inteira, texto e fotografias, numa só imagem longa. Envie-a em qualquer conversa; abre em qualquer telemóvel."
+    },
+    {
+      "title": "Escolha exatamente as imagens que quer",
+      "body": "Pré-visualize cada imagem e desmarque as que não quer. Os ficheiros são numerados pela ordem de leitura e nomeados por autor e data."
+    },
+    {
+      "title": "WeChat e Xiaohongshu, com privacidade",
+      "body": "Tudo fica guardado no seu próprio computador."
+    }
+  ],
+  "note": "Ferramenta não oficial. Não está afiliada à Tencent, ao WeChat ou ao Xiaohongshu, nem é endossada ou patrocinada por eles.",
+  "formatsTitle": "Três formatos",
+  "formats": [
+    {
+      "title": "Imagens",
+      "body": "Todas as imagens da publicação, pela ordem de leitura, uma pasta por publicação. Exemplo de nome: wx_author_20261218_1432_01.jpg."
+    },
+    {
+      "title": "HTML",
+      "body": "A publicação inteira, texto e imagens, num único ficheiro .html. Abre em qualquer navegador, sem ligação à internet."
+    },
+    {
+      "title": "Imagem longa",
+      "body": "A publicação inteira como um único JPEG alto (vários, se a publicação for muito longa). Envie-a por qualquer aplicação de mensagens; abre em qualquer telemóvel."
+    }
+  ],
+  "stepsTitle": "Como usar",
+  "steps": [
+    "Abra um artigo ou uma nota.",
+    "Clique no ícone da extensão ou no botão redondo na página, ou prima Alt+Shift+D.",
+    "Escolha «Transferir», «Guardar como HTML» ou «Guardar como imagem longa»."
+  ],
+  "stepsEnd": "Os ficheiros vão para a pasta Transferências, dentro de uma pasta com o nome do autor da publicação e a data.",
+  "detailsTitle": "Detalhes",
+  "details": [
+    "Escolha nas miniaturas as imagens a guardar.",
+    "O botão redondo tem um pequeno menu: escolha o que o botão e o atalho guardam.",
+    "As imagens pequenas, como ícones, são ignoradas. O limite de tamanho é definido por si.",
+    "Um segundo clique substitui os mesmos ficheiros, sem cópias «(1)».",
+    "As transferências falhadas podem ser repetidas com um clique.",
+    "Definições: prefixo do nome do ficheiro, pasta por publicação, título da publicação no nome dos ficheiros, canto do botão, cada site ativado ou desativado.",
+    "Aspeto claro e escuro. Interface em 51 idiomas."
+  ],
+  "faqTitle": "Perguntas e respostas",
+  "faq": [
+    {
+      "title": "Envia alguma coisa para a internet?",
+      "body": "Não. Não tem servidor, conta nem análise de utilização. Os ficheiros são guardados apenas no seu computador."
+    },
+    {
+      "title": "Guarda vídeos?",
+      "body": "Não. De uma publicação de vídeo, só é guardada a imagem de capa. As Live Photos são guardadas como imagens estáticas."
+    },
+    {
+      "title": "É possível guardar um perfil inteiro ou várias publicações de uma vez?",
+      "body": "Não. Guarda apenas a publicação aberta no separador."
+    },
+    {
+      "title": "Funciona noutros sites?",
+      "body": "Não. Apenas nos dois sites indicados acima."
+    },
+    {
+      "title": "Mostra anúncios?",
+      "body": "Não."
+    },
+    {
+      "title": "Para onde vão os ficheiros?",
+      "body": "Para Downloads/wx ou Downloads/xhs, numa pasta com o nome do autor e a data. A pasta por publicação pode ser desativada."
+    }
+  ],
+  "privacyTitle": "Privacidade",
+  "privacy": "A extensão não envia para lado nenhum dados sobre si ou sobre a sua navegação. As suas definições ficam guardadas no armazenamento de extensões do navegador. As imagens são obtidas dos próprios servidores de imagens da publicação e guardadas no seu computador.",
+  "promises": [
+    "Nada vai para a internet",
+    "Não precisa de conta",
+    "Ficheiros abrem sem internet"
+  ],
+  "privacyLink": "Política de privacidade",
+  "support": "Apoio"
+}

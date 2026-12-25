@@ -1,0 +1,105 @@
+{
+  "lang": "da",
+  "dir": "ltr",
+  "images": "images/i18n/da/",
+  "title": "Post Image Download til WeChat og Xiaohongshu",
+  "description": "Uofficiel: gem alle billeder fra et WeChat-opslag eller en Xiaohongshu-note med ét klik, med sorterbare filnavne med forfatter.",
+  "headline": "Gem alle billeder fra et opslag med ét klik",
+  "lead": "Åbn en WeChat-artikel eller en Xiaohongshu-note, og gem den som billeder, én HTML-fil eller et langt billede.",
+  "addChrome": "Føj til Chrome",
+  "addEdge": "Føj til Edge",
+  "addFirefox": "Føj til Firefox",
+  "soon": "Kommer snart",
+  "shots": "Skærmbilleder",
+  "tour": [
+    {
+      "title": "Gem et helt opslag med ét klik",
+      "body": ""
+    },
+    {
+      "title": "Én knap på siden",
+      "body": "Klik på den, eller tryk på Alt+Shift+D. Menuen bestemmer, hvad den gemmer: billeder, HTML eller et langt billede."
+    },
+    {
+      "title": "Del som langt billede",
+      "body": "Hele opslaget, tekst og billeder, som ét langt billede. Send det i enhver chat; det åbner på alle telefoner."
+    },
+    {
+      "title": "Vælg præcis de billeder, du vil have",
+      "body": "Se alle billeder i forhåndsvisning, og fjern markeringen ved resten. Filerne nummereres i læserækkefølge og navngives efter forfatter og dato."
+    },
+    {
+      "title": "WeChat og Xiaohongshu, helt privat",
+      "body": "Alt gemmes på din egen computer."
+    }
+  ],
+  "note": "Uofficielt værktøj. Har ingen tilknytning til Tencent, WeChat eller Xiaohongshu og er hverken godkendt eller sponsoreret af dem.",
+  "formatsTitle": "Tre formater",
+  "formats": [
+    {
+      "title": "Billeder",
+      "body": "Alle billeder i opslaget i læserækkefølge, én mappe pr. opslag. Eksempel på navn: wx_author_20261218_1432_01.jpg."
+    },
+    {
+      "title": "HTML",
+      "body": "Hele opslaget, tekst og billeder, i én enkelt .html-fil. Den kan åbnes i enhver browser uden internetforbindelse."
+    },
+    {
+      "title": "Langt billede",
+      "body": "Hele opslaget som ét højt JPEG-billede (flere, hvis opslaget er meget langt). Send det i en hvilken som helst chatapp; det kan åbnes på alle telefoner."
+    }
+  ],
+  "stepsTitle": "Sådan bruger du den",
+  "steps": [
+    "Åbn en artikel eller en note.",
+    "Klik på udvidelsens ikon eller på den runde knap på siden, eller tryk på Alt+Shift+D.",
+    "Vælg \"Download\", \"Gem som HTML\" eller \"Gem som langt billede\"."
+  ],
+  "stepsEnd": "Filerne gemmes i din mappe Downloads, i en mappe opkaldt efter opslagets forfatter og dato.",
+  "detailsTitle": "Detaljer",
+  "details": [
+    "Vælg ud fra miniaturer, hvilke billeder der skal gemmes.",
+    "Den runde knap har en lille menu: Vælg, hvad knappen og genvejen gemmer.",
+    "Små billeder som ikoner springes over. Du bestemmer selv størrelsesgrænsen.",
+    "Klikker du igen, overskrives de samme filer, uden kopier med \"(1)\".",
+    "Mislykkede downloads kan prøves igen med ét klik.",
+    "Indstillinger: præfiks for filnavn, mappe pr. opslag, opslagets titel i filnavne, knappens hjørne, hvert websted til eller fra.",
+    "Lyst og mørkt udseende. Brugerflade på 51 sprog."
+  ],
+  "faqTitle": "Spørgsmål og svar",
+  "faq": [
+    {
+      "title": "Uploader den noget?",
+      "body": "Nej. Den har ingen server, ingen konto og ingen analyseværktøjer. Filerne gemmes kun på din computer."
+    },
+    {
+      "title": "Gemmer den videoer?",
+      "body": "Nej. Fra et videoopslag gemmes kun forsidebilledet. Live-fotos gemmes som stillbilleder."
+    },
+    {
+      "title": "Kan den gemme en hel profil eller mange opslag på én gang?",
+      "body": "Nej. Den gemmer det ene opslag, der er åbent i din fane."
+    },
+    {
+      "title": "Virker den på andre websteder?",
+      "body": "Nej. Kun på de to websteder, der er nævnt ovenfor."
+    },
+    {
+      "title": "Viser den reklamer?",
+      "body": "Nej."
+    },
+    {
+      "title": "Hvor havner filerne?",
+      "body": "I Downloads/wx eller Downloads/xhs, i en mappe opkaldt efter forfatter og dato. Indstillingen \"Mappe pr. opslag\" kan slås fra."
+    }
+  ],
+  "privacyTitle": "Privatliv",
+  "privacy": "Udvidelsen sender intet om dig eller din færden på nettet nogen steder hen. Dine indstillinger opbevares i din browsers udvidelseslager. Billederne hentes fra opslagets egne billedservere og gemmes på din computer.",
+  "promises": [
+    "Intet bliver uploadet",
+    "Ingen konto nødvendig",
+    "Filerne åbner offline"
+  ],
+  "privacyLink": "Privatlivspolitik",
+  "support": "Support"
+}

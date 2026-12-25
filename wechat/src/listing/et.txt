@@ -1,0 +1,38 @@
+Mitteametlik tööriist. Ei ole seotud Tencenti, WeChati ega Xiaohongshuga ning pole saanud neilt heakskiitu ega sponsorlust.
+
+Post Pildid on Chrome'i laiendus, mis salvestab vahelehel avatud postituse sinu enda arvutisse. See töötab WeChati avalike kontode artiklitega (mp.weixin.qq.com) ja Xiaohongshu (rednote) märgetega. Ühe klõpsuga salvestad postituse ühes kolmest vormingust: selle pildid nummerdatud failidena, üks HTML-fail või üks pikk pilt.
+
+KELLELE SEE ON MÕELDUD
+Lugejatele, kes koguvad postituse pilte, autoritele, kes varundavad oma artikleid, ja kõigile, kes tahavad saata sõbrale terve postituse ühe pildina.
+
+KOLM VORMINGUT
+- Pildid: kõik postituse pildid lugemise järjekorras, üks kaust postituse kohta. Näidisnimi: wx_author_20261218_1432_01.jpg.
+- HTML: terve postitus, tekst ja pildid, ühes .html-failis. See avaneb igas brauseris ka ilma internetiühenduseta.
+- Pikk pilt: terve postitus ühe kõrge JPEG-pildina (väga pika postituse puhul mitme pildina). Saada see mis tahes vestlusrakendusega; see avaneb igas telefonis.
+
+KUIDAS KASUTADA
+1. Ava artikkel või märge.
+2. Klõpsa laienduse ikoonil või lehel oleval ümmargusel nupul või vajuta Alt+Shift+D.
+3. Vali Laadi alla, Salvesta HTML-failina või Salvesta pika pildina.
+Failid lähevad kausta Allalaadimised, postituse autori ja kuupäeva järgi nimetatud alamkausta.
+
+ÜKSIKASJAD
+- Vali pisipiltide järgi, milliseid pilte salvestada.
+- Ümmargusel nupul on väike menüü: vali, mida nupp ja kiirklahv salvestavad.
+- Väikesed pildid, näiteks ikoonid, jäetakse vahele. Suuruse piiri määrad ise.
+- Teine klõps kirjutab samad failid üle, "(1)"-koopiaid ei teki.
+- Ebaõnnestunud allalaadimisi saab ühe klõpsuga uuesti proovida.
+- Sätted: failinime eesliide, kaust postituse kohta, postituse pealkiri failinimedes, nupu nurk, iga saidi sisse- ja väljalülitamine.
+- Hele ja tume välimus. Liides 51 keeles.
+
+KÜSIMUSED JA VASTUSED
+Kas see laadib midagi üles? Ei. Sellel pole serverit, kontot ega analüütikat. Failid salvestatakse ainult sinu arvutisse.
+Kas see salvestab videoid? Ei. Videopostitusest salvestatakse ainult kaanepilt. Live Photos salvestatakse liikumatute piltidena.
+Kas sellega saab salvestada terve profiili või palju postitusi korraga? Ei. See salvestab ainult selle postituse, mis on sinu vahelehel avatud.
+Kas see töötab teistel veebisaitidel? Ei. Ainult kahel eespool nimetatud saidil.
+Kas see näitab reklaame? Ei.
+Kuhu failid lähevad? Kausta Downloads/wx või Downloads/xhs, autori ja kuupäeva järgi nimetatud alamkausta. Kausta postituse kohta saab välja lülitada.
+Kuidas kiirklahvi muuta? Ava chrome://extensions/shortcuts.
+
+PRIVAATSUS
+Laiendus ei saada sinu ega sinu sirvimise kohta kuhugi midagi. Sinu sätted hoitakse brauseri laienduste salvestusruumis. Pildid laaditakse postituse enda pildiserveritest ja salvestatakse sinu arvutisse.

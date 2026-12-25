@@ -1,0 +1,206 @@
+{
+  "am": {
+    "extName": "የWeChat እና Xiaohongshu ልጥፍ ምስል ማውረጃ",
+    "extDescription": "ይፋዊ ያልሆነ፦ የWeChat ልጥፍ ወይም የXiaohongshu ማስታወሻ ሁሉንም ምስሎች በአንድ ጠቅታ ያስቀምጡ፣ በደራሲ የተሰየሙ ሊደረደሩ የሚችሉ የፋይል ስሞች።"
+  },
+  "ar": {
+    "extName": "تنزيل صور المنشورات من WeChat وXiaohongshu",
+    "extDescription": "غير رسمي: احفظ كل صور منشور WeChat أو ملاحظة Xiaohongshu بنقرة واحدة، بأسماء ملفات قابلة للفرز وموسومة باسم المؤلف."
+  },
+  "bg": {
+    "extName": "Изтегляне на изображения от WeChat и Xiaohongshu",
+    "extDescription": "Неофициално: запазете всички изображения от публикация в WeChat или Xiaohongshu с едно кликване, с подредими имена с автор."
+  },
+  "bn": {
+    "extName": "WeChat ও Xiaohongshu পোস্টের ছবি ডাউনলোড",
+    "extDescription": "অনানুষ্ঠানিক: এক ক্লিকে WeChat পোস্ট বা Xiaohongshu নোটের সব ছবি সংরক্ষণ করুন, লেখকের নামসহ সাজানো-যোগ্য ফাইলের নামে।"
+  },
+  "ca": {
+    "extName": "Baixada d'imatges de WeChat i Xiaohongshu",
+    "extDescription": "No oficial: desa totes les imatges d'una publicació de WeChat o Xiaohongshu amb un clic, amb noms de fitxer ordenables i amb autor."
+  },
+  "cs": {
+    "extName": "Stažení obrázků z WeChat a Xiaohongshu",
+    "extDescription": "Neoficiální: uložte všechny obrázky z příspěvku WeChat nebo Xiaohongshu jedním kliknutím, s řaditelnými názvy souborů s autorem."
+  },
+  "da": {
+    "extName": "Post Image Download til WeChat og Xiaohongshu",
+    "extDescription": "Uofficiel: gem alle billeder fra et WeChat-opslag eller en Xiaohongshu-note med ét klik, med sorterbare filnavne med forfatter."
+  },
+  "de": {
+    "extName": "Post Image Download für WeChat & Xiaohongshu",
+    "extDescription": "Inoffiziell: Speichere alle Bilder eines WeChat-Beitrags oder einer Xiaohongshu-Notiz mit einem Klick, mit sortierbaren Dateinamen."
+  },
+  "el": {
+    "extName": "Post Image Download για WeChat και Xiaohongshu",
+    "extDescription": "Ανεπίσημο: αποθηκεύστε όλες τις εικόνες μιας ανάρτησης WeChat ή σημείωσης Xiaohongshu με ένα κλικ, με ταξινομήσιμα ονόματα αρχείων."
+  },
+  "en": {
+    "extName": "WeChat rednote Image Post Downloader",
+    "extDescription": "Unofficial: save every image of a WeChat post or Xiaohongshu note in one click, with sortable, author-tagged filenames."
+  },
+  "es": {
+    "extName": "Post Image Download para WeChat y Xiaohongshu",
+    "extDescription": "No oficial: guarda todas las imágenes de un post de WeChat o nota de Xiaohongshu con un clic, con nombres ordenables y autor."
+  },
+  "et": {
+    "extName": "Post Image Download WeChati ja Xiaohongshu jaoks",
+    "extDescription": "Mitteametlik: salvesta WeChati postituse või Xiaohongshu märkme kõik pildid ühe klõpsuga, sorditavate ja autoriga failinimedega."
+  },
+  "fa": {
+    "extName": "Post Image Download برای WeChat و Xiaohongshu",
+    "extDescription": "غیررسمی: همه تصاویر یک پست WeChat یا یادداشت Xiaohongshu را با یک کلیک ذخیره کنید، با نام‌های فایل مرتب‌شونده و دارای نام نویسنده."
+  },
+  "fi": {
+    "extName": "Julkaisun kuvien lataus: WeChat ja Xiaohongshu",
+    "extDescription": "Epävirallinen: lataa WeChat- tai Xiaohongshu-julkaisun kaikki kuvat yhdellä napsautuksella, lajiteltavin tiedostonimin."
+  },
+  "fil": {
+    "extName": "Post Image Download para sa WeChat at Xiaohongshu",
+    "extDescription": "Hindi opisyal: i-save ang lahat ng larawan ng WeChat post o Xiaohongshu note sa isang click, may nauuring pangalan ng file."
+  },
+  "fr": {
+    "extName": "Post Image Download pour WeChat et Xiaohongshu",
+    "extDescription": "Non officiel : enregistrez toutes les images d'une publication WeChat ou Xiaohongshu en un clic, noms de fichiers triables."
+  },
+  "gu": {
+    "extName": "WeChat અને Xiaohongshu માટે પોસ્ટ છબી ડાઉનલોડ",
+    "extDescription": "બિનસત્તાવાર: WeChat પોસ્ટ કે Xiaohongshu નોટની બધી છબીઓ એક ક્લિકમાં સાચવો, સૉર્ટ કરી શકાય તેવા ફાઇલ નામો સાથે."
+  },
+  "he": {
+    "extName": "הורדת תמונות מפוסטים ב-WeChat וב-Xiaohongshu",
+    "extDescription": "לא רשמי: שמרו את כל התמונות של פוסט WeChat או פתק Xiaohongshu בלחיצה אחת, עם שמות קבצים ממוינים ומתויגים."
+  },
+  "hi": {
+    "extName": "WeChat और Xiaohongshu के लिए पोस्ट छवि डाउनलोड",
+    "extDescription": "अनधिकृत: WeChat पोस्ट या Xiaohongshu नोट की सभी छवियां एक क्लिक में सहेजें, क्रमबद्ध फ़ाइल नामों के साथ।"
+  },
+  "hr": {
+    "extName": "Preuzimanje slika objava za WeChat i Xiaohongshu",
+    "extDescription": "Neslužbeno: spremite sve slike WeChat objave ili Xiaohongshu bilješke jednim klikom, uz sortirljive nazive s oznakom autora."
+  },
+  "hu": {
+    "extName": "Bejegyzésképek letöltése WeChathez és Xiaohongshuhoz",
+    "extDescription": "Nem hivatalos: mentse egy kattintással egy WeChat-bejegyzés vagy Xiaohongshu-jegyzet összes képét, rendezhető, szerzős fájlnevekkel."
+  },
+  "id": {
+    "extName": "Unduh Gambar Postingan untuk WeChat & Xiaohongshu",
+    "extDescription": "Tidak resmi: simpan semua gambar postingan WeChat atau catatan Xiaohongshu sekali klik, dengan nama file berurutan berlabel penulis."
+  },
+  "it": {
+    "extName": "Scarica immagini dei post per WeChat e Xiaohongshu",
+    "extDescription": "Non ufficiale: salva tutte le immagini di un post WeChat o nota Xiaohongshu con un clic, con nomi file ordinabili e autore."
+  },
+  "ja": {
+    "extName": "WeChat・小紅書の投稿画像ダウンロード",
+    "extDescription": "非公式：WeChat投稿や小紅書ノートの全画像をワンクリックで保存。並べ替え可能で作成者タグ付きのファイル名。"
+  },
+  "kn": {
+    "extName": "WeChat ಮತ್ತು Xiaohongshu ಗಾಗಿ ಪೋಸ್ಟ್ ಚಿತ್ರ ಡೌನ್‌ಲೋಡ್",
+    "extDescription": "ಅಧಿಕೃತವಲ್ಲ: WeChat ಪೋಸ್ಟ್ ಅಥವಾ Xiaohongshu ಟಿಪ್ಪಣಿಯ ಎಲ್ಲಾ ಚಿತ್ರಗಳನ್ನು ಒಂದೇ ಕ್ಲಿಕ್‌ನಲ್ಲಿ ಉಳಿಸಿ, ಲೇಖಕ ಟ್ಯಾಗ್‌ನ ಫೈಲ್ ಹೆಸರುಗಳೊಂದಿಗೆ."
+  },
+  "ko": {
+    "extName": "WeChat 및 Xiaohongshu 게시물 이미지 다운로드",
+    "extDescription": "비공식: WeChat 게시물이나 Xiaohongshu 노트의 모든 이미지를 한 번에 저장하세요. 정렬 가능하고 작성자가 표시된 파일 이름."
+  },
+  "lt": {
+    "extName": "Įrašų vaizdų atsisiuntimas „WeChat“ ir „Xiaohongshu“",
+    "extDescription": "Neoficialus: išsaugokite visus „WeChat“ įrašo ar „Xiaohongshu“ užrašo vaizdus vienu paspaudimu, su rūšiuojamais failų pavadinimais."
+  },
+  "lv": {
+    "extName": "Ierakstu attēlu lejupielāde no WeChat un Xiaohongshu",
+    "extDescription": "Neoficiāls: saglabājiet visus WeChat ieraksta vai Xiaohongshu piezīmes attēlus ar vienu klikšķi, ar kārtojamiem failu nosaukumiem."
+  },
+  "ml": {
+    "extName": "WeChat, Xiaohongshu പോസ്റ്റ് ചിത്രങ്ങൾ ഡൗൺലോഡ്",
+    "extDescription": "അനൗദ്യോഗികം: WeChat പോസ്റ്റിലെയോ Xiaohongshu നോട്ടിലെയോ എല്ലാ ചിത്രങ്ങളും ഒറ്റ ക്ലിക്കിൽ സേവ് ചെയ്യുക, രചയിതാവിന്റെ പേരുള്ള ഫയലുകൾ."
+  },
+  "mr": {
+    "extName": "WeChat आणि Xiaohongshu पोस्ट इमेज डाउनलोड",
+    "extDescription": "अनधिकृत: WeChat पोस्ट किंवा Xiaohongshu नोटमधील सर्व प्रतिमा एका क्लिकमध्ये सेव्ह करा, लेखक-नावासह क्रमवारी लावता येणाऱ्या फाइल."
+  },
+  "ms": {
+    "extName": "Muat Turun Imej Siaran untuk WeChat & Xiaohongshu",
+    "extDescription": "Tidak rasmi: simpan setiap imej siaran WeChat atau nota Xiaohongshu dengan satu klik, dengan nama fail boleh isih ditag pengarang."
+  },
+  "nl": {
+    "extName": "Afbeeldingen downloaden voor WeChat & Xiaohongshu",
+    "extDescription": "Onofficieel: sla alle afbeeldingen van een WeChat-bericht of Xiaohongshu-notitie met één klik op, met sorteerbare namen met auteur."
+  },
+  "no": {
+    "extName": "Bildenedlasting for WeChat og Xiaohongshu",
+    "extDescription": "Uoffisiell: lagre alle bilder fra et WeChat-innlegg eller Xiaohongshu-notat med ett klikk, med sorterbare filnavn med forfatter."
+  },
+  "pl": {
+    "extName": "Pobieranie obrazów z WeChat i Xiaohongshu",
+    "extDescription": "Nieoficjalne: zapisz wszystkie obrazy z posta WeChat lub notatki Xiaohongshu jednym kliknięciem, z sortowalnymi nazwami z autorem."
+  },
+  "pt_BR": {
+    "extName": "Baixar Imagens do WeChat e Xiaohongshu",
+    "extDescription": "Não oficial: salve todas as imagens de um post do WeChat ou nota do Xiaohongshu com um clique, com nomes ordenáveis e com autor."
+  },
+  "pt_PT": {
+    "extName": "Transferir Imagens do WeChat e Xiaohongshu",
+    "extDescription": "Não oficial: guarde todas as imagens de uma publicação WeChat ou nota Xiaohongshu com um clique, com nomes ordenáveis e com autor."
+  },
+  "ro": {
+    "extName": "Descărcare imagini WeChat și Xiaohongshu",
+    "extDescription": "Neoficial: salvați toate imaginile unei postări WeChat sau note Xiaohongshu cu un clic, cu nume de fișiere sortabile și cu autorul."
+  },
+  "ru": {
+    "extName": "Скачивание изображений из постов WeChat и Xiaohongshu",
+    "extDescription": "Неофициально: все изображения поста WeChat или заметки Xiaohongshu в один клик, с сортируемыми именами файлов с автором."
+  },
+  "sk": {
+    "extName": "Sťahovanie obrázkov z príspevkov WeChat a Xiaohongshu",
+    "extDescription": "Neoficiálne: uložte všetky obrázky príspevku WeChat alebo poznámky Xiaohongshu jedným klikom, s názvami súborov s autorom."
+  },
+  "sl": {
+    "extName": "Prenos slik iz objav WeChat in Xiaohongshu",
+    "extDescription": "Neuradno: shranite vse slike objave WeChat ali zapiska Xiaohongshu z enim klikom, z razvrstljivimi imeni datotek z oznako avtorja."
+  },
+  "sr": {
+    "extName": "Преузимање слика из објава WeChat и Xiaohongshu",
+    "extDescription": "Незванично: сачувајте све слике WeChat објаве или Xiaohongshu белешке једним кликом, са сортирљивим именима са ауторем."
+  },
+  "sv": {
+    "extName": "Bildnedladdning för WeChat och Xiaohongshu",
+    "extDescription": "Inofficiell: spara alla bilder i ett WeChat-inlägg eller en Xiaohongshu-anteckning med ett klick, med sorterbara filnamn."
+  },
+  "sw": {
+    "extName": "Upakuaji wa Picha za WeChat na Xiaohongshu",
+    "extDescription": "Si rasmi: hifadhi picha zote za chapisho la WeChat au Xiaohongshu kwa mbofyo mmoja, zenye majina ya faili yanayopangika."
+  },
+  "ta": {
+    "extName": "WeChat & Xiaohongshu இடுகை பட பதிவிறக்கம்",
+    "extDescription": "அதிகாரப்பூர்வமற்றது: WeChat இடுகை அல்லது Xiaohongshu குறிப்பின் படங்களை ஒரே கிளிக்கில் சேமிக்கவும்; ஆசிரியர் பெயருடன்."
+  },
+  "te": {
+    "extName": "WeChat & Xiaohongshu పోస్ట్ చిత్రాల డౌన్‌లోడ్",
+    "extDescription": "అనధికారికం: WeChat పోస్ట్ లేదా Xiaohongshu నోట్ చిత్రాలన్నీ ఒక్క క్లిక్‌తో సేవ్ చేయండి; క్రమబద్ధీకరించదగిన, రచయిత ట్యాగ్‌తో."
+  },
+  "th": {
+    "extName": "ดาวน์โหลดรูปโพสต์ WeChat และ Xiaohongshu",
+    "extDescription": "ไม่เป็นทางการ: บันทึกรูปทั้งหมดจากโพสต์ WeChat หรือโน้ต Xiaohongshu ได้ในคลิกเดียว พร้อมชื่อไฟล์ที่จัดเรียงได้และระบุผู้เขียน"
+  },
+  "tr": {
+    "extName": "WeChat ve Xiaohongshu için Gönderi Görseli İndirici",
+    "extDescription": "Resmî değil: WeChat gönderisi veya Xiaohongshu notunun tüm görsellerini tek tıkla kaydedin; sıralanabilir, yazar etiketli adlarla."
+  },
+  "uk": {
+    "extName": "Завантаження зображень із WeChat і Xiaohongshu",
+    "extDescription": "Неофіційно: усі зображення допису WeChat чи нотатки Xiaohongshu одним кліком, із сортованими іменами файлів із позначкою автора."
+  },
+  "vi": {
+    "extName": "Tải ảnh bài đăng WeChat và Xiaohongshu",
+    "extDescription": "Không chính thức: lưu mọi ảnh bài đăng WeChat hoặc ghi chú Xiaohongshu chỉ với một cú nhấp, tên tệp sắp xếp được, gắn tên tác giả."
+  },
+  "zh_CN": {
+    "extName": "微信小红书文章图片一键下载",
+    "extDescription": "非官方工具，与微信、小红书均无关联。一键保存微信公众号文章或小红书笔记中的全部图片，文件名带作者和日期，便于排序。"
+  },
+  "zh_TW": {
+    "extName": "微信小紅書文章圖片一鍵下載",
+    "extDescription": "非官方工具，與微信、小紅書均無關聯。一鍵儲存微信公眾號文章或小紅書筆記中的全部圖片，檔名附作者和日期，方便排序。"
+  }
+}

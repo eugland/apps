@@ -1,4 +1,5 @@
-// One address, three languages: English, Simplified Chinese, Traditional Chinese.
+// The privacy policy: one address, three languages (English, Simplified Chinese,
+// Traditional Chinese). The landing page has its own i18n.js.
 // Shows the visitor's browser language, or the one they picked in the menu.
 (function () {
   var KEY = "wechatSiteLang";
@@ -20,25 +21,9 @@
   }
   function apply(lang) {
     root.lang = lang;
-    // Whole blocks written once per language (privacy page).
     document.querySelectorAll("[data-lang]").forEach(function (el) { el.hidden = el.getAttribute("data-lang") !== lang; });
-    // Single strings (landing page).
-    var all = window.WX_STRINGS, strings = all && (all[lang] || all.en);
-    if (strings) {
-      document.querySelectorAll("[data-t]").forEach(function (el) {
-        var text = strings[el.getAttribute("data-t")];
-        if (text != null) el.textContent = text;
-      });
-      document.querySelectorAll("[data-file]").forEach(function (img) {
-        img.src = "images/" + lang + "/" + img.getAttribute("data-file");
-        var key = img.getAttribute("data-alt");
-        if (key) img.alt = strings[key + "h"] + " — " + strings[key + "p"];
-      });
-      document.querySelectorAll("[data-href]").forEach(function (a) { a.href = strings[a.getAttribute("data-href")]; });
-    }
-    var title = document.querySelector("[data-title]:not([hidden])") || document.querySelector("h1");
-    if (strings && strings.title) document.title = strings.title;
-    else if (title) document.title = title.textContent;
+    var title = document.querySelector('[data-lang="' + lang + '"] [data-title]') || document.querySelector("h1");
+    if (title) document.title = title.textContent;
     root.classList.remove("i18n-wait");
   }
 

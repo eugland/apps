@@ -1,0 +1,105 @@
+{
+  "lang": "tr",
+  "dir": "ltr",
+  "images": "images/i18n/tr/",
+  "title": "WeChat ve Xiaohongshu için Gönderi Görseli İndirici",
+  "description": "Resmî değil: WeChat gönderisi veya Xiaohongshu notunun tüm görsellerini tek tıkla kaydedin; sıralanabilir, yazar etiketli adlarla.",
+  "headline": "Bir gönderinin tüm görsellerini tek tıkla kaydedin",
+  "lead": "Bir WeChat makalesini veya Xiaohongshu notunu açın ve görseller, tek bir HTML dosyası ya da uzun görsel olarak kaydedin.",
+  "addChrome": "Chrome'a ekle",
+  "addEdge": "Edge'e ekle",
+  "addFirefox": "Firefox'a ekle",
+  "soon": "Yakında",
+  "shots": "Ekran görüntüleri",
+  "tour": [
+    {
+      "title": "Gönderinin tamamı tek tıkla",
+      "body": ""
+    },
+    {
+      "title": "Sayfada tek bir düğme",
+      "body": "Tıklayın veya Alt+Shift+D tuşlarına basın. Menüsünden neyin kaydedileceğini seçin: görseller, HTML ya da uzun görsel."
+    },
+    {
+      "title": "Uzun görsel olarak paylaşın",
+      "body": "Gönderinin tamamı, metin ve resimlerle, tek bir uzun görselde. Herhangi bir sohbete gönderin; her telefonda açılır."
+    },
+    {
+      "title": "Yalnızca istediğiniz görselleri seçin",
+      "body": "Her görseli önizleyin ve gerekmeyenlerin işaretini kaldırın. Dosyalar okuma sırasıyla numaralanır, yazar ve tarihle adlandırılır."
+    },
+    {
+      "title": "WeChat ve Xiaohongshu, gizli kalır",
+      "body": "Her şey kendi bilgisayarınıza kaydedilir."
+    }
+  ],
+  "note": "Resmî olmayan bir araçtır. Tencent, WeChat veya Xiaohongshu ile bağlantılı değildir; bunlar tarafından onaylanmamış veya sponsor edilmemiştir.",
+  "formatsTitle": "Üç biçim",
+  "formats": [
+    {
+      "title": "Görseller",
+      "body": "Gönderideki her görsel, okuma sırasıyla, gönderi başına bir klasörde. Örnek ad: wx_author_20261218_1432_01.jpg."
+    },
+    {
+      "title": "HTML",
+      "body": "Gönderinin tamamı, metin ve görseller, tek bir .html dosyasında. İnternet bağlantısı olmadan her tarayıcıda açılır."
+    },
+    {
+      "title": "Uzun görsel",
+      "body": "Gönderinin tamamı tek bir uzun JPEG olarak (çok uzun bir gönderide birkaç tane). Herhangi bir sohbet uygulamasıyla gönderin; her telefonda açılır."
+    }
+  ],
+  "stepsTitle": "Nasıl kullanılır",
+  "steps": [
+    "Bir makale veya not açın.",
+    "Uzantı simgesine ya da sayfadaki yuvarlak düğmeye tıklayın veya Alt+Shift+D tuşlarına basın.",
+    "\"İndir\", \"HTML olarak kaydet\" veya \"Uzun görsel olarak kaydet\" seçeneğini seçin."
+  ],
+  "stepsEnd": "Dosyalar İndirilenler klasörünüze, gönderinin yazarı ve tarihiyle adlandırılan bir klasöre kaydedilir.",
+  "detailsTitle": "Ayrıntılar",
+  "details": [
+    "Kaydedilecek görselleri küçük resimlerden seçin.",
+    "Yuvarlak düğmenin küçük bir menüsü vardır: düğmenin ve kısayolun neyi kaydedeceğini seçin.",
+    "Simgeler gibi küçük görseller atlanır. Boyut sınırını siz belirlersiniz.",
+    "İkinci tıklama aynı dosyaların üzerine kaydeder, \"(1)\" kopyaları oluşmaz.",
+    "Başarısız indirmeler tek tıkla yeniden denenebilir.",
+    "Ayarlar: dosya adı ön eki, gönderi başına klasör, dosya adlarında gönderi başlığı, düğme köşesi, her siteyi açma veya kapatma.",
+    "Açık ve koyu görünüm. Arayüz 51 dilde."
+  ],
+  "faqTitle": "Sorular ve cevaplar",
+  "faq": [
+    {
+      "title": "İnternete bir şey yüklüyor mu?",
+      "body": "Hayır. Sunucusu, hesabı ve analiz aracı yoktur. Dosyalar yalnızca bilgisayarınıza kaydedilir."
+    },
+    {
+      "title": "Video kaydediyor mu?",
+      "body": "Hayır. Video gönderisinden yalnızca kapak görseli kaydedilir. Canlı fotoğraflar durağan görsel olarak kaydedilir."
+    },
+    {
+      "title": "Bütün bir profili veya birçok gönderiyi aynı anda kaydedebilir mi?",
+      "body": "Hayır. Yalnızca sekmenizde açık olan gönderiyi kaydeder."
+    },
+    {
+      "title": "Başka sitelerde çalışır mı?",
+      "body": "Hayır. Yalnızca yukarıda adı geçen iki sitede."
+    },
+    {
+      "title": "Reklam gösteriyor mu?",
+      "body": "Hayır."
+    },
+    {
+      "title": "Dosyalar nereye kaydedilir?",
+      "body": "Downloads/wx veya Downloads/xhs içinde, yazar ve tarihle adlandırılan bir klasöre. Gönderi başına klasör kapatılabilir."
+    }
+  ],
+  "privacyTitle": "Gizlilik",
+  "privacy": "Uzantı, sizinle veya gezinmenizle ilgili hiçbir şeyi hiçbir yere göndermez. Ayarlarınız tarayıcınızın uzantı depolama alanında tutulur. Görseller gönderinin kendi görsel sunucularından alınır ve bilgisayarınıza kaydedilir.",
+  "promises": [
+    "Hiçbir şey yüklenmez",
+    "Hesap gerekmez",
+    "Dosyalar çevrimdışı açılır"
+  ],
+  "privacyLink": "Gizlilik politikası",
+  "support": "Destek"
+}

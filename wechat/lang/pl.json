@@ -1,0 +1,105 @@
+{
+  "lang": "pl",
+  "dir": "ltr",
+  "images": "images/i18n/pl/",
+  "title": "Pobieranie obrazów z WeChat i Xiaohongshu",
+  "description": "Nieoficjalne: zapisz wszystkie obrazy z posta WeChat lub notatki Xiaohongshu jednym kliknięciem, z sortowalnymi nazwami z autorem.",
+  "headline": "Zapisz wszystkie obrazy wpisu jednym kliknięciem",
+  "lead": "Otwórz artykuł WeChat lub notatkę Xiaohongshu i zapisz całość jako obrazy, jeden plik HTML lub długi obraz.",
+  "addChrome": "Dodaj do Chrome",
+  "addEdge": "Dodaj do Edge",
+  "addFirefox": "Dodaj do Firefox",
+  "soon": "Wkrótce",
+  "shots": "Zrzuty ekranu",
+  "tour": [
+    {
+      "title": "Cały wpis jednym kliknięciem",
+      "body": ""
+    },
+    {
+      "title": "Jeden przycisk na stronie",
+      "body": "Kliknij go lub naciśnij Alt+Shift+D. W jego menu wybierasz, co ma zapisywać: obrazy, HTML lub długi obraz."
+    },
+    {
+      "title": "Udostępnij jako długi obraz",
+      "body": "Cały wpis, tekst i zdjęcia, na jednym długim obrazie. Wyślij go na dowolny czat; otworzy się na każdym telefonie."
+    },
+    {
+      "title": "Wybierz dokładnie te obrazy, które chcesz",
+      "body": "Obejrzyj podgląd każdego obrazu i odznacz niepotrzebne. Pliki są numerowane w kolejności czytania i nazwane według autora i daty."
+    },
+    {
+      "title": "WeChat i Xiaohongshu, prywatnie",
+      "body": "Wszystko zapisuje się na Twoim własnym komputerze."
+    }
+  ],
+  "note": "Nieoficjalne narzędzie. Nie jest powiązane z Tencent, WeChat ani Xiaohongshu, nie jest też przez nie popierane ani sponsorowane.",
+  "formatsTitle": "Trzy formaty",
+  "formats": [
+    {
+      "title": "Obrazy",
+      "body": "Wszystkie obrazy z posta w kolejności czytania, osobny folder dla każdego posta. Przykładowa nazwa: wx_author_20261218_1432_01.jpg."
+    },
+    {
+      "title": "HTML",
+      "body": "Cały post, tekst i obrazy, w jednym pliku .html. Otwiera się w każdej przeglądarce bez połączenia z internetem."
+    },
+    {
+      "title": "Długi obraz",
+      "body": "Cały post jako jeden wysoki plik JPEG (przy bardzo długim poście kilka). Wyślij go w dowolnym komunikatorze; otworzy się na każdym telefonie."
+    }
+  ],
+  "stepsTitle": "Jak używać",
+  "steps": [
+    "Otwórz artykuł lub notatkę.",
+    "Kliknij ikonę rozszerzenia lub okrągły przycisk na stronie albo naciśnij Alt+Shift+D.",
+    "Wybierz „Pobierz”, „Zapisz jako HTML” lub „Zapisz jako długi obraz”."
+  ],
+  "stepsEnd": "Pliki trafiają do folderu Pobrane, do podfolderu, którego nazwa zawiera autora posta i datę.",
+  "detailsTitle": "Szczegóły",
+  "details": [
+    "Wybierz na miniaturach, które obrazy zapisać.",
+    "Okrągły przycisk ma małe menu: wybierz, co zapisują przycisk i skrót.",
+    "Małe obrazy, takie jak ikony, są pomijane. Próg rozmiaru ustawiasz samodzielnie.",
+    "Ponowne kliknięcie nadpisuje te same pliki, bez kopii „(1)”.",
+    "Nieudane pobrania można ponowić jednym kliknięciem.",
+    "Ustawienia: prefiks nazwy pliku, folder dla każdego posta, tytuł posta w nazwach plików, róg przycisku, włączanie i wyłączanie poszczególnych witryn.",
+    "Jasny i ciemny wygląd. Interfejs w 51 językach."
+  ],
+  "faqTitle": "Pytania i odpowiedzi",
+  "faq": [
+    {
+      "title": "Czy rozszerzenie coś przesyła do internetu?",
+      "body": "Nie. Nie ma serwera, konta ani analityki. Pliki są zapisywane wyłącznie na Twoim komputerze."
+    },
+    {
+      "title": "Czy zapisuje wideo?",
+      "body": "Nie. Z posta wideo zapisywana jest tylko okładka. Zdjęcia Live są zapisywane jako obrazy statyczne."
+    },
+    {
+      "title": "Czy może zapisać cały profil albo wiele postów naraz?",
+      "body": "Nie. Zapisuje jeden post otwarty w karcie."
+    },
+    {
+      "title": "Czy działa na innych stronach?",
+      "body": "Nie. Tylko na dwóch witrynach wymienionych wyżej."
+    },
+    {
+      "title": "Czy wyświetla reklamy?",
+      "body": "Nie."
+    },
+    {
+      "title": "Gdzie trafiają pliki?",
+      "body": "Do Downloads/wx lub Downloads/xhs, do folderu, którego nazwa zawiera autora i datę. Osobny folder dla każdego posta można wyłączyć."
+    }
+  ],
+  "privacyTitle": "Prywatność",
+  "privacy": "Rozszerzenie nigdzie nie wysyła żadnych informacji o Tobie ani o tym, co przeglądasz. Ustawienia są przechowywane w pamięci rozszerzeń Twojej przeglądarki. Obrazy są pobierane z serwerów obrazów, z których korzysta sam post, i zapisywane na Twoim komputerze.",
+  "promises": [
+    "Nic nie jest wysyłane",
+    "Bez zakładania konta",
+    "Pliki działają offline"
+  ],
+  "privacyLink": "Polityka prywatności",
+  "support": "Pomoc"
+}

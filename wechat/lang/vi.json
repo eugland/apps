@@ -1,0 +1,105 @@
+{
+  "lang": "vi",
+  "dir": "ltr",
+  "images": "images/i18n/vi/",
+  "title": "Tải ảnh bài đăng WeChat và Xiaohongshu",
+  "description": "Không chính thức: lưu mọi ảnh bài đăng WeChat hoặc ghi chú Xiaohongshu chỉ với một cú nhấp, tên tệp sắp xếp được, gắn tên tác giả.",
+  "headline": "Lưu mọi ảnh trong bài đăng chỉ với một cú nhấp",
+  "lead": "Mở bài viết WeChat hoặc ghi chú Xiaohongshu rồi lưu thành ảnh, một tệp HTML hoặc ảnh dài.",
+  "addChrome": "Thêm vào Chrome",
+  "addEdge": "Thêm vào Edge",
+  "addFirefox": "Thêm vào Firefox",
+  "soon": "Sắp ra mắt",
+  "shots": "Ảnh chụp màn hình",
+  "tour": [
+    {
+      "title": "Lưu trọn bài chỉ một cú nhấp",
+      "body": ""
+    },
+    {
+      "title": "Một nút ngay trên trang",
+      "body": "Nhấp vào nút hoặc nhấn Alt+Shift+D. Trong menu của nút, chọn lưu ảnh, HTML hay ảnh dài."
+    },
+    {
+      "title": "Chia sẻ dưới dạng ảnh dài",
+      "body": "Cả bài đăng, chữ và hình, trong một tấm ảnh dài duy nhất. Gửi vào bất kỳ cuộc trò chuyện nào; điện thoại nào cũng mở được."
+    },
+    {
+      "title": "Chọn đúng những ảnh bạn muốn",
+      "body": "Xem trước từng ảnh và bỏ chọn ảnh không cần. Tệp được đánh số theo thứ tự đọc và đặt tên theo tác giả và ngày."
+    },
+    {
+      "title": "WeChat và Xiaohongshu, riêng tư",
+      "body": "Mọi thứ được lưu trên máy tính của chính bạn."
+    }
+  ],
+  "note": "Công cụ không chính thức. Không liên kết với Tencent, WeChat hay Xiaohongshu, cũng không được các bên này chứng thực hay tài trợ.",
+  "formatsTitle": "Ba định dạng",
+  "formats": [
+    {
+      "title": "Ảnh",
+      "body": "Mọi ảnh trong bài đăng, theo thứ tự đọc, mỗi bài đăng một thư mục. Ví dụ tên tệp: wx_author_20261218_1432_01.jpg."
+    },
+    {
+      "title": "HTML",
+      "body": "Toàn bộ bài đăng, cả chữ và ảnh, trong một tệp .html duy nhất. Mở được trên mọi trình duyệt mà không cần kết nối internet."
+    },
+    {
+      "title": "Ảnh dài",
+      "body": "Toàn bộ bài đăng thành một ảnh JPEG cao (bài rất dài sẽ thành vài ảnh). Gửi qua bất kỳ ứng dụng trò chuyện nào; mở được trên mọi điện thoại."
+    }
+  ],
+  "stepsTitle": "Cách dùng",
+  "steps": [
+    "Mở một bài viết hoặc ghi chú.",
+    "Nhấp vào biểu tượng tiện ích hoặc nút tròn trên trang, hoặc nhấn Alt+Shift+D.",
+    "Chọn \"Tải xuống\", \"Lưu thành HTML\" hoặc \"Lưu thành ảnh dài\"."
+  ],
+  "stepsEnd": "Tệp được lưu vào thư mục Tải xuống, trong một thư mục đặt tên theo tác giả bài đăng và ngày.",
+  "detailsTitle": "Chi tiết",
+  "details": [
+    "Chọn ảnh cần lưu từ ảnh thu nhỏ.",
+    "Nút tròn có một menu nhỏ: chọn nội dung mà nút và phím tắt sẽ lưu.",
+    "Ảnh nhỏ như biểu tượng sẽ được bỏ qua. Bạn tự đặt giới hạn kích thước.",
+    "Nhấp lần thứ hai sẽ ghi đè lên chính các tệp đó, không tạo bản sao \"(1)\".",
+    "Tải xuống bị lỗi có thể thử lại chỉ với một cú nhấp.",
+    "Cài đặt: tiền tố tên tệp, thư mục cho mỗi bài đăng, tiêu đề bài đăng trong tên tệp, góc của nút, bật hoặc tắt từng trang web.",
+    "Chế độ sáng và tối. Giao diện có 51 ngôn ngữ."
+  ],
+  "faqTitle": "Hỏi và đáp",
+  "faq": [
+    {
+      "title": "Tiện ích có tải gì lên mạng không?",
+      "body": "Không. Không có máy chủ, không có tài khoản, không có công cụ phân tích. Tệp chỉ được lưu trên máy tính của bạn."
+    },
+    {
+      "title": "Có lưu được video không?",
+      "body": "Không. Với bài đăng video, chỉ ảnh bìa được lưu. Ảnh động (Live Photo) được lưu thành ảnh tĩnh."
+    },
+    {
+      "title": "Có lưu được cả trang cá nhân hoặc nhiều bài đăng cùng lúc không?",
+      "body": "Không. Tiện ích chỉ lưu một bài đăng đang mở trong thẻ của bạn."
+    },
+    {
+      "title": "Có hoạt động trên trang web khác không?",
+      "body": "Không. Chỉ trên hai trang đã nêu ở trên."
+    },
+    {
+      "title": "Có hiển thị quảng cáo không?",
+      "body": "Không."
+    },
+    {
+      "title": "Tệp được lưu ở đâu?",
+      "body": "Trong Downloads/wx hoặc Downloads/xhs, trong một thư mục đặt tên theo tác giả và ngày. Có thể tắt tùy chọn thư mục cho mỗi bài đăng."
+    }
+  ],
+  "privacyTitle": "Quyền riêng tư",
+  "privacy": "Tiện ích không gửi bất cứ thông tin nào về bạn hay hoạt động duyệt web của bạn đi đâu cả. Cài đặt của bạn được lưu trong bộ nhớ tiện ích của trình duyệt. Ảnh được lấy từ chính máy chủ ảnh của bài đăng và lưu vào máy tính của bạn.",
+  "promises": [
+    "Không tải lên bất cứ thứ gì",
+    "Không cần tài khoản",
+    "Tệp mở được khi ngoại tuyến"
+  ],
+  "privacyLink": "Chính sách bảo mật",
+  "support": "Hỗ trợ"
+}

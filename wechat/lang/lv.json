@@ -1,0 +1,105 @@
+{
+  "lang": "lv",
+  "dir": "ltr",
+  "images": "images/i18n/lv/",
+  "title": "Ierakstu attēlu lejupielāde no WeChat un Xiaohongshu",
+  "description": "Neoficiāls: saglabājiet visus WeChat ieraksta vai Xiaohongshu piezīmes attēlus ar vienu klikšķi, ar kārtojamiem failu nosaukumiem.",
+  "headline": "Saglabājiet visus ieraksta attēlus ar vienu klikšķi",
+  "lead": "Atveriet WeChat rakstu vai Xiaohongshu piezīmi un saglabājiet to kā attēlus, vienu HTML failu vai garu attēlu.",
+  "addChrome": "Pievienot pārlūkam Chrome",
+  "addEdge": "Pievienot pārlūkam Edge",
+  "addFirefox": "Pievienot pārlūkam Firefox",
+  "soon": "Drīzumā",
+  "shots": "Ekrānuzņēmumi",
+  "tour": [
+    {
+      "title": "Viss ieraksts ar vienu klikšķi",
+      "body": ""
+    },
+    {
+      "title": "Viena poga lapā",
+      "body": "Noklikšķiniet uz tās vai nospiediet Alt+Shift+D. Tās izvēlnē nosakāt, ko saglabāt: attēlus, HTML vai garu attēlu."
+    },
+    {
+      "title": "Kopīgojiet kā garu attēlu",
+      "body": "Viss ieraksts, teksts un attēli, vienā garā attēlā. Sūtiet to jebkurā tērzēšanā; tas atveras jebkurā tālrunī."
+    },
+    {
+      "title": "Izvēlieties tieši vajadzīgos attēlus",
+      "body": "Priekšskatiet katru attēlu un noņemiet atzīmes nevajadzīgajiem. Faili tiek numurēti lasīšanas secībā un nosaukti pēc autora un datuma."
+    },
+    {
+      "title": "WeChat un Xiaohongshu privāti",
+      "body": "Viss tiek saglabāts jūsu pašu datorā."
+    }
+  ],
+  "note": "Neoficiāls rīks. Tas nav saistīts ar Tencent, WeChat vai Xiaohongshu, un tie to nav apstiprinājuši vai sponsorējuši.",
+  "formatsTitle": "Trīs formāti",
+  "formats": [
+    {
+      "title": "Attēli",
+      "body": "Visi ieraksta attēli lasīšanas secībā, katram ierakstam sava mape. Nosaukuma piemērs: wx_author_20261218_1432_01.jpg."
+    },
+    {
+      "title": "HTML",
+      "body": "Viss ieraksts, teksts un attēli, vienā .html failā. Tas atveras jebkurā pārlūkā bez interneta savienojuma."
+    },
+    {
+      "title": "Garš attēls",
+      "body": "Viss ieraksts kā viens augsts JPEG attēls (ļoti garam ierakstam – vairāki). Nosūtiet to jebkurā tērzēšanas lietotnē; tas atveras jebkurā tālrunī."
+    }
+  ],
+  "stepsTitle": "Kā lietot",
+  "steps": [
+    "Atveriet rakstu vai piezīmi.",
+    "Noklikšķiniet uz paplašinājuma ikonas vai apaļās pogas lapā vai nospiediet Alt+Shift+D.",
+    "Izvēlieties „Lejupielādēt“, „Saglabāt kā HTML“ vai „Saglabāt kā garu attēlu“."
+  ],
+  "stepsEnd": "Faili tiek saglabāti mapē „Lejupielādes“, mapē ar ieraksta autora vārdu un datumu.",
+  "detailsTitle": "Sīkāk",
+  "details": [
+    "Izvēlieties saglabājamos attēlus no sīktēliem.",
+    "Apaļajai pogai ir neliela izvēlne: izvēlieties, ko saglabā poga un īsinājumtaustiņš.",
+    "Mazi attēli, piemēram, ikonas, tiek izlaisti. Izmēra robežu nosakāt jūs.",
+    "Atkārtots klikšķis pārraksta tos pašus failus, neveidojot „(1)“ kopijas.",
+    "Neizdevušās lejupielādes var atkārtot ar vienu klikšķi.",
+    "Iestatījumi: faila nosaukuma prefikss, mape katram ierakstam, ieraksta nosaukums failu nosaukumos, pogas stūris, katras vietnes ieslēgšana vai izslēgšana.",
+    "Gaišs un tumšs izskats. Saskarne 51 valodā."
+  ],
+  "faqTitle": "Jautājumi un atbildes",
+  "faq": [
+    {
+      "title": "Vai tas kaut ko augšupielādē?",
+      "body": "Nē. Tam nav ne servera, ne konta, ne analītikas. Faili tiek saglabāti tikai jūsu datorā."
+    },
+    {
+      "title": "Vai tas saglabā video?",
+      "body": "Nē. No video ieraksta tiek saglabāts tikai vāka attēls. Dzīvie foto tiek saglabāti kā nekustīgi attēli."
+    },
+    {
+      "title": "Vai var saglabāt visu profilu vai daudz ierakstu uzreiz?",
+      "body": "Nē. Tas saglabā vienu jūsu cilnē atvērto ierakstu."
+    },
+    {
+      "title": "Vai tas darbojas citās vietnēs?",
+      "body": "Nē. Tikai abās iepriekš minētajās vietnēs."
+    },
+    {
+      "title": "Vai tas rāda reklāmas?",
+      "body": "Nē."
+    },
+    {
+      "title": "Kur nonāk faili?",
+      "body": "Downloads/wx vai Downloads/xhs, mapē ar autora vārdu un datumu. Iestatījumu „Mape katram ierakstam“ var izslēgt."
+    }
+  ],
+  "privacyTitle": "Privātums",
+  "privacy": "Paplašinājums nekur nesūta nekādu informāciju par jums vai jūsu pārlūkošanu. Jūsu iestatījumi tiek glabāti pārlūka paplašinājumu krātuvē. Attēli tiek ielādēti no paša ieraksta attēlu serveriem un saglabāti jūsu datorā.",
+  "promises": [
+    "Nekas netiek augšupielādēts",
+    "Konts nav vajadzīgs",
+    "Faili atveras bezsaistē"
+  ],
+  "privacyLink": "Konfidencialitātes politika",
+  "support": "Atbalsts"
+}

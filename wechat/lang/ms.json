@@ -1,0 +1,105 @@
+{
+  "lang": "ms",
+  "dir": "ltr",
+  "images": "images/i18n/ms/",
+  "title": "Muat Turun Imej Siaran untuk WeChat & Xiaohongshu",
+  "description": "Tidak rasmi: simpan setiap imej siaran WeChat atau nota Xiaohongshu dengan satu klik, dengan nama fail boleh isih ditag pengarang.",
+  "headline": "Simpan semua imej siaran dengan satu klik",
+  "lead": "Buka artikel WeChat atau nota Xiaohongshu dan simpan sebagai imej, satu fail HTML atau imej panjang.",
+  "addChrome": "Tambah pada Chrome",
+  "addEdge": "Tambah pada Edge",
+  "addFirefox": "Tambah pada Firefox",
+  "soon": "Akan datang",
+  "shots": "Tangkapan skrin",
+  "tour": [
+    {
+      "title": "Seluruh siaran, satu klik",
+      "body": ""
+    },
+    {
+      "title": "Satu butang pada halaman",
+      "body": "Klik butang itu atau tekan Alt+Shift+D. Menunya menetapkan apa yang disimpan: imej, HTML atau imej panjang."
+    },
+    {
+      "title": "Kongsi sebagai imej panjang",
+      "body": "Seluruh siaran, teks dan gambar, dalam satu imej panjang. Hantar ke mana-mana sembang; ia dibuka pada setiap telefon."
+    },
+    {
+      "title": "Pilih imej yang anda mahu sahaja",
+      "body": "Pratonton setiap imej dan nyahtanda yang tidak diperlukan. Fail dinomborkan mengikut susunan bacaan dan dinamakan mengikut pengarang dan tarikh."
+    },
+    {
+      "title": "WeChat dan Xiaohongshu, kekal peribadi",
+      "body": "Semuanya disimpan dalam komputer anda sendiri."
+    }
+  ],
+  "note": "Alat tidak rasmi. Tidak bergabung dengan, disokong atau ditaja oleh Tencent, WeChat atau Xiaohongshu.",
+  "formatsTitle": "Tiga format",
+  "formats": [
+    {
+      "title": "Imej",
+      "body": "Setiap imej dalam siaran, mengikut urutan bacaan, satu folder bagi setiap siaran. Contoh nama: wx_author_20261218_1432_01.jpg."
+    },
+    {
+      "title": "HTML",
+      "body": "Keseluruhan siaran, teks dan imej, dalam satu fail .html. Ia boleh dibuka dalam mana-mana pelayar tanpa sambungan internet."
+    },
+    {
+      "title": "Imej panjang",
+      "body": "Keseluruhan siaran sebagai satu JPEG yang tinggi (beberapa keping untuk siaran yang sangat panjang). Hantar dalam mana-mana aplikasi sembang; ia boleh dibuka pada semua telefon."
+    }
+  ],
+  "stepsTitle": "Cara menggunakan",
+  "steps": [
+    "Buka artikel atau nota.",
+    "Klik ikon sambungan atau butang bulat pada halaman, atau tekan Alt+Shift+D.",
+    "Pilih “Muat turun”, “Simpan sebagai HTML” atau “Simpan sebagai imej panjang”."
+  ],
+  "stepsEnd": "Fail disimpan ke folder “Muat turun” anda, dalam folder yang dinamakan sempena pengarang dan tarikh siaran.",
+  "detailsTitle": "Butiran",
+  "details": [
+    "Pilih imej yang hendak disimpan daripada lakaran kecil.",
+    "Butang bulat mempunyai menu kecil: pilih apa yang disimpan oleh butang dan pintasan.",
+    "Imej kecil seperti ikon dilangkau. Anda yang menetapkan had saiz.",
+    "Klik kali kedua akan menulis ganti fail yang sama, tanpa salinan “(1)”.",
+    "Muat turun yang gagal boleh dicuba semula dengan satu klik.",
+    "Tetapan: awalan nama fail, folder setiap siaran, tajuk siaran dalam nama fail, sudut butang, hidupkan atau matikan setiap laman.",
+    "Penampilan cerah dan gelap. Antara muka dalam 51 bahasa."
+  ],
+  "faqTitle": "Soalan dan jawapan",
+  "faq": [
+    {
+      "title": "Adakah ia memuat naik apa-apa?",
+      "body": "Tidak. Tiada pelayan, tiada akaun dan tiada analitik. Fail disimpan pada komputer anda sahaja."
+    },
+    {
+      "title": "Adakah ia menyimpan video?",
+      "body": "Tidak. Bagi siaran video, hanya imej muka depannya disimpan. Foto langsung disimpan sebagai imej pegun."
+    },
+    {
+      "title": "Bolehkah ia menyimpan seluruh profil atau banyak siaran sekali gus?",
+      "body": "Tidak. Ia menyimpan satu siaran yang dibuka dalam tab anda."
+    },
+    {
+      "title": "Adakah ia berfungsi di laman web lain?",
+      "body": "Tidak. Hanya pada dua laman yang dinyatakan di atas."
+    },
+    {
+      "title": "Adakah ia memaparkan iklan?",
+      "body": "Tidak."
+    },
+    {
+      "title": "Ke mana fail disimpan?",
+      "body": "Downloads/wx atau Downloads/xhs, dalam folder yang dinamakan sempena pengarang dan tarikh. Folder setiap siaran boleh dimatikan."
+    }
+  ],
+  "privacyTitle": "Privasi",
+  "privacy": "Sambungan ini tidak menghantar apa-apa maklumat tentang anda atau penyemakan imbas anda ke mana-mana. Tetapan anda disimpan dalam storan sambungan pelayar anda. Imej diambil daripada pelayan imej siaran itu sendiri dan disimpan ke komputer anda.",
+  "promises": [
+    "Tiada apa-apa dimuat naik",
+    "Tiada akaun diperlukan",
+    "Fail dibuka tanpa internet"
+  ],
+  "privacyLink": "Dasar privasi",
+  "support": "Sokongan"
+}

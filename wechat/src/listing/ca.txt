@@ -1,0 +1,38 @@
+Eina no oficial. No està vinculada a Tencent, WeChat ni Xiaohongshu, ni avalada ni patrocinada per cap d'ells.
+
+Fotos WeChat és una extensió de Chrome que desa al teu propi ordinador la publicació que tens oberta a la pestanya. Funciona amb articles de comptes públics de WeChat (mp.weixin.qq.com) i amb notes de Xiaohongshu (rednote). Un sol clic desa la publicació en un d'aquests tres formats: les imatges com a fitxers numerats, un sol fitxer HTML o una sola imatge llarga.
+
+PER A QUI ÉS
+Lectors que recullen les imatges d'una publicació, autors que fan còpies de seguretat dels seus propis articles i tothom qui vulgui enviar una publicació sencera a un amic com una sola imatge.
+
+TRES FORMATS
+- Imatges: totes les imatges de la publicació, en ordre de lectura, una carpeta per publicació. Exemple de nom: wx_author_20261218_1432_01.jpg.
+- HTML: tota la publicació, text i imatges, en un sol fitxer .html. S'obre en qualsevol navegador sense connexió a internet.
+- Imatge llarga: tota la publicació en un sol JPEG alt (diversos si la publicació és molt llarga). Envia-la per qualsevol aplicació de xat; s'obre a tots els mòbils.
+
+COM S'UTILITZA
+1. Obre un article o una nota.
+2. Fes clic a la icona de l'extensió o al botó rodó de la pàgina, o prem Alt+Shift+D.
+3. Tria «Baixa», «Desa com a HTML» o «Desa com a imatge llarga».
+Els fitxers es desen a la carpeta Baixades, dins d'una carpeta amb el nom de l'autor i la data de la publicació.
+
+DETALLS
+- Tria a partir de les miniatures quines imatges vols desar.
+- El botó rodó té un petit menú: tria què desen el botó i la drecera.
+- Les imatges petites, com les icones, s'ometen. El límit de mida el decideixes tu.
+- Un segon clic sobreescriu els mateixos fitxers, sense còpies amb «(1)».
+- Les baixades fallides es poden tornar a provar amb un clic.
+- Configuració: prefix del nom de fitxer, una carpeta per publicació, títol de la publicació als noms de fitxer, cantonada del botó, cada lloc activat o desactivat.
+- Aspecte clar i fosc. Interfície en 51 idiomes.
+
+PREGUNTES I RESPOSTES
+Puja res enlloc? No. No té servidor, ni compte, ni analítiques. Els fitxers només es desen al teu ordinador.
+Desa vídeos? No. D'una publicació de vídeo només es desa la imatge de portada. Les fotos en directe es desen com a imatges fixes.
+Pot desar un perfil sencer o moltes publicacions alhora? No. Desa la publicació que tens oberta a la pestanya.
+Funciona en altres llocs web? No. Només als dos llocs esmentats més amunt.
+Mostra anuncis? No.
+On van els fitxers? A Downloads/wx o Downloads/xhs, dins d'una carpeta amb el nom de l'autor i la data. L'opció «Una carpeta per publicació» es pot desactivar.
+Com canvio la drecera? Obre chrome://extensions/shortcuts.
+
+PRIVADESA
+L'extensió no envia res sobre tu ni sobre la teva navegació a cap lloc. La teva configuració es guarda a l'emmagatzematge d'extensions del navegador. Les imatges s'obtenen dels servidors d'imatges de la mateixa publicació i es desen al teu ordinador.

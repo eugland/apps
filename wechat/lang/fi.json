@@ -1,0 +1,105 @@
+{
+  "lang": "fi",
+  "dir": "ltr",
+  "images": "images/i18n/fi/",
+  "title": "Julkaisun kuvien lataus: WeChat ja Xiaohongshu",
+  "description": "Epävirallinen: lataa WeChat- tai Xiaohongshu-julkaisun kaikki kuvat yhdellä napsautuksella, lajiteltavin tiedostonimin.",
+  "headline": "Tallenna julkaisun kaikki kuvat yhdellä napsautuksella",
+  "lead": "Avaa WeChat-artikkeli tai Xiaohongshu-muistiinpano ja tallenna se kuvina, yhtenä HTML-tiedostona tai pitkänä kuvana.",
+  "addChrome": "Lisää Chromeen",
+  "addEdge": "Lisää Edgeen",
+  "addFirefox": "Lisää Firefoxiin",
+  "soon": "Tulossa pian",
+  "shots": "Kuvakaappaukset",
+  "tour": [
+    {
+      "title": "Tallenna koko julkaisu kerralla",
+      "body": ""
+    },
+    {
+      "title": "Yksi painike sivulla",
+      "body": "Napsauta sitä tai paina Alt+Shift+D. Sen valikosta valitset, mitä se tallentaa: kuvat, HTML tai pitkä kuva."
+    },
+    {
+      "title": "Jaa pitkänä kuvana",
+      "body": "Koko julkaisu, teksti ja kuvat, yhtenä pitkänä kuvana. Lähetä se mihin tahansa chattiin; se aukeaa jokaisella puhelimella."
+    },
+    {
+      "title": "Valitse juuri haluamasi kuvat",
+      "body": "Esikatsele jokainen kuva ja poista valinta muista. Tiedostot numeroidaan lukujärjestyksessä ja nimetään tekijän ja päivämäärän mukaan."
+    },
+    {
+      "title": "WeChat ja Xiaohongshu yksityisesti",
+      "body": "Kaikki tallentuu omalle tietokoneellesi."
+    }
+  ],
+  "note": "Epävirallinen työkalu. Se ei liity Tencentiin, WeChatiin tai Xiaohongshuun, eivätkä ne ole hyväksyneet tai sponsoroineet sitä.",
+  "formatsTitle": "Kolme muotoa",
+  "formats": [
+    {
+      "title": "Kuvat",
+      "body": "Julkaisun jokainen kuva lukemisjärjestyksessä, yksi kansio julkaisua kohti. Esimerkkinimi: wx_author_20261218_1432_01.jpg."
+    },
+    {
+      "title": "HTML",
+      "body": "Koko julkaisu, teksti ja kuvat, yhdessä .html-tiedostossa. Se aukeaa missä tahansa selaimessa ilman internetyhteyttä."
+    },
+    {
+      "title": "Pitkä kuva",
+      "body": "Koko julkaisu yhtenä korkeana JPEG-kuvana (hyvin pitkästä julkaisusta useana). Lähetä se millä tahansa viestisovelluksella; se aukeaa kaikilla puhelimilla."
+    }
+  ],
+  "stepsTitle": "Käyttö",
+  "steps": [
+    "Avaa artikkeli tai muistiinpano.",
+    "Napsauta laajennuksen kuvaketta tai sivun pyöreää painiketta tai paina Alt+Shift+D.",
+    "Valitse Lataa, Tallenna HTML-tiedostona tai Tallenna pitkänä kuvana."
+  ],
+  "stepsEnd": "Tiedostot tallentuvat Lataukset-kansioon, julkaisun tekijän ja päivämäärän mukaan nimettyyn alikansioon.",
+  "detailsTitle": "Yksityiskohdat",
+  "details": [
+    "Valitse pikkukuvista, mitkä kuvat tallennetaan.",
+    "Pyöreässä painikkeessa on pieni valikko: valitse, mitä painike ja pikanäppäin tallentavat.",
+    "Pienet kuvat, kuten kuvakkeet, ohitetaan. Kokorajan määrität itse.",
+    "Toinen napsautus tallentaa samojen tiedostojen päälle, eikä \"(1)\"-kopioita synny.",
+    "Epäonnistuneet lataukset voi yrittää uudelleen yhdellä napsautuksella.",
+    "Asetukset: tiedostonimen etuliite, kansio julkaisua kohti, julkaisun otsikko tiedostonimissä, painikkeen kulma, kunkin sivuston kytkeminen päälle tai pois.",
+    "Vaalea ja tumma ulkoasu. Käyttöliittymä 51 kielellä."
+  ],
+  "faqTitle": "Kysymyksiä ja vastauksia",
+  "faq": [
+    {
+      "title": "Lähettääkö se mitään verkkoon?",
+      "body": "Ei. Sillä ei ole palvelinta, tiliä eikä analytiikkaa. Tiedostot tallennetaan vain tietokoneellesi."
+    },
+    {
+      "title": "Tallentaako se videoita?",
+      "body": "Ei. Videojulkaisusta tallennetaan vain kansikuva. Live Photo -kuvat tallennetaan pysäytyskuvina."
+    },
+    {
+      "title": "Voiko sillä tallentaa koko profiilin tai monta julkaisua kerralla?",
+      "body": "Ei. Se tallentaa vain sen julkaisun, joka on auki välilehdelläsi."
+    },
+    {
+      "title": "Toimiiko se muilla sivustoilla?",
+      "body": "Ei. Vain kahdella edellä mainitulla sivustolla."
+    },
+    {
+      "title": "Näyttääkö se mainoksia?",
+      "body": "Ei."
+    },
+    {
+      "title": "Minne tiedostot menevät?",
+      "body": "Kansioon Downloads/wx tai Downloads/xhs, tekijän ja päivämäärän mukaan nimettyyn alikansioon. Kansio julkaisua kohti -asetuksen voi poistaa käytöstä."
+    }
+  ],
+  "privacyTitle": "Tietosuoja",
+  "privacy": "Laajennus ei lähetä mitään sinusta tai selaamisestasi minnekään. Asetuksesi säilytetään selaimesi laajennusten tallennustilassa. Kuvat haetaan julkaisun omilta kuvapalvelimilta ja tallennetaan tietokoneellesi.",
+  "promises": [
+    "Mitään ei lähetetä minnekään",
+    "Tiliä ei tarvita",
+    "Tiedostot toimivat offline"
+  ],
+  "privacyLink": "Tietosuojakäytäntö",
+  "support": "Tuki"
+}

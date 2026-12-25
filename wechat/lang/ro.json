@@ -1,0 +1,105 @@
+{
+  "lang": "ro",
+  "dir": "ltr",
+  "images": "images/i18n/ro/",
+  "title": "Descărcare imagini WeChat și Xiaohongshu",
+  "description": "Neoficial: salvați toate imaginile unei postări WeChat sau note Xiaohongshu cu un clic, cu nume de fișiere sortabile și cu autorul.",
+  "headline": "Salvează toate imaginile unei postări cu un clic",
+  "lead": "Deschide un articol WeChat sau o notă Xiaohongshu și salvează totul ca imagini, un singur fișier HTML sau o imagine lungă.",
+  "addChrome": "Adaugă în Chrome",
+  "addEdge": "Adaugă în Edge",
+  "addFirefox": "Adaugă în Firefox",
+  "soon": "În curând",
+  "shots": "Capturi de ecran",
+  "tour": [
+    {
+      "title": "Toată postarea dintr-un clic",
+      "body": ""
+    },
+    {
+      "title": "Un singur buton pe pagină",
+      "body": "Fă clic pe el sau apasă Alt+Shift+D. Meniul lui stabilește ce salvează: imagini, HTML sau o imagine lungă."
+    },
+    {
+      "title": "Distribuie ca imagine lungă",
+      "body": "Toată postarea, text și poze, într-o singură imagine lungă. Trimite-o în orice chat; se deschide pe orice telefon."
+    },
+    {
+      "title": "Alege exact imaginile dorite",
+      "body": "Previzualizează fiecare imagine și debifează-le pe cele de care nu ai nevoie. Fișierele sunt numerotate în ordinea de citire și denumite după autor și dată."
+    },
+    {
+      "title": "WeChat și Xiaohongshu, în privat",
+      "body": "Totul se salvează pe propriul tău computer."
+    }
+  ],
+  "note": "Instrument neoficial. Nu este afiliat cu Tencent, WeChat sau Xiaohongshu și nici aprobat sau sponsorizat de acestea.",
+  "formatsTitle": "Trei formate",
+  "formats": [
+    {
+      "title": "Imagini",
+      "body": "Toate imaginile din postare, în ordinea de lectură, câte un dosar pentru fiecare postare. Exemplu de nume: wx_author_20261218_1432_01.jpg."
+    },
+    {
+      "title": "HTML",
+      "body": "Întreaga postare, text și imagini, într-un singur fișier .html. Se deschide în orice browser, fără conexiune la internet."
+    },
+    {
+      "title": "Imagine lungă",
+      "body": "Întreaga postare ca un singur JPEG înalt (mai multe, dacă postarea e foarte lungă). Trimiteți-o în orice aplicație de chat; se deschide pe orice telefon."
+    }
+  ],
+  "stepsTitle": "Cum se folosește",
+  "steps": [
+    "Deschideți un articol sau o notă.",
+    "Faceți clic pe pictograma extensiei sau pe butonul rotund de pe pagină ori apăsați Alt+Shift+D.",
+    "Alegeți „Descarcă”, „Salvează ca HTML” sau „Salvează ca imagine lungă”."
+  ],
+  "stepsEnd": "Fișierele ajung în dosarul Descărcări, într-un dosar al cărui nume conține autorul postării și data.",
+  "detailsTitle": "Detalii",
+  "details": [
+    "Alegeți din miniaturi imaginile pe care le salvați.",
+    "Butonul rotund are un mic meniu: alegeți ce salvează butonul și comanda rapidă.",
+    "Imaginile mici, cum ar fi pictogramele, sunt omise. Limita de dimensiune o stabiliți dumneavoastră.",
+    "Un al doilea clic suprascrie aceleași fișiere, fără copii „(1)”.",
+    "Descărcările eșuate pot fi reîncercate cu un singur clic.",
+    "Setări: prefixul numelui de fișier, dosar pentru fiecare postare, titlul postării în numele fișierelor, colțul butonului, activarea sau dezactivarea fiecărui site.",
+    "Aspect luminos și întunecat. Interfață în 51 de limbi."
+  ],
+  "faqTitle": "Întrebări și răspunsuri",
+  "faq": [
+    {
+      "title": "Încarcă ceva pe internet?",
+      "body": "Nu. Nu are server, cont sau instrumente de analiză. Fișierele sunt salvate doar pe computerul dumneavoastră."
+    },
+    {
+      "title": "Salvează videoclipuri?",
+      "body": "Nu. Dintr-o postare video se salvează doar imaginea de copertă. Live Photos sunt salvate ca imagini statice."
+    },
+    {
+      "title": "Poate salva un profil întreg sau mai multe postări deodată?",
+      "body": "Nu. Salvează o singură postare: cea deschisă în filă."
+    },
+    {
+      "title": "Funcționează pe alte site-uri?",
+      "body": "Nu. Doar pe cele două site-uri menționate mai sus."
+    },
+    {
+      "title": "Afișează reclame?",
+      "body": "Nu."
+    },
+    {
+      "title": "Unde ajung fișierele?",
+      "body": "În Downloads/wx sau Downloads/xhs, într-un dosar al cărui nume conține autorul și data. Dosarul pentru fiecare postare poate fi dezactivat."
+    }
+  ],
+  "privacyTitle": "Confidențialitate",
+  "privacy": "Extensia nu trimite nicăieri nimic despre dumneavoastră sau despre navigarea dumneavoastră. Setările sunt păstrate în spațiul de stocare pentru extensii al browserului. Imaginile sunt preluate de pe propriile servere de imagini ale postării și salvate pe computerul dumneavoastră.",
+  "promises": [
+    "Nimic nu este încărcat",
+    "Nu e nevoie de cont",
+    "Fișierele se deschid offline"
+  ],
+  "privacyLink": "Politică de confidențialitate",
+  "support": "Asistență"
+}

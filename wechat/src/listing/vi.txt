@@ -1,0 +1,38 @@
+Công cụ không chính thức. Không liên kết với Tencent, WeChat hay Xiaohongshu, cũng không được các bên này chứng thực hay tài trợ.
+
+"Tải ảnh" là tiện ích Chrome lưu bài đăng đang mở trong thẻ của bạn về máy tính của chính bạn. Tiện ích hoạt động trên bài viết của tài khoản công khai WeChat (mp.weixin.qq.com) và ghi chú Xiaohongshu (rednote). Chỉ một cú nhấp là lưu bài đăng theo một trong ba định dạng: các ảnh thành tệp được đánh số, một tệp HTML, hoặc một ảnh dài.
+
+DÀNH CHO AI
+Người đọc muốn sưu tầm ảnh trong bài đăng, người viết muốn sao lưu bài viết của chính mình, và bất kỳ ai muốn gửi cả bài đăng cho bạn bè dưới dạng một ảnh duy nhất.
+
+BA ĐỊNH DẠNG
+- Ảnh: mọi ảnh trong bài đăng, theo thứ tự đọc, mỗi bài đăng một thư mục. Ví dụ tên tệp: wx_author_20261218_1432_01.jpg.
+- HTML: toàn bộ bài đăng, cả chữ và ảnh, trong một tệp .html duy nhất. Mở được trên mọi trình duyệt mà không cần kết nối internet.
+- Ảnh dài: toàn bộ bài đăng thành một ảnh JPEG cao (bài rất dài sẽ thành vài ảnh). Gửi qua bất kỳ ứng dụng trò chuyện nào; mở được trên mọi điện thoại.
+
+CÁCH DÙNG
+1. Mở một bài viết hoặc ghi chú.
+2. Nhấp vào biểu tượng tiện ích hoặc nút tròn trên trang, hoặc nhấn Alt+Shift+D.
+3. Chọn "Tải xuống", "Lưu thành HTML" hoặc "Lưu thành ảnh dài".
+Tệp được lưu vào thư mục Tải xuống, trong một thư mục đặt tên theo tác giả bài đăng và ngày.
+
+CHI TIẾT
+- Chọn ảnh cần lưu từ ảnh thu nhỏ.
+- Nút tròn có một menu nhỏ: chọn nội dung mà nút và phím tắt sẽ lưu.
+- Ảnh nhỏ như biểu tượng sẽ được bỏ qua. Bạn tự đặt giới hạn kích thước.
+- Nhấp lần thứ hai sẽ ghi đè lên chính các tệp đó, không tạo bản sao "(1)".
+- Tải xuống bị lỗi có thể thử lại chỉ với một cú nhấp.
+- Cài đặt: tiền tố tên tệp, thư mục cho mỗi bài đăng, tiêu đề bài đăng trong tên tệp, góc của nút, bật hoặc tắt từng trang web.
+- Chế độ sáng và tối. Giao diện có 51 ngôn ngữ.
+
+HỎI VÀ ĐÁP
+Tiện ích có tải gì lên mạng không? Không. Không có máy chủ, không có tài khoản, không có công cụ phân tích. Tệp chỉ được lưu trên máy tính của bạn.
+Có lưu được video không? Không. Với bài đăng video, chỉ ảnh bìa được lưu. Ảnh động (Live Photo) được lưu thành ảnh tĩnh.
+Có lưu được cả trang cá nhân hoặc nhiều bài đăng cùng lúc không? Không. Tiện ích chỉ lưu một bài đăng đang mở trong thẻ của bạn.
+Có hoạt động trên trang web khác không? Không. Chỉ trên hai trang đã nêu ở trên.
+Có hiển thị quảng cáo không? Không.
+Tệp được lưu ở đâu? Trong Downloads/wx hoặc Downloads/xhs, trong một thư mục đặt tên theo tác giả và ngày. Có thể tắt tùy chọn thư mục cho mỗi bài đăng.
+Làm sao để đổi phím tắt? Mở chrome://extensions/shortcuts.
+
+QUYỀN RIÊNG TƯ
+Tiện ích không gửi bất cứ thông tin nào về bạn hay hoạt động duyệt web của bạn đi đâu cả. Cài đặt của bạn được lưu trong bộ nhớ tiện ích của trình duyệt. Ảnh được lấy từ chính máy chủ ảnh của bài đăng và lưu vào máy tính của bạn.

@@ -1,0 +1,38 @@
+Neslužbeni alat. Nije povezan s tvrtkom Tencent ni s platformama WeChat i Xiaohongshu, niti ga one odobravaju ili sponzoriraju.
+
+"Slike objava" proširenje je za Chrome koje objavu otvorenu na vašoj kartici sprema na vaše vlastito računalo. Radi s člancima WeChat javnih računa (mp.weixin.qq.com) i s Xiaohongshu (rednote) bilješkama. Objava se jednim klikom sprema u jednom od tri formata: njezine slike kao numerirane datoteke, jedna HTML datoteka ili jedna duga slika.
+
+KOME JE NAMIJENJENO
+Čitateljima koji skupljaju slike iz objava, autorima koji rade sigurnosne kopije svojih članaka i svima koji žele cijelu objavu poslati prijatelju kao jednu sliku.
+
+TRI FORMATA
+- Slike: svaka slika iz objave, redoslijedom čitanja, jedna mapa za svaku objavu. Primjer naziva: wx_author_20261218_1432_01.jpg.
+- HTML: cijela objava, tekst i slike, u jednoj .html datoteci. Otvara se u bilo kojem pregledniku, bez internetske veze.
+- Duga slika: cijela objava kao jedna visoka JPEG slika (nekoliko njih za vrlo dugu objavu). Pošaljite je u bilo kojoj aplikaciji za dopisivanje; otvara se na svakom telefonu.
+
+KAKO SE KORISTI
+1. Otvorite članak ili bilješku.
+2. Kliknite ikonu proširenja ili okrugli gumb na stranici ili pritisnite Alt+Shift+D.
+3. Odaberite "Preuzmi", "Spremi kao HTML" ili "Spremi kao dugu sliku".
+Datoteke se spremaju u vašu mapu "Preuzimanja", u mapu nazvanu prema autoru i datumu objave.
+
+POJEDINOSTI
+- Odaberite slike za spremanje pomoću minijatura.
+- Okrugli gumb ima mali izbornik: odaberite što gumb i prečac spremaju.
+- Male slike, poput ikona, preskaču se. Ograničenje veličine postavljate sami.
+- Drugi klik prepisuje iste datoteke, bez kopija s oznakom "(1)".
+- Neuspjela preuzimanja možete ponoviti jednim klikom.
+- Postavke: prefiks naziva datoteke, mapa za svaku objavu, naslov objave u nazivima datoteka, kut gumba, uključivanje ili isključivanje svakog web-mjesta.
+- Svijetli i tamni izgled. Sučelje na 51 jeziku.
+
+PITANJA I ODGOVORI
+Prenosi li nešto na internet? Ne. Nema poslužitelja, računa ni analitike. Datoteke se spremaju samo na vaše računalo.
+Sprema li videozapise? Ne. Iz video objave sprema se samo naslovnica. Live fotografije spremaju se kao statične slike.
+Može li spremiti cijeli profil ili više objava odjednom? Ne. Sprema jednu objavu otvorenu na vašoj kartici.
+Radi li na drugim web-stranicama? Ne. Samo na dva web-mjesta navedena gore.
+Prikazuje li oglase? Ne.
+Kamo se spremaju datoteke? U Downloads/wx ili Downloads/xhs, u mapu nazvanu prema autoru i datumu. Mapu za svaku objavu možete isključiti.
+Kako promijeniti prečac? Otvorite chrome://extensions/shortcuts.
+
+PRIVATNOST
+Proširenje nikamo ne šalje ništa o vama ni o vašem pregledavanju. Vaše postavke čuvaju se u pohrani proširenja u vašem pregledniku. Slike se preuzimaju s poslužitelja slika same objave i spremaju na vaše računalo.

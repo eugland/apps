@@ -1,0 +1,105 @@
+{
+  "lang": "hu",
+  "dir": "ltr",
+  "images": "images/i18n/hu/",
+  "title": "Bejegyzésképek letöltése WeChathez és Xiaohongshuhoz",
+  "description": "Nem hivatalos: mentse egy kattintással egy WeChat-bejegyzés vagy Xiaohongshu-jegyzet összes képét, rendezhető, szerzős fájlnevekkel.",
+  "headline": "Mentsd el a poszt összes képét egy kattintással",
+  "lead": "Nyiss meg egy WeChat-cikket vagy Xiaohongshu-jegyzetet, és mentsd képekként, egyetlen HTML-fájlként vagy hosszú képként.",
+  "addChrome": "Hozzáadás a Chrome-hoz",
+  "addEdge": "Hozzáadás az Edge-hez",
+  "addFirefox": "Hozzáadás a Firefoxhoz",
+  "soon": "Hamarosan",
+  "shots": "Képernyőképek",
+  "tour": [
+    {
+      "title": "Teljes poszt egy kattintással",
+      "body": ""
+    },
+    {
+      "title": "Egy gomb az oldalon",
+      "body": "Kattints rá, vagy nyomd meg az Alt+Shift+D billentyűt. A menüjében állítod be, mit mentsen: képeket, HTML-t vagy hosszú képet."
+    },
+    {
+      "title": "Oszd meg hosszú képként",
+      "body": "Az egész poszt, szöveg és képek, egyetlen hosszú képen. Küldd el bármelyik chatben; minden telefonon megnyílik."
+    },
+    {
+      "title": "Csak a kívánt képeket válaszd",
+      "body": "Nézd meg előnézetben az összes képet, és vedd ki a pipát a feleslegesekről. A fájlok olvasási sorrendben számozva, szerző és dátum szerint elnevezve mentődnek."
+    },
+    {
+      "title": "WeChat és Xiaohongshu, bizalmasan",
+      "body": "Minden a saját gépedre mentődik."
+    }
+  ],
+  "note": "Nem hivatalos eszköz. Nem áll kapcsolatban a Tencenttel, a WeChattel vagy a Xiaohongshuval, és egyikük sem hagyta jóvá vagy szponzorálta.",
+  "formatsTitle": "Három formátum",
+  "formats": [
+    {
+      "title": "Képek",
+      "body": "A bejegyzés minden képe, olvasási sorrendben, bejegyzésenként egy mappában. Példanév: wx_author_20261218_1432_01.jpg."
+    },
+    {
+      "title": "HTML",
+      "body": "A teljes bejegyzés, szöveggel és képekkel, egyetlen .html fájlban. Bármely böngészőben megnyílik, internetkapcsolat nélkül is."
+    },
+    {
+      "title": "Hosszú kép",
+      "body": "A teljes bejegyzés egyetlen magas JPEG-képként (nagyon hosszú bejegyzésnél több képben). Bármely csevegőalkalmazásban elküldhető, és minden telefonon megnyílik."
+    }
+  ],
+  "stepsTitle": "Használat",
+  "steps": [
+    "Nyisson meg egy cikket vagy jegyzetet.",
+    "Kattintson a bővítmény ikonjára vagy az oldalon lévő kerek gombra, vagy nyomja meg az Alt+Shift+D billentyűkombinációt.",
+    "Válassza a \"Letöltés\", a \"Mentés HTML-ként\" vagy a \"Mentés hosszú képként\" lehetőséget."
+  ],
+  "stepsEnd": "A fájlok a \"Letöltések\" mappába kerülnek, egy, a bejegyzés szerzőjéről és dátumáról elnevezett mappába.",
+  "detailsTitle": "Részletek",
+  "details": [
+    "A bélyegképek alapján kiválaszthatja, mely képeket szeretné menteni.",
+    "A kerek gombnak van egy kis menüje: itt választhatja ki, mit mentsen a gomb és a gyorsbillentyű.",
+    "A kis képeket, például az ikonokat, kihagyja. A mérethatárt Ön állítja be.",
+    "A második kattintás ugyanazokat a fájlokat írja felül, \"(1)\" jelű másolatok nélkül.",
+    "A sikertelen letöltések egy kattintással újrapróbálhatók.",
+    "Beállítások: fájlnév előtag, mappa bejegyzésenként, a bejegyzés címe a fájlnevekben, a gomb sarka, az egyes webhelyek be- vagy kikapcsolása.",
+    "Világos és sötét megjelenés. Felület 51 nyelven."
+  ],
+  "faqTitle": "Kérdések és válaszok",
+  "faq": [
+    {
+      "title": "Feltölt bármit?",
+      "body": "Nem. Nincs szerver, nincs fiók és nincs analitika. A fájlokat csak az Ön számítógépére menti."
+    },
+    {
+      "title": "Menti a videókat?",
+      "body": "Nem. Videós bejegyzésnél csak a borítóképet menti. Az élő fotókat állóképként menti."
+    },
+    {
+      "title": "Le tud menteni egy teljes profilt vagy egyszerre több bejegyzést?",
+      "body": "Nem. A lapon megnyitott egyetlen bejegyzést menti."
+    },
+    {
+      "title": "Működik más webhelyeken?",
+      "body": "Nem. Csak a fent említett két webhelyen."
+    },
+    {
+      "title": "Jelenít meg hirdetéseket?",
+      "body": "Nem."
+    },
+    {
+      "title": "Hová kerülnek a fájlok?",
+      "body": "A Downloads/wx vagy a Downloads/xhs mappán belül egy, a szerzőről és a dátumról elnevezett mappába. A bejegyzésenkénti mappa kikapcsolható."
+    }
+  ],
+  "privacyTitle": "Adatvédelem",
+  "privacy": "A bővítmény semmit nem küld sehova Önről vagy a böngészéséről. A beállításai a böngészője bővítménytárhelyén maradnak. A képeket a bejegyzés saját képszervereiről tölti le, és az Ön számítógépére menti.",
+  "promises": [
+    "Semmi sem töltődik fel",
+    "Nem kell fiók",
+    "Fájlok offline is nyithatók"
+  ],
+  "privacyLink": "Adatvédelmi irányelvek",
+  "support": "Támogatás"
+}

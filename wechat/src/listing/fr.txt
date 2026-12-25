@@ -1,0 +1,38 @@
+Outil non officiel. Il n'est ni affilié à Tencent, WeChat ou Xiaohongshu, ni approuvé ou sponsorisé par eux.
+
+Post Images est une extension Chrome qui enregistre sur votre propre ordinateur la publication ouverte dans votre onglet. Elle fonctionne avec les articles des comptes publics WeChat (mp.weixin.qq.com) et les notes Xiaohongshu (rednote). En un clic, la publication est enregistrée dans l'un des trois formats suivants : ses images sous forme de fichiers numérotés, un seul fichier HTML ou une seule image longue.
+
+POUR QUI
+Les lecteurs qui collectionnent les images d'une publication, les auteurs qui sauvegardent leurs propres articles, et tous ceux qui veulent envoyer une publication entière à un ami sous la forme d'une seule image.
+
+TROIS FORMATS
+- Images : toutes les images de la publication, dans l'ordre de lecture, un dossier par publication. Exemple de nom : wx_author_20261218_1432_01.jpg.
+- HTML : toute la publication, texte et images, dans un seul fichier .html. Il s'ouvre dans n'importe quel navigateur, sans connexion internet.
+- Image longue : toute la publication en une seule image JPEG tout en hauteur (plusieurs pour une publication très longue). Envoyez-la dans n'importe quelle messagerie ; elle s'ouvre sur tous les téléphones.
+
+MODE D'EMPLOI
+1. Ouvrez un article ou une note.
+2. Cliquez sur l'icône de l'extension ou sur le bouton rond de la page, ou appuyez sur Alt+Shift+D.
+3. Choisissez Télécharger, Enregistrer en HTML ou Enregistrer en image longue.
+Les fichiers sont enregistrés dans votre dossier Téléchargements, dans un dossier nommé d'après l'auteur et la date de la publication.
+
+DÉTAILS
+- Choisissez les images à enregistrer à partir des miniatures.
+- Le bouton rond a un petit menu : choisissez ce que le bouton et le raccourci enregistrent.
+- Les petites images, comme les icônes, sont ignorées. C'est vous qui fixez la taille limite.
+- Un deuxième clic remplace les mêmes fichiers, sans copies "(1)".
+- Les téléchargements qui ont échoué peuvent être relancés en un clic.
+- Paramètres : préfixe du nom de fichier, un dossier par publication, titre de la publication dans les noms de fichiers, coin du bouton, activation ou désactivation de chaque site.
+- Apparence claire et sombre. Interface en 51 langues.
+
+QUESTIONS ET RÉPONSES
+Envoie-t-elle quoi que ce soit en ligne ? Non. Elle n'a ni serveur, ni compte, ni outil d'analyse. Les fichiers sont enregistrés uniquement sur votre ordinateur.
+Enregistre-t-elle les vidéos ? Non. Pour une publication vidéo, seule l'image de couverture est enregistrée. Les Live Photos sont enregistrées comme images fixes.
+Peut-elle enregistrer tout un profil ou de nombreuses publications à la fois ? Non. Elle enregistre uniquement la publication ouverte dans votre onglet.
+Fonctionne-t-elle sur d'autres sites ? Non. Uniquement sur les deux sites cités plus haut.
+Affiche-t-elle des publicités ? Non.
+Où vont les fichiers ? Dans Downloads/wx ou Downloads/xhs, dans un dossier nommé d'après l'auteur et la date. Le dossier par publication peut être désactivé.
+Comment changer le raccourci ? Ouvrez chrome://extensions/shortcuts.
+
+CONFIDENTIALITÉ
+L'extension n'envoie nulle part aucune information sur vous ou votre navigation. Vos paramètres sont conservés dans le stockage des extensions de votre navigateur. Les images sont récupérées sur les serveurs d'images de la publication elle-même, puis enregistrées sur votre ordinateur.

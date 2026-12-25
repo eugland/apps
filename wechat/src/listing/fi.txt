@@ -1,0 +1,38 @@
+Epävirallinen työkalu. Se ei liity Tencentiin, WeChatiin tai Xiaohongshuun, eivätkä ne ole hyväksyneet tai sponsoroineet sitä.
+
+Kuvalataus on Chrome-laajennus, joka tallentaa välilehdellä avoinna olevan julkaisun omalle tietokoneellesi. Se toimii WeChatin julkisten tilien artikkeleissa (mp.weixin.qq.com) ja Xiaohongshun (rednote) muistiinpanoissa. Yhdellä napsautuksella julkaisu tallentuu yhdessä kolmesta muodosta: sen kuvat numeroituina tiedostoina, yksi HTML-tiedosto tai yksi pitkä kuva.
+
+KENELLE SE ON TARKOITETTU
+Lukijoille, jotka keräävät julkaisun kuvia, kirjoittajille, jotka varmuuskopioivat omia artikkeleitaan, ja kaikille, jotka haluavat lähettää kokonaisen julkaisun ystävälle yhtenä kuvana.
+
+KOLME MUOTOA
+- Kuvat: julkaisun jokainen kuva lukemisjärjestyksessä, yksi kansio julkaisua kohti. Esimerkkinimi: wx_author_20261218_1432_01.jpg.
+- HTML: koko julkaisu, teksti ja kuvat, yhdessä .html-tiedostossa. Se aukeaa missä tahansa selaimessa ilman internetyhteyttä.
+- Pitkä kuva: koko julkaisu yhtenä korkeana JPEG-kuvana (hyvin pitkästä julkaisusta useana). Lähetä se millä tahansa viestisovelluksella; se aukeaa kaikilla puhelimilla.
+
+KÄYTTÖ
+1. Avaa artikkeli tai muistiinpano.
+2. Napsauta laajennuksen kuvaketta tai sivun pyöreää painiketta tai paina Alt+Shift+D.
+3. Valitse Lataa, Tallenna HTML-tiedostona tai Tallenna pitkänä kuvana.
+Tiedostot tallentuvat Lataukset-kansioon, julkaisun tekijän ja päivämäärän mukaan nimettyyn alikansioon.
+
+YKSITYISKOHDAT
+- Valitse pikkukuvista, mitkä kuvat tallennetaan.
+- Pyöreässä painikkeessa on pieni valikko: valitse, mitä painike ja pikanäppäin tallentavat.
+- Pienet kuvat, kuten kuvakkeet, ohitetaan. Kokorajan määrität itse.
+- Toinen napsautus tallentaa samojen tiedostojen päälle, eikä "(1)"-kopioita synny.
+- Epäonnistuneet lataukset voi yrittää uudelleen yhdellä napsautuksella.
+- Asetukset: tiedostonimen etuliite, kansio julkaisua kohti, julkaisun otsikko tiedostonimissä, painikkeen kulma, kunkin sivuston kytkeminen päälle tai pois.
+- Vaalea ja tumma ulkoasu. Käyttöliittymä 51 kielellä.
+
+KYSYMYKSIÄ JA VASTAUKSIA
+Lähettääkö se mitään verkkoon? Ei. Sillä ei ole palvelinta, tiliä eikä analytiikkaa. Tiedostot tallennetaan vain tietokoneellesi.
+Tallentaako se videoita? Ei. Videojulkaisusta tallennetaan vain kansikuva. Live Photo -kuvat tallennetaan pysäytyskuvina.
+Voiko sillä tallentaa koko profiilin tai monta julkaisua kerralla? Ei. Se tallentaa vain sen julkaisun, joka on auki välilehdelläsi.
+Toimiiko se muilla sivustoilla? Ei. Vain kahdella edellä mainitulla sivustolla.
+Näyttääkö se mainoksia? Ei.
+Minne tiedostot menevät? Kansioon Downloads/wx tai Downloads/xhs, tekijän ja päivämäärän mukaan nimettyyn alikansioon. Kansio julkaisua kohti -asetuksen voi poistaa käytöstä.
+Miten vaihdan pikanäppäimen? Avaa chrome://extensions/shortcuts.
+
+TIETOSUOJA
+Laajennus ei lähetä mitään sinusta tai selaamisestasi minnekään. Asetuksesi säilytetään selaimesi laajennusten tallennustilassa. Kuvat haetaan julkaisun omilta kuvapalvelimilta ja tallennetaan tietokoneellesi.

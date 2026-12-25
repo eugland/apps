@@ -1,0 +1,105 @@
+{
+  "lang": "hr",
+  "dir": "ltr",
+  "images": "images/i18n/hr/",
+  "title": "Preuzimanje slika objava za WeChat i Xiaohongshu",
+  "description": "Neslužbeno: spremite sve slike WeChat objave ili Xiaohongshu bilješke jednim klikom, uz sortirljive nazive s oznakom autora.",
+  "headline": "Spremite sve slike objave jednim klikom",
+  "lead": "Otvorite WeChat članak ili Xiaohongshu bilješku i spremite sadržaj kao slike, jednu HTML datoteku ili dugu sliku.",
+  "addChrome": "Dodaj u Chrome",
+  "addEdge": "Dodaj u Edge",
+  "addFirefox": "Dodaj u Firefox",
+  "soon": "Uskoro",
+  "shots": "Snimke zaslona",
+  "tour": [
+    {
+      "title": "Cijela objava jednim klikom",
+      "body": ""
+    },
+    {
+      "title": "Jedan gumb na stranici",
+      "body": "Kliknite ga ili pritisnite Alt+Shift+D. U njegovu izborniku birate što sprema: slike, HTML ili dugu sliku."
+    },
+    {
+      "title": "Podijelite kao dugu sliku",
+      "body": "Cijela objava, tekst i slike, u jednoj dugoj slici. Pošaljite je u bilo koji chat; otvara se na svakom telefonu."
+    },
+    {
+      "title": "Odaberite točno one slike koje želite",
+      "body": "Pregledajte svaku sliku i poništite odabir onih koje ne trebate. Datoteke su numerirane redoslijedom čitanja i nazvane po autoru i datumu."
+    },
+    {
+      "title": "WeChat i Xiaohongshu, privatno",
+      "body": "Sve se sprema na vaše vlastito računalo."
+    }
+  ],
+  "note": "Neslužbeni alat. Nije povezan s tvrtkom Tencent ni s platformama WeChat i Xiaohongshu, niti ga one odobravaju ili sponzoriraju.",
+  "formatsTitle": "Tri formata",
+  "formats": [
+    {
+      "title": "Slike",
+      "body": "Svaka slika iz objave, redoslijedom čitanja, jedna mapa za svaku objavu. Primjer naziva: wx_author_20261218_1432_01.jpg."
+    },
+    {
+      "title": "HTML",
+      "body": "Cijela objava, tekst i slike, u jednoj .html datoteci. Otvara se u bilo kojem pregledniku, bez internetske veze."
+    },
+    {
+      "title": "Duga slika",
+      "body": "Cijela objava kao jedna visoka JPEG slika (nekoliko njih za vrlo dugu objavu). Pošaljite je u bilo kojoj aplikaciji za dopisivanje; otvara se na svakom telefonu."
+    }
+  ],
+  "stepsTitle": "Kako se koristi",
+  "steps": [
+    "Otvorite članak ili bilješku.",
+    "Kliknite ikonu proširenja ili okrugli gumb na stranici ili pritisnite Alt+Shift+D.",
+    "Odaberite \"Preuzmi\", \"Spremi kao HTML\" ili \"Spremi kao dugu sliku\"."
+  ],
+  "stepsEnd": "Datoteke se spremaju u vašu mapu \"Preuzimanja\", u mapu nazvanu prema autoru i datumu objave.",
+  "detailsTitle": "Pojedinosti",
+  "details": [
+    "Odaberite slike za spremanje pomoću minijatura.",
+    "Okrugli gumb ima mali izbornik: odaberite što gumb i prečac spremaju.",
+    "Male slike, poput ikona, preskaču se. Ograničenje veličine postavljate sami.",
+    "Drugi klik prepisuje iste datoteke, bez kopija s oznakom \"(1)\".",
+    "Neuspjela preuzimanja možete ponoviti jednim klikom.",
+    "Postavke: prefiks naziva datoteke, mapa za svaku objavu, naslov objave u nazivima datoteka, kut gumba, uključivanje ili isključivanje svakog web-mjesta.",
+    "Svijetli i tamni izgled. Sučelje na 51 jeziku."
+  ],
+  "faqTitle": "Pitanja i odgovori",
+  "faq": [
+    {
+      "title": "Prenosi li nešto na internet?",
+      "body": "Ne. Nema poslužitelja, računa ni analitike. Datoteke se spremaju samo na vaše računalo."
+    },
+    {
+      "title": "Sprema li videozapise?",
+      "body": "Ne. Iz video objave sprema se samo naslovnica. Live fotografije spremaju se kao statične slike."
+    },
+    {
+      "title": "Može li spremiti cijeli profil ili više objava odjednom?",
+      "body": "Ne. Sprema jednu objavu otvorenu na vašoj kartici."
+    },
+    {
+      "title": "Radi li na drugim web-stranicama?",
+      "body": "Ne. Samo na dva web-mjesta navedena gore."
+    },
+    {
+      "title": "Prikazuje li oglase?",
+      "body": "Ne."
+    },
+    {
+      "title": "Kamo se spremaju datoteke?",
+      "body": "U Downloads/wx ili Downloads/xhs, u mapu nazvanu prema autoru i datumu. Mapu za svaku objavu možete isključiti."
+    }
+  ],
+  "privacyTitle": "Privatnost",
+  "privacy": "Proširenje nikamo ne šalje ništa o vama ni o vašem pregledavanju. Vaše postavke čuvaju se u pohrani proširenja u vašem pregledniku. Slike se preuzimaju s poslužitelja slika same objave i spremaju na vaše računalo.",
+  "promises": [
+    "Ništa ne ide na internet",
+    "Bez korisničkog računa",
+    "Datoteke rade i izvan mreže"
+  ],
+  "privacyLink": "Pravila o privatnosti",
+  "support": "Podrška"
+}

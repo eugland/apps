@@ -1,0 +1,38 @@
+Instrument neoficial. Nu este afiliat cu Tencent, WeChat sau Xiaohongshu și nici aprobat sau sponsorizat de acestea.
+
+„Imagini post” este o extensie Chrome care salvează pe propriul computer postarea deschisă în filă. Funcționează cu articolele conturilor publice WeChat (mp.weixin.qq.com) și cu notele Xiaohongshu (rednote). Cu un singur clic, postarea este salvată în unul dintre cele trei formate: imaginile ca fișiere numerotate, un singur fișier HTML sau o singură imagine lungă.
+
+PENTRU CINE ESTE
+Pentru cititorii care colecționează imaginile din postări, pentru autorii care își fac copii de rezervă ale propriilor articole și pentru oricine vrea să trimită unui prieten o postare întreagă ca o singură imagine.
+
+TREI FORMATE
+- Imagini: toate imaginile din postare, în ordinea de lectură, câte un dosar pentru fiecare postare. Exemplu de nume: wx_author_20261218_1432_01.jpg.
+- HTML: întreaga postare, text și imagini, într-un singur fișier .html. Se deschide în orice browser, fără conexiune la internet.
+- Imagine lungă: întreaga postare ca un singur JPEG înalt (mai multe, dacă postarea e foarte lungă). Trimiteți-o în orice aplicație de chat; se deschide pe orice telefon.
+
+CUM SE FOLOSEȘTE
+1. Deschideți un articol sau o notă.
+2. Faceți clic pe pictograma extensiei sau pe butonul rotund de pe pagină ori apăsați Alt+Shift+D.
+3. Alegeți „Descarcă”, „Salvează ca HTML” sau „Salvează ca imagine lungă”.
+Fișierele ajung în dosarul Descărcări, într-un dosar al cărui nume conține autorul postării și data.
+
+DETALII
+- Alegeți din miniaturi imaginile pe care le salvați.
+- Butonul rotund are un mic meniu: alegeți ce salvează butonul și comanda rapidă.
+- Imaginile mici, cum ar fi pictogramele, sunt omise. Limita de dimensiune o stabiliți dumneavoastră.
+- Un al doilea clic suprascrie aceleași fișiere, fără copii „(1)”.
+- Descărcările eșuate pot fi reîncercate cu un singur clic.
+- Setări: prefixul numelui de fișier, dosar pentru fiecare postare, titlul postării în numele fișierelor, colțul butonului, activarea sau dezactivarea fiecărui site.
+- Aspect luminos și întunecat. Interfață în 51 de limbi.
+
+ÎNTREBĂRI ȘI RĂSPUNSURI
+Încarcă ceva pe internet? Nu. Nu are server, cont sau instrumente de analiză. Fișierele sunt salvate doar pe computerul dumneavoastră.
+Salvează videoclipuri? Nu. Dintr-o postare video se salvează doar imaginea de copertă. Live Photos sunt salvate ca imagini statice.
+Poate salva un profil întreg sau mai multe postări deodată? Nu. Salvează o singură postare: cea deschisă în filă.
+Funcționează pe alte site-uri? Nu. Doar pe cele două site-uri menționate mai sus.
+Afișează reclame? Nu.
+Unde ajung fișierele? În Downloads/wx sau Downloads/xhs, într-un dosar al cărui nume conține autorul și data. Dosarul pentru fiecare postare poate fi dezactivat.
+Cum schimb comanda rapidă? Deschideți chrome://extensions/shortcuts.
+
+CONFIDENȚIALITATE
+Extensia nu trimite nicăieri nimic despre dumneavoastră sau despre navigarea dumneavoastră. Setările sunt păstrate în spațiul de stocare pentru extensii al browserului. Imaginile sunt preluate de pe propriile servere de imagini ale postării și salvate pe computerul dumneavoastră.

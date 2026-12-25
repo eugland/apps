@@ -1,0 +1,38 @@
+Hindi opisyal na tool. Hindi ito kaugnay ng Tencent, WeChat o Xiaohongshu, at hindi rin ito inendorso o ini-sponsor ng mga ito.
+
+Ang Post Images ay isang Chrome extension na nagse-save ng post na nakabukas sa iyong tab papunta sa sarili mong computer. Gumagana ito sa mga article ng WeChat public account (mp.weixin.qq.com) at sa mga note ng Xiaohongshu (rednote). Sa isang click, nase-save ang post sa isa sa tatlong format: ang mga larawan nito bilang mga file na may numero, isang HTML file, o isang mahabang larawan.
+
+PARA KANINO ITO
+Mga mambabasang nangongolekta ng mga larawan ng isang post, mga manunulat na nagba-back up ng sarili nilang mga article, at sinumang gustong magpadala ng buong post sa kaibigan bilang iisang larawan.
+
+TATLONG FORMAT
+- Mga larawan: bawat larawan sa post, sunod-sunod ayon sa pagbasa, isang folder bawat post. Halimbawang pangalan: wx_author_20261218_1432_01.jpg.
+- HTML: ang buong post, teksto at mga larawan, sa iisang .html file. Nabubuksan ito sa kahit anong browser kahit walang internet.
+- Mahabang larawan: ang buong post bilang iisang mataas na JPEG (ilan kung napakahaba ng post). Ipadala ito sa kahit anong chat app; nabubuksan ito sa bawat phone.
+
+PAANO GAMITIN
+1. Magbukas ng article o note.
+2. I-click ang icon ng extension o ang bilog na button sa pahina, o pindutin ang Alt+Shift+D.
+3. Piliin ang I-download, I-save bilang HTML o I-save bilang mahabang larawan.
+Mapupunta ang mga file sa iyong folder na Mga Download, sa isang folder na may pangalan ng may-akda at petsa ng post.
+
+MGA DETALYE
+- Piliin mula sa mga thumbnail kung aling mga larawan ang ise-save.
+- May maliit na menu ang bilog na button: piliin kung ano ang sine-save ng button at ng shortcut.
+- Nilalaktawan ang maliliit na larawan gaya ng mga icon. Ikaw ang nagtatakda ng limitasyon sa laki.
+- Sa pangalawang click, papatungan ang parehong mga file, kaya walang kopyang "(1)".
+- Puwedeng subukan muli ang mga nabigong download sa isang click.
+- Mga Setting: prefix ng pangalan ng file, folder bawat post, pamagat ng post sa pangalan ng file, sulok ng button, pag-on o pag-off ng bawat site.
+- Maliwanag at madilim na hitsura. Interface sa 51 wika.
+
+MGA TANONG AT SAGOT
+May ina-upload ba ito? Wala. Wala itong server, account o analytics. Sa computer mo lang sine-save ang mga file.
+Nagse-save ba ito ng video? Hindi. Sa video post, ang cover image lang ang sine-save. Sine-save ang mga live photo bilang still image.
+Kaya ba nitong i-save ang buong profile o maraming post nang sabay-sabay? Hindi. Ang iisang post lang na nakabukas sa iyong tab ang sine-save nito.
+Gumagana ba ito sa ibang website? Hindi. Sa dalawang site lang na nabanggit sa itaas.
+Nagpapakita ba ito ng ads? Hindi.
+Saan napupunta ang mga file? Sa Downloads/wx o Downloads/xhs, sa folder na may pangalan ng may-akda at petsa. Puwedeng i-off ang folder bawat post.
+Paano ko babaguhin ang shortcut? Buksan ang chrome://extensions/shortcuts.
+
+PRIVACY
+Walang ipinapadala ang extension kahit saan tungkol sa iyo o sa iyong pag-browse. Nakatago ang iyong mga setting sa extension storage ng iyong browser. Kinukuha ang mga larawan mula sa sariling image server ng post at sine-save sa iyong computer.

@@ -1,0 +1,105 @@
+{
+  "lang": "sv",
+  "dir": "ltr",
+  "images": "images/i18n/sv/",
+  "title": "Bildnedladdning för WeChat och Xiaohongshu",
+  "description": "Inofficiell: spara alla bilder i ett WeChat-inlägg eller en Xiaohongshu-anteckning med ett klick, med sorterbara filnamn.",
+  "headline": "Spara alla bilder i ett inlägg med ett klick",
+  "lead": "Öppna en WeChat-artikel eller en Xiaohongshu-anteckning och spara den som bilder, en HTML-fil eller en lång bild.",
+  "addChrome": "Lägg till i Chrome",
+  "addEdge": "Lägg till i Edge",
+  "addFirefox": "Lägg till i Firefox",
+  "soon": "Kommer snart",
+  "shots": "Skärmbilder",
+  "tour": [
+    {
+      "title": "Hela inlägget med ett klick",
+      "body": ""
+    },
+    {
+      "title": "En knapp på sidan",
+      "body": "Klicka på den eller tryck på Alt+Shift+D. I menyn väljer du vad den sparar: bilder, HTML eller en lång bild."
+    },
+    {
+      "title": "Dela som en lång bild",
+      "body": "Hela inlägget, text och bilder, i en enda lång bild. Skicka den i valfri chatt; den öppnas i alla telefoner."
+    },
+    {
+      "title": "Välj exakt de bilder du vill ha",
+      "body": "Förhandsgranska varje bild och avmarkera resten. Filerna numreras i läsordning och namnges efter författare och datum."
+    },
+    {
+      "title": "WeChat och Xiaohongshu, helt privat",
+      "body": "Allt sparas på din egen dator."
+    }
+  ],
+  "note": "Inofficiellt verktyg. Inte anslutet till, godkänt av eller sponsrat av Tencent, WeChat eller Xiaohongshu.",
+  "formatsTitle": "Tre format",
+  "formats": [
+    {
+      "title": "Bilder",
+      "body": "Varje bild i inlägget, i läsordning, en mapp per inlägg. Exempel på namn: wx_author_20261218_1432_01.jpg."
+    },
+    {
+      "title": "HTML",
+      "body": "Hela inlägget, text och bilder, i en enda .html-fil. Den öppnas i alla webbläsare utan internetanslutning."
+    },
+    {
+      "title": "Lång bild",
+      "body": "Hela inlägget som en enda lång JPEG-bild (flera om inlägget är mycket långt). Skicka den i vilken chattapp som helst; den öppnas på alla telefoner."
+    }
+  ],
+  "stepsTitle": "Så använder du det",
+  "steps": [
+    "Öppna en artikel eller en anteckning.",
+    "Klicka på tilläggets ikon eller på den runda knappen på sidan, eller tryck på Alt+Shift+D.",
+    "Välj \"Ladda ner\", \"Spara som HTML\" eller \"Spara som lång bild\"."
+  ],
+  "stepsEnd": "Filerna hamnar i mappen Nedladdningar, i en mapp med inläggets författare och datum i namnet.",
+  "detailsTitle": "Detaljer",
+  "details": [
+    "Välj vilka bilder som ska sparas med hjälp av miniatyrer.",
+    "Den runda knappen har en liten meny: välj vad knappen och genvägen sparar.",
+    "Små bilder som ikoner hoppas över. Du ställer själv in storleksgränsen.",
+    "Klickar du igen skrivs samma filer över, utan kopior med \"(1)\".",
+    "Misslyckade nedladdningar kan göras om med ett klick.",
+    "Inställningar: filnamnsprefix, mapp per inlägg, inläggets titel i filnamnen, knappens hörn, varje webbplats på eller av.",
+    "Ljust och mörkt utseende. Gränssnittet finns på 51 språk."
+  ],
+  "faqTitle": "Frågor och svar",
+  "faq": [
+    {
+      "title": "Laddar det upp något?",
+      "body": "Nej. Det finns ingen server, inget konto och inga analysverktyg. Filerna sparas bara på din dator."
+    },
+    {
+      "title": "Sparar det videor?",
+      "body": "Nej. Från ett videoinlägg sparas bara omslagsbilden. Live-foton sparas som stillbilder."
+    },
+    {
+      "title": "Kan det spara en hel profil eller många inlägg på en gång?",
+      "body": "Nej. Det sparar det inlägg som är öppet i din flik."
+    },
+    {
+      "title": "Fungerar det på andra webbplatser?",
+      "body": "Nej. Bara på de två webbplatser som nämns ovan."
+    },
+    {
+      "title": "Visar det annonser?",
+      "body": "Nej."
+    },
+    {
+      "title": "Var hamnar filerna?",
+      "body": "I Downloads/wx eller Downloads/xhs, i en mapp med författare och datum i namnet. Mapp per inlägg går att stänga av."
+    }
+  ],
+  "privacyTitle": "Integritet",
+  "privacy": "Tillägget skickar ingenting om dig eller din surfning någonstans. Dina inställningar sparas i webbläsarens lagring för tillägg. Bilderna hämtas från inläggets egna bildservrar och sparas på din dator.",
+  "promises": [
+    "Inget laddas upp",
+    "Inget konto behövs",
+    "Filerna öppnas offline"
+  ],
+  "privacyLink": "Integritetspolicy",
+  "support": "Support"
+}
