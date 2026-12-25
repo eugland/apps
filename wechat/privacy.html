@@ -32,8 +32,8 @@
 
   <main data-lang="en">
     <h1 data-title>Privacy policy for WeChat rednote Image Post Downloader</h1>
-    <p><strong>Last updated:</strong> December 24, 2026. Applies to version 2.3.0 and later.</p>
-    <p>WeChat rednote Image Post Downloader (earlier name: WeChat Image Download) is a browser extension that saves the images, and optionally the text, of the post open in your tab to your own computer.</p>
+    <p><strong>Last updated:</strong> December 24, 2026. Applies to version 2.4.0 and later; differences in 2.3.0 are noted under Permissions.</p>
+    <p>WeChat rednote Image Post Downloader (earlier name: WeChat Image Download) is a browser extension that saves the post open in your tab to your own computer: as images, as one HTML file, or as a long image.</p>
 
     <h2>What the extension collects</h2>
     <p>Nothing. The extension has no server, no account, no analytics and no advertising. It does not send your browsing history, the pages you read, or the files you save to the developer or to anyone else.</p>
@@ -41,27 +41,27 @@
 
     <h2>What it reads, and why</h2>
     <ul>
-      <li><strong>The post in the current tab.</strong> On <code>mp.weixin.qq.com</code>, and on <code>xiaohongshu.com</code> and <code>rednote.com</code> if you turn Xiaohongshu support on, the extension reads the page to find the post's images, title, author and date. This is used only to download the images and name the files.</li>
+      <li><strong>The post in the current tab.</strong> On <code>mp.weixin.qq.com</code>, <code>xiaohongshu.com</code> and <code>rednote.com</code>, the extension reads the page to find the post's images, text, title, author and date. To find every image, it may load the same page again from the site, with the cookies your browser already has for that site. This is used only to show the download button, save the post and name the files. You can turn Xiaohongshu off in Settings; the extension then does nothing on its pages.</li>
       <li><strong>The post's images.</strong> They are fetched from the site's own image servers, the same ones your browser already loads them from, and saved to your Downloads folder.</li>
-      <li><strong>Your download history for files this extension saved.</strong> It is checked so that a second click does not save the same files again.</li>
+      <li><strong>The status of its own downloads.</strong> After it starts a download, the extension asks your browser whether that file finished. It does not read the rest of your download history.</li>
     </ul>
     <p>All of this stays in your browser and on your computer.</p>
 
     <h2>What it stores</h2>
-    <p>Only your settings: filename prefix, folder and title options, minimum image size, whether to save the article text, and the on-page button's visibility and position. They are kept in your browser's extension storage. If you use your browser's sync, it syncs them between your own browsers, except the place you dragged the button to, which stays on this computer.</p>
+    <p>Only your settings: filename prefix, folder and title options, minimum image size, what the button and shortcut save, whether Xiaohongshu is on, and the on-page button's visibility and position. It also counts how many times it has shown the tip that the button can be dragged. All of this is kept in your browser's extension storage. If you use your browser's sync, it syncs the settings between your own browsers, except the place you dragged the button to and the tip count, which stay on this computer.</p>
 
     <h2>Permissions</h2>
     <ul>
-      <li><strong>Downloads:</strong> Saves the files, and checks which ones were already saved.</li>
+      <li><strong>Downloads:</strong> Saves the files, and checks that each one finished. A file with the same name is written over.</li>
       <li><strong>Storage:</strong> Keeps your settings.</li>
-      <li><strong>Offscreen:</strong> Builds large files in the background before saving them.</li>
-      <li><strong>Scripting and activeTab:</strong> Add the download button to Xiaohongshu pages after you turn that support on, and let the popup see which page you are on.</li>
-      <li><strong>Host access (mp.weixin.qq.com, *.qpic.cn):</strong> Reads the WeChat post and fetches its images from WeChat's image servers.</li>
-      <li><strong>Optional host access (xiaohongshu.com, rednote.com, xhscdn.com, rednotecdn.com):</strong> Asked for only when you turn Xiaohongshu support on. Turning it off removes the access.</li>
+      <li><strong>Offscreen:</strong> Builds files in the background before saving them.</li>
+      <li><strong>Scripting and activeTab:</strong> Add the download button to posts that were already open when the extension was installed or updated, and let the popup see which page you are on.</li>
+      <li><strong>Host access (mp.weixin.qq.com, xiaohongshu.com, rednote.com):</strong> Reads the post, shows the download button, and fetches the post's images from the site's image servers.</li>
+      <li><strong>In version 2.3.0:</strong> Access to Xiaohongshu was optional and off until you turned it on, and the extension also checked your download history for files it had saved, so as not to save them again. That stayed on your computer too.</li>
     </ul>
 
     <h2>Saved files</h2>
-    <p>Files you save are ordinary files on your computer. A saved <code>article.html</code> or <code>note.html</code> contains the post's text and a link to the original post, without the share or tracking parameters of the address you opened. What you do with saved files, and the rights of the people who made the posts, are your responsibility.</p>
+    <p>Files you save are ordinary files on your computer. A saved HTML file or long image contains the post's text and images, and the address of the original post, without the share or tracking parameters of the address you opened. What you do with saved files, and the rights of the people who made the posts, are your responsibility.</p>
 
     <h2>Retention and deletion</h2>
     <p>Settings remain in your browser until you change them, clear extension storage, or uninstall the extension. Because no data is sent to the developer, the developer has no remote copy to retain or delete.</p>
@@ -75,8 +75,8 @@
 
   <main data-lang="zh-CN" lang="zh-CN" hidden>
     <h1 data-title>“图片一键下载 - 适用于微信与小红书”隐私政策</h1>
-    <p><strong>最后更新：</strong>2026 年 12 月 24 日。适用于 2.3.0 及之后的版本。</p>
-    <p>“图片一键下载 - 适用于微信与小红书”（英文名 WeChat rednote Image Post Downloader，曾用名 WeChat Image Download）是一款浏览器扩展，用于把当前标签页中帖子的图片（以及可选的正文）保存到你自己的电脑。</p>
+    <p><strong>最后更新：</strong>2026 年 12 月 24 日。适用于 2.4.0 及之后的版本；2.3.0 版的不同之处见“权限”一节。</p>
+    <p>“图片一键下载 - 适用于微信与小红书”（英文名 WeChat rednote Image Post Downloader，曾用名 WeChat Image Download）是一款浏览器扩展，用于把当前标签页中的帖子保存到你自己的电脑：可保存为图片、单个 HTML 文件或长图。</p>
     <p>本政策以英文版为准，中文版仅供参考。</p>
 
     <h2>扩展收集什么</h2>
@@ -85,27 +85,27 @@
 
     <h2>扩展读取什么，以及原因</h2>
     <ul>
-      <li><strong>当前标签页中的帖子。</strong>在 <code>mp.weixin.qq.com</code> 上，以及在你开启小红书支持后的 <code>xiaohongshu.com</code> 和 <code>rednote.com</code> 上，扩展会读取页面，找出帖子的图片、标题、作者和日期。这些信息只用于下载图片和为文件命名。</li>
+      <li><strong>当前标签页中的帖子。</strong>在 <code>mp.weixin.qq.com</code>、<code>xiaohongshu.com</code> 和 <code>rednote.com</code> 上，扩展会读取页面，找出帖子的图片、正文、标题、作者和日期。为了找全图片，它可能会从该网站重新加载同一页面，并使用你的浏览器中该网站已有的 Cookie。这些信息只用于显示下载按钮、保存帖子和为文件命名。你可以在设置中关闭小红书；关闭后，扩展不会在小红书页面上做任何事。</li>
       <li><strong>帖子的图片。</strong>图片从网站自己的图片服务器获取（你的浏览器本来就从这些服务器加载图片），并保存到你的“下载”文件夹。</li>
-      <li><strong>本扩展保存过的文件的下载记录。</strong>用于检查，避免再次点击时重复保存同样的文件。</li>
+      <li><strong>扩展自己的下载状态。</strong>开始下载后，扩展会向浏览器查询该文件是否已下载完成。它不会读取你的其他下载记录。</li>
     </ul>
     <p>以上内容都只留在你的浏览器和电脑上。</p>
 
     <h2>扩展保存什么</h2>
-    <p>只保存你的设置：文件名前缀、文件夹和标题选项、最小图片尺寸、是否保存文章正文，以及页面按钮的显示与位置。设置保存在浏览器的扩展存储中。如果你使用浏览器的同步功能，浏览器会在你自己的各个浏览器之间同步这些设置；你拖动按钮后的位置除外，它只保存在这台电脑上。</p>
+    <p>只保存你的设置：文件名前缀、文件夹和标题选项、最小图片尺寸、按钮和快捷键保存的内容、是否开启小红书，以及页面按钮的显示与位置。扩展还会记录“按钮可以拖动”这条提示显示过几次。以上内容都保存在浏览器的扩展存储中。如果你使用浏览器的同步功能，浏览器会在你自己的各个浏览器之间同步这些设置；你拖动按钮后的位置和提示次数除外，它们只保存在这台电脑上。</p>
 
     <h2>权限</h2>
     <ul>
-      <li><strong>下载（downloads）：</strong>保存文件，并检查哪些文件已经保存过。</li>
+      <li><strong>下载（downloads）：</strong>保存文件，并检查每个文件是否下载完成。同名文件会被覆盖。</li>
       <li><strong>存储（storage）：</strong>保存你的设置。</li>
-      <li><strong>离屏文档（offscreen）：</strong>保存前在后台生成较大的文件。</li>
-      <li><strong>脚本（scripting）和 activeTab：</strong>在你开启小红书支持后，把下载按钮添加到小红书页面，并让弹窗知道你当前所在的页面。</li>
-      <li><strong>网站访问权限（mp.weixin.qq.com、*.qpic.cn）：</strong>读取微信帖子，并从微信的图片服务器获取图片。</li>
-      <li><strong>可选的网站访问权限（xiaohongshu.com、rednote.com、xhscdn.com、rednotecdn.com）：</strong>只有在你开启小红书支持时才会请求。关闭后，该权限会被撤销。</li>
+      <li><strong>离屏文档（offscreen）：</strong>保存前在后台生成文件。</li>
+      <li><strong>脚本（scripting）和 activeTab：</strong>把下载按钮添加到安装或更新扩展时已经打开的帖子页面，并让弹窗知道你当前所在的页面。</li>
+      <li><strong>网站访问权限（mp.weixin.qq.com、xiaohongshu.com、rednote.com）：</strong>读取帖子，显示下载按钮，并从网站的图片服务器获取帖子的图片。</li>
+      <li><strong>在 2.3.0 版中：</strong>小红书的访问权限是可选的，在你开启之前处于关闭状态；扩展还会检查下载记录中由它保存过的文件，以免重复保存。这些信息同样只留在你的电脑上。</li>
     </ul>
 
     <h2>已保存的文件</h2>
-    <p>你保存的文件是你电脑上的普通文件。保存的 <code>article.html</code> 或 <code>note.html</code> 包含帖子的正文和原帖链接，链接中不带你打开的地址里的分享或跟踪参数。如何使用已保存的文件，以及尊重帖子作者的权利，由你自己负责。</p>
+    <p>你保存的文件是你电脑上的普通文件。保存的 HTML 文件或长图包含帖子的正文、图片和原帖地址，地址中不带你打开的地址里的分享或跟踪参数。如何使用已保存的文件，以及尊重帖子作者的权利，由你自己负责。</p>
 
     <h2>保留与删除</h2>
     <p>设置会一直保留在浏览器中，直到你修改设置、清除扩展存储或卸载扩展。由于没有数据发送给开发者，开发者没有任何远程副本可供保留或删除。</p>
@@ -119,8 +119,8 @@
 
   <main data-lang="zh-TW" lang="zh-TW" hidden>
     <h1 data-title>「圖片一鍵下載 - 適用於微信與小紅書」隱私權政策</h1>
-    <p><strong>最後更新：</strong>2026 年 12 月 24 日。適用於 2.3.0 及之後的版本。</p>
-    <p>「圖片一鍵下載 - 適用於微信與小紅書」（英文名稱 WeChat rednote Image Post Downloader，舊名 WeChat Image Download）是一款瀏覽器擴充功能，用於把目前分頁中貼文的圖片（以及可選的內文）儲存到你自己的電腦。</p>
+    <p><strong>最後更新：</strong>2026 年 12 月 24 日。適用於 2.4.0 及之後的版本；2.3.0 版的不同之處請見「權限」一節。</p>
+    <p>「圖片一鍵下載 - 適用於微信與小紅書」（英文名稱 WeChat rednote Image Post Downloader，舊名 WeChat Image Download）是一款瀏覽器擴充功能，用於把目前分頁中的貼文儲存到你自己的電腦：可儲存為圖片、單一 HTML 檔案或長圖。</p>
     <p>本政策以英文版為準，中文版僅供參考。</p>
 
     <h2>擴充功能收集什麼</h2>
@@ -129,27 +129,27 @@
 
     <h2>擴充功能讀取什麼，以及原因</h2>
     <ul>
-      <li><strong>目前分頁中的貼文。</strong>在 <code>mp.weixin.qq.com</code> 上，以及在你開啟小紅書支援後的 <code>xiaohongshu.com</code> 和 <code>rednote.com</code> 上，擴充功能會讀取頁面，找出貼文的圖片、標題、作者和日期。這些資訊只用於下載圖片和為檔案命名。</li>
+      <li><strong>目前分頁中的貼文。</strong>在 <code>mp.weixin.qq.com</code>、<code>xiaohongshu.com</code> 和 <code>rednote.com</code> 上，擴充功能會讀取頁面，找出貼文的圖片、內文、標題、作者和日期。為了找齊圖片，它可能會從該網站重新載入同一頁面，並使用你的瀏覽器中該網站已有的 Cookie。這些資訊只用於顯示下載按鈕、儲存貼文和為檔案命名。你可以在設定中關閉小紅書；關閉後，擴充功能不會在小紅書頁面上做任何事。</li>
       <li><strong>貼文的圖片。</strong>圖片從網站自己的圖片伺服器取得（你的瀏覽器本來就從這些伺服器載入圖片），並儲存到你的「下載」資料夾。</li>
-      <li><strong>本擴充功能儲存過的檔案的下載紀錄。</strong>用於檢查，避免再次點擊時重複儲存同樣的檔案。</li>
+      <li><strong>擴充功能自己的下載狀態。</strong>開始下載後，擴充功能會向瀏覽器查詢該檔案是否已下載完成。它不會讀取你的其他下載紀錄。</li>
     </ul>
     <p>以上內容都只留在你的瀏覽器和電腦上。</p>
 
     <h2>擴充功能儲存什麼</h2>
-    <p>只儲存你的設定：檔名前綴、資料夾和標題選項、最小圖片尺寸、是否儲存文章內文，以及頁面按鈕的顯示與位置。設定儲存在瀏覽器的擴充功能儲存空間中。如果你使用瀏覽器的同步功能，瀏覽器會在你自己的各個瀏覽器之間同步這些設定；你拖曳按鈕後的位置除外，它只儲存在這台電腦上。</p>
+    <p>只儲存你的設定：檔名前綴、資料夾和標題選項、最小圖片尺寸、按鈕和快速鍵儲存的內容、是否開啟小紅書，以及頁面按鈕的顯示與位置。擴充功能還會記錄「按鈕可以拖曳」這則提示顯示過幾次。以上內容都儲存在瀏覽器的擴充功能儲存空間中。如果你使用瀏覽器的同步功能，瀏覽器會在你自己的各個瀏覽器之間同步這些設定；你拖曳按鈕後的位置和提示次數除外，它們只儲存在這台電腦上。</p>
 
     <h2>權限</h2>
     <ul>
-      <li><strong>下載（downloads）：</strong>儲存檔案，並檢查哪些檔案已經儲存過。</li>
+      <li><strong>下載（downloads）：</strong>儲存檔案，並檢查每個檔案是否下載完成。同名檔案會被覆寫。</li>
       <li><strong>儲存空間（storage）：</strong>儲存你的設定。</li>
-      <li><strong>螢幕外文件（offscreen）：</strong>儲存前在背景產生較大的檔案。</li>
-      <li><strong>指令碼（scripting）和 activeTab：</strong>在你開啟小紅書支援後，把下載按鈕加到小紅書頁面，並讓彈出視窗知道你目前所在的頁面。</li>
-      <li><strong>網站存取權限（mp.weixin.qq.com、*.qpic.cn）：</strong>讀取微信貼文，並從微信的圖片伺服器取得圖片。</li>
-      <li><strong>可選的網站存取權限（xiaohongshu.com、rednote.com、xhscdn.com、rednotecdn.com）：</strong>只有在你開啟小紅書支援時才會要求。關閉後，該權限會被撤銷。</li>
+      <li><strong>螢幕外文件（offscreen）：</strong>儲存前在背景產生檔案。</li>
+      <li><strong>指令碼（scripting）和 activeTab：</strong>把下載按鈕加到安裝或更新擴充功能時已經開啟的貼文頁面，並讓彈出視窗知道你目前所在的頁面。</li>
+      <li><strong>網站存取權限（mp.weixin.qq.com、xiaohongshu.com、rednote.com）：</strong>讀取貼文，顯示下載按鈕，並從網站的圖片伺服器取得貼文的圖片。</li>
+      <li><strong>在 2.3.0 版中：</strong>小紅書的存取權限是可選的，在你開啟之前處於關閉狀態；擴充功能還會檢查下載紀錄中由它儲存過的檔案，以免重複儲存。這些資訊同樣只留在你的電腦上。</li>
     </ul>
 
     <h2>已儲存的檔案</h2>
-    <p>你儲存的檔案是你電腦上的一般檔案。儲存的 <code>article.html</code> 或 <code>note.html</code> 包含貼文的內文和原貼文連結，連結中不帶你開啟的網址裡的分享或追蹤參數。如何使用已儲存的檔案，以及尊重貼文作者的權利，由你自己負責。</p>
+    <p>你儲存的檔案是你電腦上的一般檔案。儲存的 HTML 檔案或長圖包含貼文的內文、圖片和原貼文網址，網址中不帶你開啟的網址裡的分享或追蹤參數。如何使用已儲存的檔案，以及尊重貼文作者的權利，由你自己負責。</p>
 
     <h2>保留與刪除</h2>
     <p>設定會一直保留在瀏覽器中，直到你修改設定、清除擴充功能儲存空間或解除安裝擴充功能。由於沒有資料傳送給開發者，開發者沒有任何遠端副本可供保留或刪除。</p>

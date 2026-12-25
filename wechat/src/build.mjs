@@ -159,7 +159,7 @@ function page(t) {
     #faq{grid-template-columns:repeat(3,minmax(0,1fr))}
     #faq .card{justify-content:flex-start;gap:10px}
     @media(max-width:1000px){#faq{grid-template-columns:repeat(2,minmax(0,1fr))}#formats .card:first-child{grid-column:span 2}}
-    @media(max-width:600px){#faq{grid-template-columns:minmax(0,1fr)}#formats .card:first-child{grid-column:auto}}
+    @media(max-width:600px){:lang(zh) h1{font-size:min(2.2rem,7.6vw)}#faq{grid-template-columns:minmax(0,1fr)}#formats .card:first-child{grid-column:auto}}
   </style>
 </head>
 <body>
